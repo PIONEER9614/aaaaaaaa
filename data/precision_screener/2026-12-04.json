@@ -212,7 +212,7 @@
     "buy_limit": 2850.75,
     "stop": 2511.38,
     "catalysts": [],
-    "pivot_dist": -1.8416206261510082,
+    "pivot_dist": -2.209944751381221,
     "pattern": "3c",
     "rs": 96.0,
     "industry": "Insurance - Property & Casualty",
@@ -220,17 +220,17 @@
     "next_earnings": null,
     "inst_pct": 0.4,
     "shares_change_pct": 0.0,
-    "last_bar": "2026-12-03",
+    "last_bar": "2026-12-04",
     "checks": [
      {
       "name": "트렌드 템플릿(일봉 재계산)",
       "status": "통과",
-      "value": "고점 -18.8%, 저점 +69.1%"
+      "value": "고점 -19.1%, 저점 +68.5%"
      },
      {
       "name": "200일선 상승 기간",
       "status": "주의",
-      "value": "78거래일"
+      "value": "79거래일"
      },
      {
       "name": "베이스 횟수(근사)",
@@ -245,17 +245,17 @@
      {
       "name": "패턴 3c",
       "status": "통과",
-      "value": "앞선 상승 +80%, 조정 20%, 컵 위치 0.70, 최근 폭 8.5%"
+      "value": "앞선 상승 +80%, 조정 20%, 컵 위치 0.68, 최근 폭 8.5%"
      },
      {
       "name": "마지막 수축 거래량",
       "status": "주의",
-      "value": "50일 평균의 1.17배"
+      "value": "50일 평균의 1.15배"
      },
      {
       "name": "피봇 위치(+5% 이내)",
       "status": "통과",
-      "value": "-1.8%"
+      "value": "-2.2%"
      },
      {
       "name": "RS 라인 신고가",
@@ -311,31 +311,31 @@
     }
    }
   ],
-  "stale_days": -2
+  "stale_days": 0
  },
  {
   "market": "US",
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-03",
   "stance": "Downtrend/Caution",
   "distribution_days": 9,
   "follow_through": false,
-  "exposure": 36.2,
+  "exposure": 36.6,
   "funnel": {
    "전체": 10050,
    "트렌드": 238,
-   "셋업": 112,
-   "실적": 33,
-   "패턴추가": 9
+   "셋업": 107,
+   "실적": 32,
+   "패턴추가": 12
   },
   "trend_summary": {
    "index_trend": "neutral",
-   "vix": 19.260000228881836,
-   "stage2_pct": 6.8,
-   "aligned_pct": 6.2,
+   "vix": 18.459999084472656,
+   "stage2_pct": 6.9,
+   "aligned_pct": 5.8,
    "sectors": [
     [
      "Healthcare",
-     64
+     67
     ],
     [
      "Technology",
@@ -343,15 +343,15 @@
     ],
     [
      "Industrials",
-     29
+     31
     ],
     [
      "Consumer Cyclical",
-     28
+     26
     ],
     [
      "Financial",
-     27
+     23
     ],
     [
      "Consumer Defensive",
@@ -369,7 +369,7 @@
    "industries": [
     [
      "Medical-Biomed/Biotech",
-     24
+     26
     ],
     [
      "Finance-Property REIT",
@@ -377,7 +377,7 @@
     ],
     [
      "Computer Sftwr-Security",
-     10
+     9
     ],
     [
      "Medical-Products",
@@ -388,10 +388,6 @@
      8
     ],
     [
-     "Medical-Research Eqp/Svc",
-     6
-    ],
-    [
      "Insurance-Prop/Cas/Titl",
      6
     ],
@@ -400,24 +396,28 @@
      6
     ],
     [
-     "Finance-CrdtCard/PmtPr",
-     6
+     "Medical-Research Eqp/Svc",
+     5
     ],
     [
      "Leisure-Services",
+     5
+    ],
+    [
+     "Computer Sftwr-Database",
      5
     ]
    ],
    "rs_top": [
     [
-     "Kymera Therapeutics Inc",
-     "KYMR",
+     "Netskope Inc",
+     "NTSK",
      99.0,
-     "Medical-Biomed/Biotech"
+     "Computer Sftwr-Security"
     ],
     [
-     "SELLAS Life Sciences Group Inc",
-     "SLS",
+     "Kymera Therapeutics Inc",
+     "KYMR",
      99.0,
      "Medical-Biomed/Biotech"
     ],
@@ -428,46 +428,46 @@
      "Medical-Biomed/Biotech"
     ],
     [
+     "SELLAS Life Sciences Group Inc",
+     "SLS",
+     99.0,
+     "Medical-Biomed/Biotech"
+    ],
+    [
      "SharkNinja Inc",
      "SN",
      98.0,
      "Hsehold-Appliances/Wares"
     ],
     [
-     "Abercrombie & Fitch Co",
-     "ANF",
-     98.0,
-     "Retail-Apparel/Shoes/Acc"
-    ],
-    [
-     "Netskope Inc",
-     "NTSK",
-     98.0,
-     "Computer Sftwr-Security"
-    ],
-    [
-     "BBB Foods Inc",
-     "TBBB",
-     98.0,
-     "Retail-Major Disc Chains"
-    ],
-    [
-     "Magnite Inc",
-     "MGNI",
+     "JFrog Ltd",
+     "FROG",
      98.0,
      "Computer Sftwr-Enterprse"
     ],
     [
-     "Surgery Partners Inc",
-     "SGRY",
+     "Roivant Sciences Ltd",
+     "ROIV",
      98.0,
-     "Medical-Hospitals"
+     "Medical-Biomed/Biotech"
     ],
     [
-     "Xometry Inc",
-     "XMTR",
+     "Moderna Inc",
+     "MRNA",
      98.0,
-     "Machinery-Mtl Hdlg/Autmn"
+     "Medical-Biomed/Biotech"
+    ],
+    [
+     "Tenable Holdings Inc",
+     "TENB",
+     98.0,
+     "Computer Sftwr-Security"
+    ],
+    [
+     "Kiniksa Pharmaceuticals International Plc",
+     "KNSA",
+     98.0,
+     "Medical-Biomed/Biotech"
     ]
    ],
    "group_rank_top": [
@@ -489,15 +489,15 @@
     ],
     [
      5,
-     "Leisure-Lodging"
-    ],
-    [
-     6,
      "Bldg-Hand Tools"
     ],
     [
+     6,
+     "Leisure-Lodging"
+    ],
+    [
      7,
-     "Insurance-Diversified"
+     "Comml Svcs-Leasing"
     ],
     [
      8,
@@ -505,11 +505,11 @@
     ],
     [
      9,
-     "Comml Svcs-Leasing"
+     "Wholesale-Electronics"
     ],
     [
      10,
-     "Insurance-Acc & Health"
+     "Insurance-Diversified"
     ]
    ],
    "prev": {
@@ -521,20 +521,20 @@
    {
     "symbol": "BRZE",
     "name": "Braze Inc",
-    "price": 46.564998626708984,
+    "price": 46.61000061035156,
     "pivot": 46.65999984741211,
     "buy_limit": 48.99,
     "stop": 43.16,
     "catalysts": [
+     "뉴스: SentinelOne (S) Q3 Earnings and Revenues Surpass Estimates",
      "뉴스: Ahead of Braze (BRZE) Q3 Earnings: Get Ready With Wall Street Estimates for Key Metrics",
-     "뉴스: Sam Altman Showed Up on Salesforce’s Earnings Call. CRM Stock Still Sank 10%",
-     "뉴스: Box (BOX) Surpasses Q3 Earnings and Revenue Estimates"
+     "뉴스: Sam Altman Showed Up on Salesforce’s Earnings Call. CRM Stock Still Sank 10%"
     ],
     "pivot_dist": -0.10715653069879316,
     "pattern": "power_play",
-    "rs": 96.0,
+    "rs": 95.0,
     "industry": "Software - Application",
-    "group_rank": 87,
+    "group_rank": 88,
     "next_earnings": "2026-12-09",
     "inst_pct": 88.4,
     "shares_change_pct": 8.5,
@@ -563,7 +563,7 @@
      {
       "name": "업종 순위",
       "status": "주의",
-      "value": "87위"
+      "value": "88위"
      },
      {
       "name": "패턴 power_play",
@@ -578,7 +578,7 @@
      {
       "name": "RS 라인 신고가",
       "status": "주의",
-      "value": "RS 96.0"
+      "value": "RS 95.0"
      },
      {
       "name": "기관 10곳 이상",
@@ -612,8 +612,8 @@
      },
      {
       "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
+      "status": "주의",
+      "value": "[-1.32, -1.02, -1.22]"
      },
      {
       "name": "Code 33",
@@ -623,15 +623,145 @@
     ],
     "tally": {
      "통과": 7,
-     "주의": 6,
+     "주의": 7,
      "탈락": 0,
-     "확인불가": 3
+     "확인불가": 2
+    }
+   },
+   {
+    "symbol": "ONC",
+    "name": "BeOne Medicines Ltd ADR",
+    "price": 438.9100036621094,
+    "pivot": 418.3500061035156,
+    "buy_limit": 439.27,
+    "stop": 386.97,
+    "catalysts": [
+     "뉴스: 5 Standout Efficiency Stocks to Buy Now: TFIN, ONC, IPI, WWW, GEVO",
+     "뉴스: New Strong Buy Stocks for November 24th",
+     "뉴스: Up 15% since October: Inside the oncology stock beating healthcare"
+    ],
+    "pivot_dist": 4.914544581960978,
+    "pattern": "cup_with_handle",
+    "rs": 96.0,
+    "industry": "Biotechnology",
+    "group_rank": 140,
+    "next_earnings": "2027-02-25",
+    "inst_pct": 34.8,
+    "shares_change_pct": 4.1,
+    "last_bar": "2026-12-03",
+    "checks": [
+     {
+      "name": "트렌드 템플릿(일봉 재계산)",
+      "status": "통과",
+      "value": "고점 -0.1%, 저점 +72.8%"
+     },
+     {
+      "name": "200일선 상승 기간",
+      "status": "주의",
+      "value": "57거래일"
+     },
+     {
+      "name": "베이스 횟수(근사)",
+      "status": "통과",
+      "value": "1번째"
+     },
+     {
+      "name": "베이스 전 상승 30%",
+      "status": "통과",
+      "value": "41.8%"
+     },
+     {
+      "name": "업종 순위",
+      "status": "주의",
+      "value": "140위"
+     },
+     {
+      "name": "베이스 길이",
+      "status": "주의",
+      "value": "37.0주 (cup_with_handle)"
+     },
+     {
+      "name": "변동성 수축",
+      "status": "주의",
+      "value": "[9.4]"
+     },
+     {
+      "name": "마지막 수축 거래량",
+      "status": "통과",
+      "value": "50일 평균의 0.87배"
+     },
+     {
+      "name": "핸들 위치(상단 절반, 15% 이내)",
+      "status": "통과",
+      "value": "위치 0.77, 깊이 8.0%"
+     },
+     {
+      "name": "컵 깊이·길이",
+      "status": "통과",
+      "value": "31.8682%, 37.0주"
+     },
+     {
+      "name": "피봇 위치(+5% 이내)",
+      "status": "통과",
+      "value": "4.9%"
+     },
+     {
+      "name": "돌파일 거래량 +50%",
+      "status": "주의",
+      "value": "0.4배"
+     },
+     {
+      "name": "RS 라인 신고가",
+      "status": "통과",
+      "value": "RS 96.0"
+     },
+     {
+      "name": "기관 10곳 이상",
+      "status": "통과",
+      "value": "438곳, 2026-12-03 438곳에서 +0"
+     },
+     {
+      "name": "분기 EPS +25%",
+      "status": "통과",
+      "value": "212.5%"
+     },
+     {
+      "name": "매출 +25% 또는 가속",
+      "status": "통과",
+      "value": "33.8%"
+     },
+     {
+      "name": "ROE 17%",
+      "status": "통과",
+      "value": "18.4%"
+     },
+     {
+      "name": "세전이익률 18%",
+      "status": "탈락",
+      "value": "7.8%"
+     },
+     {
+      "name": "연 EPS 3년 성장",
+      "status": "통과",
+      "value": "[-8.45, -6.12, 2.47]"
+     },
+     {
+      "name": "Code 33",
+      "status": "탈락",
+      "value": "이익 [17802.1, 151.3, 208.2] 매출 [35.5, 29.6, 33.8] 이익률 [15.0, 13.9, 20.4]"
+     }
+    ],
+    "tally": {
+     "통과": 13,
+     "주의": 5,
+     "탈락": 2,
+     "확인불가": 0
     }
    },
    {
     "symbol": "TREX",
     "name": "TREX Co Inc",
-    "price": 54.1349983215332,
+    "price": 54.095001220703125,
     "pivot": 54.939998626708984,
     "buy_limit": 57.69,
     "stop": 50.82,
@@ -642,9 +772,9 @@
     ],
     "pivot_dist": -1.5653382183308029,
     "pattern": "3c",
-    "rs": 94.0,
+    "rs": 95.0,
     "industry": "Building Products & Equipment",
-    "group_rank": 32,
+    "group_rank": 28,
     "next_earnings": "2027-02-24",
     "inst_pct": 114.1,
     "shares_change_pct": -1.3,
@@ -673,7 +803,7 @@
      {
       "name": "업종 순위",
       "status": "통과",
-      "value": "32위"
+      "value": "28위"
      },
      {
       "name": "패턴 3c",
@@ -693,7 +823,7 @@
      {
       "name": "RS 라인 신고가",
       "status": "주의",
-      "value": "RS 94.0"
+      "value": "RS 95.0"
      },
      {
       "name": "기관 10곳 이상",
@@ -703,7 +833,7 @@
      {
       "name": "분기 EPS +25%",
       "status": "탈락",
-      "value": "1.4%"
+      "value": "8.3%"
      },
      {
       "name": "매출 +25% 또는 가속",
@@ -722,8 +852,8 @@
      },
      {
       "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
+      "status": "탈락",
+      "value": "[1.89, 2.09, 1.78]"
      },
      {
       "name": "Code 33",
@@ -734,14 +864,264 @@
     "tally": {
      "통과": 10,
      "주의": 3,
-     "탈락": 2,
-     "확인불가": 1
+     "탈락": 3,
+     "확인불가": 0
+    }
+   },
+   {
+    "symbol": "BEN",
+    "name": "Franklin Templeton Inc",
+    "price": 34.70000076293945,
+    "pivot": 35.099998474121094,
+    "buy_limit": 36.85,
+    "stop": 32.47,
+    "catalysts": [
+     "뉴스: A 65-Year-Old With $500,000 in Franklin Templeton, Iron Mountain and First American Financial Collects $1,583 a Month in Dividends. How Safe Is Each Check?",
+     "뉴스: What the Latest Fund Family Takeover Means for Investors",
+     "뉴스: Top 3 Dividend Stocks To Watch In November 2026"
+    ],
+    "pivot_dist": -1.1395946682919524,
+    "pattern": "cup_with_handle",
+    "rs": 89.0,
+    "industry": "Asset Management",
+    "group_rank": 111,
+    "next_earnings": "2027-01-29",
+    "inst_pct": 49.1,
+    "shares_change_pct": -1.6,
+    "last_bar": "2026-12-03",
+    "checks": [
+     {
+      "name": "트렌드 템플릿(일봉 재계산)",
+      "status": "통과",
+      "value": "고점 -5.7%, 저점 +62.2%"
+     },
+     {
+      "name": "200일선 상승 기간",
+      "status": "통과",
+      "value": "297거래일"
+     },
+     {
+      "name": "베이스 횟수(근사)",
+      "status": "통과",
+      "value": "2번째"
+     },
+     {
+      "name": "베이스 전 상승 30%",
+      "status": "통과",
+      "value": "90.2%"
+     },
+     {
+      "name": "업종 순위",
+      "status": "주의",
+      "value": "111위"
+     },
+     {
+      "name": "베이스 길이",
+      "status": "주의",
+      "value": "54.0주 (cup_with_handle)"
+     },
+     {
+      "name": "변동성 수축",
+      "status": "통과",
+      "value": "[13.4, 4.1]"
+     },
+     {
+      "name": "마지막 수축 거래량",
+      "status": "통과",
+      "value": "50일 평균의 0.62배"
+     },
+     {
+      "name": "핸들 위치(상단 절반, 15% 이내)",
+      "status": "통과",
+      "value": "위치 0.6, 깊이 14.3%"
+     },
+     {
+      "name": "컵 깊이·길이",
+      "status": "통과",
+      "value": "19.0567%, 54.0주"
+     },
+     {
+      "name": "피봇 위치(+5% 이내)",
+      "status": "통과",
+      "value": "-1.1%"
+     },
+     {
+      "name": "RS 라인 신고가",
+      "status": "주의",
+      "value": "RS 89.0"
+     },
+     {
+      "name": "기관 10곳 이상",
+      "status": "통과",
+      "value": "946곳, 증감은 다음 실행부터"
+     },
+     {
+      "name": "분기 EPS +25%",
+      "status": "통과",
+      "value": "242.9%"
+     },
+     {
+      "name": "매출 +25% 또는 가속",
+      "status": "탈락",
+      "value": "3.9%"
+     },
+     {
+      "name": "ROE 17%",
+      "status": "탈락",
+      "value": "10.4%"
+     },
+     {
+      "name": "세전이익률 18%",
+      "status": "통과",
+      "value": "20.2%"
+     },
+     {
+      "name": "연 EPS 3년 성장",
+      "status": "통과",
+      "value": "[0.85, 0.91, 1.97]"
+     },
+     {
+      "name": "Code 33",
+      "status": "탈락",
+      "value": "이익 [77.1, 85.8, 223.2] 매출 [8.7, 14.3, 3.9] 이익률 [11.7, 7.3, 15.6]"
+     }
+    ],
+    "tally": {
+     "통과": 13,
+     "주의": 3,
+     "탈락": 3,
+     "확인불가": 0
+    }
+   },
+   {
+    "symbol": "ALL",
+    "name": "Allstate Corp",
+    "price": 262.9800109863281,
+    "pivot": 269.5400085449219,
+    "buy_limit": 283.02,
+    "stop": 249.32,
+    "catalysts": [
+     "뉴스: Allstate (ALL) Stock Looks Below Fair Value After Catastrophe Losses",
+     "뉴스: What Is Going On With Allstate (ALL)?",
+     "뉴스: Berkshire Hathaway Stock Puts High Quality US Value Stocks Back In Focus"
+    ],
+    "pivot_dist": -2.4337750799990987,
+    "pattern": "cup_with_handle",
+    "rs": 82.0,
+    "industry": "Insurance - Property & Casualty",
+    "group_rank": 38,
+    "next_earnings": "2027-02-04",
+    "inst_pct": 84.3,
+    "shares_change_pct": -1.8,
+    "last_bar": "2026-12-03",
+    "checks": [
+     {
+      "name": "트렌드 템플릿(일봉 재계산)",
+      "status": "통과",
+      "value": "고점 -6.1%, 저점 +40.1%"
+     },
+     {
+      "name": "200일선 상승 기간",
+      "status": "통과",
+      "value": "217거래일"
+     },
+     {
+      "name": "베이스 횟수(근사)",
+      "status": "통과",
+      "value": "1번째"
+     },
+     {
+      "name": "베이스 전 상승 30%",
+      "status": "통과",
+      "value": "52.4%"
+     },
+     {
+      "name": "업종 순위",
+      "status": "통과",
+      "value": "38위"
+     },
+     {
+      "name": "베이스 길이",
+      "status": "주의",
+      "value": "50.0주 (cup_with_handle)"
+     },
+     {
+      "name": "변동성 수축",
+      "status": "통과",
+      "value": "[10.7, 5.7]"
+     },
+     {
+      "name": "마지막 수축 거래량",
+      "status": "통과",
+      "value": "50일 평균의 0.91배"
+     },
+     {
+      "name": "핸들 위치(상단 절반, 15% 이내)",
+      "status": "통과",
+      "value": "위치 0.77, 깊이 4.0%"
+     },
+     {
+      "name": "컵 깊이·길이",
+      "status": "주의",
+      "value": "11.4688%, 50.0주"
+     },
+     {
+      "name": "피봇 위치(+5% 이내)",
+      "status": "통과",
+      "value": "-2.4%"
+     },
+     {
+      "name": "RS 라인 신고가",
+      "status": "주의",
+      "value": "RS 82.0"
+     },
+     {
+      "name": "기관 10곳 이상",
+      "status": "통과",
+      "value": "2311곳, 2026-12-03 2311곳에서 +0"
+     },
+     {
+      "name": "분기 EPS +25%",
+      "status": "탈락",
+      "value": "-42.4%"
+     },
+     {
+      "name": "매출 +25% 또는 가속",
+      "status": "탈락",
+      "value": "-0.4%"
+     },
+     {
+      "name": "ROE 17%",
+      "status": "통과",
+      "value": "38.9%"
+     },
+     {
+      "name": "세전이익률 18%",
+      "status": "통과",
+      "value": "19.6%"
+     },
+     {
+      "name": "연 EPS 3년 성장",
+      "status": "통과",
+      "value": "[-1.2, 16.99, 38.06]"
+     },
+     {
+      "name": "Code 33",
+      "status": "탈락",
+      "value": "이익 [312.9, 55.1, -44.5] 매출 [3.0, 11.8, 0.5] 이익률 [14.5, 17.6, 12.0]"
+     }
+    ],
+    "tally": {
+     "통과": 13,
+     "주의": 3,
+     "탈락": 3,
+     "확인불가": 0
     }
    },
    {
     "symbol": "BBY",
     "name": "Best Buy Co Inc",
-    "price": 103.87999725341797,
+    "price": 104.4800033569336,
     "pivot": 105.43000030517578,
     "buy_limit": 110.7,
     "stop": 97.52,
@@ -750,7 +1130,7 @@
      "뉴스: Best Buy (BBY) Tariff Refund Lifted Earnings As Warren Pushes FTC Review",
      "뉴스: Trump Says “Don’t Let the Dummies Fool You” on Tariffs. Walmart Gets Until February"
     ],
-    "pivot_dist": -1.470172671223752,
+    "pivot_dist": -0.9010689040048786,
     "pattern": "cup_with_handle",
     "rs": 95.0,
     "industry": "Specialty Retail",
@@ -813,7 +1193,7 @@
      {
       "name": "피봇 위치(+5% 이내)",
       "status": "통과",
-      "value": "-1.5%"
+      "value": "-0.9%"
      },
      {
       "name": "RS 라인 신고가",
@@ -828,7 +1208,7 @@
      {
       "name": "분기 EPS +25%",
       "status": "통과",
-      "value": "69.4%"
+      "value": "70.1%"
      },
      {
       "name": "매출 +25% 또는 가속",
@@ -847,8 +1227,8 @@
      },
      {
       "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
+      "status": "탈락",
+      "value": "[5.68, 4.28, 5.04]"
      },
      {
       "name": "Code 33",
@@ -859,274 +1239,144 @@
     "tally": {
      "통과": 12,
      "주의": 4,
-     "탈락": 2,
-     "확인불가": 1
+     "탈락": 3,
+     "확인불가": 0
     }
    },
    {
-    "symbol": "ONC",
-    "name": "BeOne Medicines Ltd ADR",
-    "price": 438.0,
-    "pivot": 418.3500061035156,
-    "buy_limit": 439.27,
-    "stop": 386.97,
+    "symbol": "KNTK",
+    "name": "Kinetik Holdings Inc",
+    "price": 58.20000076293945,
+    "pivot": 55.779998779296875,
+    "buy_limit": 58.57,
+    "stop": 51.6,
     "catalysts": [
-     "뉴스: 5 Standout Efficiency Stocks to Buy Now: TFIN, ONC, IPI, WWW, GEVO",
-     "뉴스: New Strong Buy Stocks for November 24th",
-     "뉴스: Up 15% since October: Inside the oncology stock beating healthcare"
+     "뉴스: Targa to buy Kinetik in $13.3bn midstream deal",
+     "뉴스: Targa's $13.3 Billion Kinetik Deal Could Fuel Its Next Phase of Cash Flow Growth",
+     "뉴스: Targa's $13.3B Kinetik Buyout to Boost Permian Growth Prospects"
     ],
-    "pivot_dist": 4.697022495470509,
+    "pivot_dist": 4.338476221947818,
     "pattern": "cup_with_handle",
-    "rs": 95.0,
-    "industry": "Biotechnology",
-    "group_rank": 145,
+    "rs": 93.0,
+    "industry": "Oil & Gas Midstream",
+    "group_rank": 56,
     "next_earnings": "2027-02-25",
-    "inst_pct": 34.8,
-    "shares_change_pct": 4.1,
+    "inst_pct": 94.4,
+    "shares_change_pct": 6.9,
     "last_bar": "2026-12-03",
     "checks": [
      {
       "name": "트렌드 템플릿(일봉 재계산)",
       "status": "통과",
-      "value": "고점 -0.1%, 저점 +72.8%"
+      "value": "고점 -4.5%, 저점 +86.4%"
      },
      {
       "name": "200일선 상승 기간",
-      "status": "주의",
-      "value": "57거래일"
+      "status": "통과",
+      "value": "211거래일"
      },
      {
       "name": "베이스 횟수(근사)",
-      "status": "통과",
-      "value": "1번째"
+      "status": "주의",
+      "value": "3번째"
      },
      {
       "name": "베이스 전 상승 30%",
       "status": "통과",
-      "value": "41.8%"
+      "value": "69.3%"
      },
      {
       "name": "업종 순위",
       "status": "주의",
-      "value": "145위"
+      "value": "56위"
      },
      {
       "name": "베이스 길이",
       "status": "주의",
-      "value": "37.0주 (cup_with_handle)"
+      "value": "62.0주 (cup_with_handle)"
      },
      {
       "name": "변동성 수축",
-      "status": "주의",
-      "value": "[9.4]"
+      "status": "통과",
+      "value": "[18.6, 7.4]"
      },
      {
       "name": "마지막 수축 거래량",
       "status": "통과",
-      "value": "50일 평균의 0.87배"
+      "value": "50일 평균의 0.71배"
      },
      {
       "name": "핸들 위치(상단 절반, 15% 이내)",
       "status": "통과",
-      "value": "위치 0.77, 깊이 8.0%"
+      "value": "위치 0.63, 깊이 14.1%"
      },
      {
       "name": "컵 깊이·길이",
       "status": "통과",
-      "value": "31.8682%, 37.0주"
+      "value": "33.9726%, 62.0주"
      },
      {
       "name": "피봇 위치(+5% 이내)",
       "status": "통과",
-      "value": "4.7%"
+      "value": "4.3%"
      },
      {
       "name": "돌파일 거래량 +50%",
       "status": "주의",
-      "value": "0.29배"
+      "value": "1.35배"
      },
      {
       "name": "RS 라인 신고가",
-      "status": "통과",
-      "value": "RS 95.0"
+      "status": "주의",
+      "value": "RS 93.0"
      },
      {
       "name": "기관 10곳 이상",
       "status": "통과",
-      "value": "438곳, 2026-12-03 438곳에서 +0"
+      "value": "456곳, 증감은 다음 실행부터"
      },
      {
       "name": "분기 EPS +25%",
       "status": "통과",
-      "value": "208.2%"
+      "value": "766.7%"
      },
      {
       "name": "매출 +25% 또는 가속",
-      "status": "통과",
-      "value": "33.8%"
+      "status": "탈락",
+      "value": "22.7%"
      },
      {
       "name": "ROE 17%",
       "status": "통과",
-      "value": "18.4%"
+      "value": "21.4%"
      },
      {
       "name": "세전이익률 18%",
-      "status": "탈락",
-      "value": "7.8%"
+      "status": "통과",
+      "value": "32.7%"
      },
      {
       "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
+      "status": "탈락",
+      "value": "[2.38, 1.02, 2.63]"
      },
      {
       "name": "Code 33",
       "status": "탈락",
-      "value": "이익 [17802.1, 151.3, 208.2] 매출 [35.5, 29.6, 33.8] 이익률 [15.0, 13.9, 20.4]"
+      "value": "이익 [-127.2, 109.5, 319.5] 매출 [-7.5, 36.3, 22.7] 이익률 [-0.4, 8.5, 3.9]"
      }
     ],
     "tally": {
      "통과": 12,
      "주의": 5,
-     "탈락": 2,
-     "확인불가": 1
-    }
-   },
-   {
-    "symbol": "NDAQ",
-    "name": "Nasdaq Inc",
-    "price": 112.91999816894531,
-    "pivot": 110.43000030517578,
-    "buy_limit": 115.95,
-    "stop": 102.15,
-    "catalysts": [
-     "뉴스: QQQ vs. SPMO: Two Different Ways to Bet Big on Tech Right Now",
-     "뉴스: Can Extended Trading and Treasury Clearing Boost CME Group's Growth?",
-     "뉴스: Robinhood Steals the Weekend: Extended Trading Hours Reportedly Coming in January"
-    ],
-    "pivot_dist": 2.2548201185260948,
-    "pattern": "cup_with_handle",
-    "rs": 91.0,
-    "industry": "Financial Data & Stock Exchanges",
-    "group_rank": 124,
-    "next_earnings": "2027-01-28",
-    "inst_pct": 87.5,
-    "shares_change_pct": -0.9,
-    "last_bar": "2026-12-03",
-    "checks": [
-     {
-      "name": "트렌드 템플릿(일봉 재계산)",
-      "status": "통과",
-      "value": "고점 -1.8%, 저점 +46.3%"
-     },
-     {
-      "name": "200일선 상승 기간",
-      "status": "주의",
-      "value": "29거래일"
-     },
-     {
-      "name": "베이스 횟수(근사)",
-      "status": "통과",
-      "value": "0번째"
-     },
-     {
-      "name": "베이스 전 상승 30%",
-      "status": "통과",
-      "value": "46.0%"
-     },
-     {
-      "name": "업종 순위",
-      "status": "주의",
-      "value": "124위"
-     },
-     {
-      "name": "베이스 길이",
-      "status": "주의",
-      "value": "27.0주 (cup_with_handle)"
-     },
-     {
-      "name": "변동성 수축",
-      "status": "주의",
-      "value": "[7.9]"
-     },
-     {
-      "name": "마지막 수축 거래량",
-      "status": "주의",
-      "value": "50일 평균의 1.01배"
-     },
-     {
-      "name": "핸들 위치(상단 절반, 15% 이내)",
-      "status": "통과",
-      "value": "위치 0.75, 깊이 7.1%"
-     },
-     {
-      "name": "컵 깊이·길이",
-      "status": "통과",
-      "value": "17.7059%, 27.0주"
-     },
-     {
-      "name": "피봇 위치(+5% 이내)",
-      "status": "통과",
-      "value": "2.3%"
-     },
-     {
-      "name": "돌파일 거래량 +50%",
-      "status": "주의",
-      "value": "0.24배"
-     },
-     {
-      "name": "RS 라인 신고가",
-      "status": "통과",
-      "value": "RS 91.0"
-     },
-     {
-      "name": "기관 10곳 이상",
-      "status": "통과",
-      "value": "1605곳, 2026-12-03 1605곳에서 +0"
-     },
-     {
-      "name": "분기 EPS +25%",
-      "status": "통과",
-      "value": "27.7%"
-     },
-     {
-      "name": "매출 +25% 또는 가속",
-      "status": "탈락",
-      "value": "20.9%"
-     },
-     {
-      "name": "ROE 17%",
-      "status": "통과",
-      "value": "17.3%"
-     },
-     {
-      "name": "세전이익률 18%",
-      "status": "통과",
-      "value": "26.0%"
-     },
-     {
-      "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
-     },
-     {
-      "name": "Code 33",
-      "status": "탈락",
-      "value": "이익 [31.4, 12.2, 27.7] 매출 [2.0, 20.5, 20.9] 이익률 [24.3, 20.0, 22.6]"
-     }
-    ],
-    "tally": {
-     "통과": 11,
-     "주의": 6,
-     "탈락": 2,
-     "확인불가": 1
+     "탈락": 3,
+     "확인불가": 0
     }
    },
    {
     "symbol": "AMGN",
     "name": "AMGEN Inc",
-    "price": 484.82501220703125,
+    "price": 477.5199890136719,
     "pivot": 474.0,
     "buy_limit": 497.7,
     "stop": 438.45,
@@ -1135,11 +1385,11 @@
      "뉴스: The Dow Is Up 6.5% in 7 Days While Nvidia Drags Tech Down",
      "뉴스: Can Qulipta and Ubrelvy Expand AbbVie's Reach in the Migraine Market?"
     ],
-    "pivot_dist": 2.2837578495846516,
+    "pivot_dist": 0.7426137159645306,
     "pattern": "cup_with_handle",
-    "rs": 89.0,
+    "rs": 91.0,
     "industry": "Drug Manufacturers - General",
-    "group_rank": 145,
+    "group_rank": 140,
     "next_earnings": "2027-02-03",
     "inst_pct": 85.1,
     "shares_change_pct": 0.3,
@@ -1168,7 +1418,7 @@
      {
       "name": "업종 순위",
       "status": "주의",
-      "value": "145위"
+      "value": "140위"
      },
      {
       "name": "베이스 길이",
@@ -1198,17 +1448,17 @@
      {
       "name": "피봇 위치(+5% 이내)",
       "status": "통과",
-      "value": "2.3%"
+      "value": "0.7%"
      },
      {
       "name": "돌파일 거래량 +50%",
       "status": "주의",
-      "value": "0.34배"
+      "value": "0.57배"
      },
      {
       "name": "RS 라인 신고가",
       "status": "주의",
-      "value": "RS 89.0"
+      "value": "RS 91.0"
      },
      {
       "name": "기관 10곳 이상",
@@ -1218,7 +1468,7 @@
      {
       "name": "분기 EPS +25%",
       "status": "주의",
-      "value": "20.1%"
+      "value": "19.4%"
      },
      {
       "name": "매출 +25% 또는 가속",
@@ -1237,8 +1487,8 @@
      },
      {
       "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
+      "status": "탈락",
+      "value": "[12.49, 7.56, 14.23]"
      },
      {
       "name": "Code 33",
@@ -1249,41 +1499,311 @@
     "tally": {
      "통과": 11,
      "주의": 6,
-     "탈락": 2,
-     "확인불가": 1
+     "탈락": 3,
+     "확인불가": 0
     }
    },
    {
-    "symbol": "APA",
-    "name": "APA Corp",
-    "price": 48.36000061035156,
-    "pivot": 48.880001068115234,
-    "buy_limit": 51.32,
-    "stop": 45.21,
+    "symbol": "NDAQ",
+    "name": "Nasdaq Inc",
+    "price": 111.58000183105469,
+    "pivot": 110.43000030517578,
+    "buy_limit": 115.95,
+    "stop": 102.15,
     "catalysts": [
-     "뉴스: 4 Stocks Trading Near 52-Week High With More Upside Potential",
-     "뉴스: Can APA (APA) Run Higher on Rising Earnings Estimates?",
-     "뉴스: Oil Prices Stay High: Can NOG Fully Capture the Earnings Upside?"
+     "뉴스: Nasdaq (NDAQ) Partners To Help Japanese Issuers Reach Global Investors",
+     "뉴스: Did 23 Hour Trading Just Shift Nasdaq's (NDAQ) Investment Narrative?",
+     "뉴스: Wall Street Is Preparing for a Stock Market That Never Sleeps"
     ],
-    "pivot_dist": -7.528642031017208,
-    "pattern": "3c",
-    "rs": 84.0,
-    "industry": "Oil & Gas E&P",
-    "group_rank": 137,
-    "next_earnings": "2027-02-25",
-    "inst_pct": 109.4,
-    "shares_change_pct": -3.4,
+    "pivot_dist": 1.0413850608538,
+    "pattern": "cup_with_handle",
+    "rs": 90.0,
+    "industry": "Financial Data & Stock Exchanges",
+    "group_rank": 143,
+    "next_earnings": "2027-01-28",
+    "inst_pct": 87.5,
+    "shares_change_pct": -0.9,
     "last_bar": "2026-12-03",
     "checks": [
      {
       "name": "트렌드 템플릿(일봉 재계산)",
+      "status": "통과",
+      "value": "고점 -1.8%, 저점 +46.3%"
+     },
+     {
+      "name": "200일선 상승 기간",
+      "status": "주의",
+      "value": "29거래일"
+     },
+     {
+      "name": "베이스 횟수(근사)",
+      "status": "통과",
+      "value": "0번째"
+     },
+     {
+      "name": "베이스 전 상승 30%",
+      "status": "통과",
+      "value": "46.0%"
+     },
+     {
+      "name": "업종 순위",
+      "status": "주의",
+      "value": "143위"
+     },
+     {
+      "name": "베이스 길이",
+      "status": "주의",
+      "value": "27.0주 (cup_with_handle)"
+     },
+     {
+      "name": "변동성 수축",
+      "status": "주의",
+      "value": "[7.9]"
+     },
+     {
+      "name": "마지막 수축 거래량",
+      "status": "주의",
+      "value": "50일 평균의 1.01배"
+     },
+     {
+      "name": "핸들 위치(상단 절반, 15% 이내)",
+      "status": "통과",
+      "value": "위치 0.75, 깊이 7.1%"
+     },
+     {
+      "name": "컵 깊이·길이",
+      "status": "통과",
+      "value": "17.7059%, 27.0주"
+     },
+     {
+      "name": "피봇 위치(+5% 이내)",
+      "status": "통과",
+      "value": "1.0%"
+     },
+     {
+      "name": "돌파일 거래량 +50%",
+      "status": "주의",
+      "value": "0.89배"
+     },
+     {
+      "name": "RS 라인 신고가",
+      "status": "주의",
+      "value": "RS 90.0"
+     },
+     {
+      "name": "기관 10곳 이상",
+      "status": "통과",
+      "value": "1604곳, 2026-12-03 1605곳에서 -1"
+     },
+     {
+      "name": "기관 수 증가",
+      "status": "주의",
+      "value": "-1곳"
+     },
+     {
+      "name": "분기 EPS +25%",
+      "status": "통과",
+      "value": "31.5%"
+     },
+     {
+      "name": "매출 +25% 또는 가속",
       "status": "탈락",
-      "value": "고점 -14.7%, 저점 +100.0%"
+      "value": "20.9%"
+     },
+     {
+      "name": "ROE 17%",
+      "status": "통과",
+      "value": "17.3%"
+     },
+     {
+      "name": "세전이익률 18%",
+      "status": "통과",
+      "value": "26.0%"
+     },
+     {
+      "name": "연 EPS 3년 성장",
+      "status": "탈락",
+      "value": "[2.08, 1.93, 3.09]"
+     },
+     {
+      "name": "Code 33",
+      "status": "탈락",
+      "value": "이익 [31.4, 12.2, 27.7] 매출 [2.0, 20.5, 20.9] 이익률 [24.3, 20.0, 22.6]"
+     }
+    ],
+    "tally": {
+     "통과": 10,
+     "주의": 8,
+     "탈락": 3,
+     "확인불가": 0
+    }
+   },
+   {
+    "symbol": "SPOT",
+    "name": "Spotify Technology SA",
+    "price": 630.3900146484375,
+    "pivot": 616.5640258789062,
+    "buy_limit": 647.39,
+    "stop": 570.32,
+    "catalysts": [
+     "뉴스: Spotify “on Fire” and Could Hit $1,000 per Share in Five Years, Predicts Josh Brown. Here’s What It Takes",
+     "뉴스: Why Is Calix (CALX) Up 3.3% Since Last Earnings Report?",
+     "뉴스: Spotify Wrapped became a marketing phenomenon every company wanted to copy. Now it must get the AI balance right"
+    ],
+    "pivot_dist": 2.24242547232989,
+    "pattern": "cup_with_handle",
+    "rs": 86.0,
+    "industry": "Internet Content & Information",
+    "group_rank": 118,
+    "next_earnings": "2027-02-09",
+    "inst_pct": 70.2,
+    "shares_change_pct": 1.0,
+    "last_bar": "2026-12-03",
+    "checks": [
+     {
+      "name": "트렌드 템플릿(일봉 재계산)",
+      "status": "통과",
+      "value": "고점 -1.0%, 저점 +55.5%"
+     },
+     {
+      "name": "200일선 상승 기간",
+      "status": "주의",
+      "value": "26거래일"
+     },
+     {
+      "name": "베이스 횟수(근사)",
+      "status": "통과",
+      "value": "0번째"
+     },
+     {
+      "name": "베이스 전 상승 30%",
+      "status": "통과",
+      "value": "54.4%"
+     },
+     {
+      "name": "업종 순위",
+      "status": "주의",
+      "value": "118위"
+     },
+     {
+      "name": "베이스 길이",
+      "status": "통과",
+      "value": "9.0주 (cup_with_handle)"
+     },
+     {
+      "name": "변동성 수축",
+      "status": "주의",
+      "value": "[9.7]"
+     },
+     {
+      "name": "마지막 수축 거래량",
+      "status": "통과",
+      "value": "50일 평균의 0.86배"
+     },
+     {
+      "name": "핸들 위치(상단 절반, 15% 이내)",
+      "status": "통과",
+      "value": "위치 0.62, 깊이 7.0%"
+     },
+     {
+      "name": "컵 깊이·길이",
+      "status": "통과",
+      "value": "18.3594%, 9.0주"
+     },
+     {
+      "name": "피봇 위치(+5% 이내)",
+      "status": "통과",
+      "value": "2.2%"
+     },
+     {
+      "name": "돌파일 거래량 +50%",
+      "status": "주의",
+      "value": "0.47배"
+     },
+     {
+      "name": "RS 라인 신고가",
+      "status": "주의",
+      "value": "RS 86.0"
+     },
+     {
+      "name": "기관 10곳 이상",
+      "status": "통과",
+      "value": "1876곳, 2026-12-03 1877곳에서 -1"
+     },
+     {
+      "name": "기관 수 증가",
+      "status": "주의",
+      "value": "-1곳"
+     },
+     {
+      "name": "분기 EPS +25%",
+      "status": "탈락",
+      "value": "-24.4%"
+     },
+     {
+      "name": "매출 +25% 또는 가속",
+      "status": "탈락",
+      "value": "16.3%"
+     },
+     {
+      "name": "ROE 17%",
+      "status": "통과",
+      "value": "35.8%"
+     },
+     {
+      "name": "세전이익률 18%",
+      "status": "탈락",
+      "value": "12.9%"
+     },
+     {
+      "name": "연 EPS 3년 성장",
+      "status": "통과",
+      "value": "[-2.73, 5.5, 10.51]"
+     },
+     {
+      "name": "Code 33",
+      "status": "확인불가",
+      "value": "분기 5개"
+     }
+    ],
+    "tally": {
+     "통과": 11,
+     "주의": 6,
+     "탈락": 3,
+     "확인불가": 1
+    }
+   },
+   {
+    "symbol": "BTSG",
+    "name": "BrightSpring Health Services Inc",
+    "price": 67.37999725341797,
+    "pivot": 69.33499908447266,
+    "buy_limit": 72.8,
+    "stop": 64.13,
+    "catalysts": [
+     "뉴스: Is BrightSpring Health Services, Inc. (BTSG) Stock Outpacing Its Medical Peers This Year?",
+     "뉴스: Cigna Stock Trades at a Discount: Should Investors Hold or Buy?",
+     "뉴스: Here's Why Pediatrix Medical Stock Is a Compelling Buy Now"
+    ],
+    "pivot_dist": -2.8196464366760265,
+    "pattern": "3c",
+    "rs": 87.0,
+    "industry": "Health Information Services",
+    "group_rank": 15,
+    "next_earnings": "2027-02-26",
+    "inst_pct": 109.9,
+    "shares_change_pct": 10.3,
+    "last_bar": "2026-12-03",
+    "checks": [
+     {
+      "name": "트렌드 템플릿(일봉 재계산)",
+      "status": "통과",
+      "value": "고점 -8.6%, 저점 +96.4%"
      },
      {
       "name": "200일선 상승 기간",
       "status": "통과",
-      "value": "268거래일"
+      "value": "297거래일"
      },
      {
       "name": "베이스 횟수(근사)",
@@ -1293,330 +1813,80 @@
      {
       "name": "베이스 전 상승 30%",
       "status": "통과",
-      "value": "116.0%"
+      "value": "376.3%"
      },
      {
       "name": "업종 순위",
-      "status": "주의",
-      "value": "137위"
+      "status": "통과",
+      "value": "15위"
      },
      {
       "name": "패턴 3c",
       "status": "통과",
-      "value": "앞선 상승 +134%, 조정 19%, 컵 위치 0.23, 최근 폭 9.6%"
+      "value": "앞선 상승 +223%, 조정 26%, 컵 위치 0.66, 최근 폭 8.8%"
      },
      {
       "name": "마지막 수축 거래량",
       "status": "통과",
-      "value": "50일 평균의 0.95배"
+      "value": "50일 평균의 0.99배"
      },
      {
       "name": "피봇 위치(+5% 이내)",
       "status": "통과",
-      "value": "-7.5%"
+      "value": "-2.8%"
      },
      {
       "name": "RS 라인 신고가",
       "status": "주의",
-      "value": "RS 84.0"
+      "value": "RS 87.0"
      },
      {
       "name": "기관 10곳 이상",
       "status": "통과",
-      "value": "1164곳, 2026-12-01 1164곳에서 +0"
+      "value": "631곳, 2026-12-03 631곳에서 +0"
      },
      {
       "name": "분기 EPS +25%",
       "status": "통과",
-      "value": "240.5%"
+      "value": "66.7%"
      },
      {
       "name": "매출 +25% 또는 가속",
       "status": "통과",
-      "value": "30.9%"
-     },
-     {
-      "name": "ROE 17%",
-      "status": "통과",
-      "value": "33.3%"
-     },
-     {
-      "name": "세전이익률 18%",
-      "status": "통과",
-      "value": "31.3%"
-     },
-     {
-      "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
-     },
-     {
-      "name": "Code 33",
-      "status": "확인불가",
-      "value": "분기 5개"
-     }
-    ],
-    "tally": {
-     "통과": 10,
-     "주의": 2,
-     "탈락": 2,
-     "확인불가": 2
-    }
-   },
-   {
-    "symbol": "BEN",
-    "name": "Franklin Templeton Inc",
-    "price": 34.939998626708984,
-    "pivot": 35.099998474121094,
-    "buy_limit": 36.85,
-    "stop": 32.47,
-    "catalysts": [
-     "뉴스: A 65-Year-Old With $500,000 in Franklin Templeton, Iron Mountain and First American Financial Collects $1,583 a Month in Dividends. How Safe Is Each Check?",
-     "뉴스: What the Latest Fund Family Takeover Means for Investors",
-     "뉴스: Top 3 Dividend Stocks To Watch In November 2026"
-    ],
-    "pivot_dist": -0.45584004093355096,
-    "pattern": "cup_with_handle",
-    "rs": 92.0,
-    "industry": "Asset Management",
-    "group_rank": 105,
-    "next_earnings": "2027-01-29",
-    "inst_pct": 49.1,
-    "shares_change_pct": -1.6,
-    "last_bar": "2026-12-03",
-    "checks": [
-     {
-      "name": "트렌드 템플릿(일봉 재계산)",
-      "status": "통과",
-      "value": "고점 -5.7%, 저점 +62.2%"
-     },
-     {
-      "name": "200일선 상승 기간",
-      "status": "통과",
-      "value": "297거래일"
-     },
-     {
-      "name": "베이스 횟수(근사)",
-      "status": "통과",
-      "value": "2번째"
-     },
-     {
-      "name": "베이스 전 상승 30%",
-      "status": "통과",
-      "value": "90.2%"
-     },
-     {
-      "name": "업종 순위",
-      "status": "주의",
-      "value": "105위"
-     },
-     {
-      "name": "베이스 길이",
-      "status": "주의",
-      "value": "54.0주 (cup_with_handle)"
-     },
-     {
-      "name": "변동성 수축",
-      "status": "통과",
-      "value": "[13.4, 4.1]"
-     },
-     {
-      "name": "마지막 수축 거래량",
-      "status": "통과",
-      "value": "50일 평균의 0.62배"
-     },
-     {
-      "name": "핸들 위치(상단 절반, 15% 이내)",
-      "status": "통과",
-      "value": "위치 0.6, 깊이 14.3%"
-     },
-     {
-      "name": "컵 깊이·길이",
-      "status": "통과",
-      "value": "19.0567%, 54.0주"
-     },
-     {
-      "name": "피봇 위치(+5% 이내)",
-      "status": "통과",
-      "value": "-0.5%"
-     },
-     {
-      "name": "RS 라인 신고가",
-      "status": "주의",
-      "value": "RS 92.0"
-     },
-     {
-      "name": "기관 10곳 이상",
-      "status": "통과",
-      "value": "946곳, 증감은 다음 실행부터"
-     },
-     {
-      "name": "분기 EPS +25%",
-      "status": "통과",
-      "value": "223.2%"
-     },
-     {
-      "name": "매출 +25% 또는 가속",
-      "status": "탈락",
-      "value": "3.9%"
+      "value": "26.4%"
      },
      {
       "name": "ROE 17%",
       "status": "탈락",
-      "value": "10.4%"
+      "value": "15.5%"
      },
      {
       "name": "세전이익률 18%",
-      "status": "통과",
-      "value": "20.2%"
+      "status": "탈락",
+      "value": "1.1%"
      },
      {
       "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
+      "status": "통과",
+      "value": "[-0.9, -0.09, 0.87]"
      },
      {
       "name": "Code 33",
       "status": "탈락",
-      "value": "이익 [77.1, 85.8, 223.2] 매출 [8.7, 14.3, 3.9] 이익률 [11.7, 7.3, 15.6]"
+      "value": "이익 [403.6, 198.8, 79.3] 매출 [25.6, 23.0, 26.4] 이익률 [4.1, 2.2, 2.4]"
      }
     ],
     "tally": {
-     "통과": 12,
-     "주의": 3,
-     "탈락": 3,
-     "확인불가": 1
-    }
-   },
-   {
-    "symbol": "ALL",
-    "name": "Allstate Corp",
-    "price": 264.69000244140625,
-    "pivot": 269.5400085449219,
-    "buy_limit": 283.02,
-    "stop": 249.32,
-    "catalysts": [
-     "뉴스: Allstate (ALL) Stock Looks Below Fair Value After Catastrophe Losses",
-     "뉴스: What Is Going On With Allstate (ALL)?",
-     "뉴스: Berkshire Hathaway Stock Puts High Quality US Value Stocks Back In Focus"
-    ],
-    "pivot_dist": -1.799364083164417,
-    "pattern": "cup_with_handle",
-    "rs": 83.0,
-    "industry": "Insurance - Property & Casualty",
-    "group_rank": 35,
-    "next_earnings": "2027-02-04",
-    "inst_pct": 84.4,
-    "shares_change_pct": -1.8,
-    "last_bar": "2026-12-03",
-    "checks": [
-     {
-      "name": "트렌드 템플릿(일봉 재계산)",
-      "status": "통과",
-      "value": "고점 -6.1%, 저점 +40.1%"
-     },
-     {
-      "name": "200일선 상승 기간",
-      "status": "통과",
-      "value": "217거래일"
-     },
-     {
-      "name": "베이스 횟수(근사)",
-      "status": "통과",
-      "value": "1번째"
-     },
-     {
-      "name": "베이스 전 상승 30%",
-      "status": "통과",
-      "value": "52.4%"
-     },
-     {
-      "name": "업종 순위",
-      "status": "통과",
-      "value": "35위"
-     },
-     {
-      "name": "베이스 길이",
-      "status": "주의",
-      "value": "50.0주 (cup_with_handle)"
-     },
-     {
-      "name": "변동성 수축",
-      "status": "통과",
-      "value": "[10.7, 5.7]"
-     },
-     {
-      "name": "마지막 수축 거래량",
-      "status": "통과",
-      "value": "50일 평균의 0.91배"
-     },
-     {
-      "name": "핸들 위치(상단 절반, 15% 이내)",
-      "status": "통과",
-      "value": "위치 0.77, 깊이 4.0%"
-     },
-     {
-      "name": "컵 깊이·길이",
-      "status": "주의",
-      "value": "11.4688%, 50.0주"
-     },
-     {
-      "name": "피봇 위치(+5% 이내)",
-      "status": "통과",
-      "value": "-1.8%"
-     },
-     {
-      "name": "RS 라인 신고가",
-      "status": "주의",
-      "value": "RS 83.0"
-     },
-     {
-      "name": "기관 10곳 이상",
-      "status": "통과",
-      "value": "2311곳, 2026-12-03 2311곳에서 +0"
-     },
-     {
-      "name": "분기 EPS +25%",
-      "status": "탈락",
-      "value": "-44.5%"
-     },
-     {
-      "name": "매출 +25% 또는 가속",
-      "status": "탈락",
-      "value": "-0.4%"
-     },
-     {
-      "name": "ROE 17%",
-      "status": "통과",
-      "value": "38.9%"
-     },
-     {
-      "name": "세전이익률 18%",
-      "status": "통과",
-      "value": "19.6%"
-     },
-     {
-      "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
-     },
-     {
-      "name": "Code 33",
-      "status": "탈락",
-      "value": "이익 [312.9, 55.1, -44.5] 매출 [3.0, 11.8, 0.5] 이익률 [14.5, 17.6, 12.0]"
-     }
-    ],
-    "tally": {
-     "통과": 12,
-     "주의": 3,
-     "탈락": 3,
-     "확인불가": 1
+     "통과": 11,
+     "주의": 1,
+     "탈락": 4,
+     "확인불가": 0
     }
    },
    {
     "symbol": "CON",
     "name": "Concentra Group Holdings Parent Inc",
-    "price": 43.3849983215332,
+    "price": 42.880001068115234,
     "pivot": 43.79999923706055,
     "buy_limit": 45.99,
     "stop": 40.51,
@@ -1625,11 +1895,11 @@
      "뉴스: 3 Medical Service Stocks Poised to Withstand Staffing Pressures",
      "뉴스: Is BioRad Laboratories (BIO) Outperforming Other Medical Stocks This Year?"
     ],
-    "pivot_dist": -0.9474906912240275,
+    "pivot_dist": -2.1004524771015824,
     "pattern": "cup_with_handle",
     "rs": 96.0,
     "industry": "Medical Care Facilities",
-    "group_rank": 65,
+    "group_rank": 57,
     "next_earnings": "2027-02-26",
     "inst_pct": 92.3,
     "shares_change_pct": 0.4,
@@ -1658,7 +1928,7 @@
      {
       "name": "업종 순위",
       "status": "주의",
-      "value": "65위"
+      "value": "57위"
      },
      {
       "name": "베이스 길이",
@@ -1688,7 +1958,7 @@
      {
       "name": "피봇 위치(+5% 이내)",
       "status": "통과",
-      "value": "-0.9%"
+      "value": "-2.1%"
      },
      {
       "name": "RS 라인 신고가",
@@ -1703,7 +1973,7 @@
      {
       "name": "분기 EPS +25%",
       "status": "통과",
-      "value": "36.5%"
+      "value": "36.8%"
      },
      {
       "name": "매출 +25% 또는 가속",
@@ -1722,8 +1992,8 @@
      },
      {
       "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
+      "status": "탈락",
+      "value": "[1.42, 1.46, 1.3]"
      },
      {
       "name": "Code 33",
@@ -1734,14 +2004,14 @@
     "tally": {
      "통과": 11,
      "주의": 4,
-     "탈락": 3,
-     "확인불가": 1
+     "탈락": 4,
+     "확인불가": 0
     }
    },
    {
     "symbol": "AER",
     "name": "Aercap Holdings NV",
-    "price": 177.1199951171875,
+    "price": 177.5500030517578,
     "pivot": 175.91000366210938,
     "buy_limit": 184.71,
     "stop": 162.72,
@@ -1750,11 +2020,11 @@
      "뉴스: Ryanair's Traffic Numbers for November 2026 Remain Flat Year Over Year",
      "뉴스: AER vs. WAB: Which Stock Is the Better Value Option?"
     ],
-    "pivot_dist": 0.6878468704953785,
+    "pivot_dist": 0.9322945571637719,
     "pattern": "cup_with_handle",
-    "rs": 94.0,
+    "rs": 93.0,
     "industry": "Rental & Leasing Services",
-    "group_rank": 9,
+    "group_rank": 7,
     "next_earnings": "2027-02-05",
     "inst_pct": 97.6,
     "shares_change_pct": -12.9,
@@ -1783,7 +2053,7 @@
      {
       "name": "업종 순위",
       "status": "통과",
-      "value": "9위"
+      "value": "7위"
      },
      {
       "name": "베이스 길이",
@@ -1813,17 +2083,17 @@
      {
       "name": "피봇 위치(+5% 이내)",
       "status": "통과",
-      "value": "0.7%"
+      "value": "0.9%"
      },
      {
       "name": "돌파일 거래량 +50%",
       "status": "주의",
-      "value": "0.19배"
+      "value": "0.79배"
      },
      {
       "name": "RS 라인 신고가",
       "status": "통과",
-      "value": "RS 94.0"
+      "value": "RS 93.0"
      },
      {
       "name": "기관 10곳 이상",
@@ -1833,7 +2103,7 @@
      {
       "name": "분기 EPS +25%",
       "status": "탈락",
-      "value": "-22.0%"
+      "value": "-11.6%"
      },
      {
       "name": "매출 +25% 또는 가속",
@@ -1852,8 +2122,8 @@
      },
      {
       "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
+      "status": "탈락",
+      "value": "[13.78, 10.79, 21.3]"
      },
      {
       "name": "Code 33",
@@ -1864,41 +2134,171 @@
     "tally": {
      "통과": 12,
      "주의": 4,
-     "탈락": 3,
-     "확인불가": 1
+     "탈락": 4,
+     "확인불가": 0
     }
    },
    {
-    "symbol": "PYPL",
-    "name": "PayPal Holdings Inc",
-    "price": 60.36000061035156,
-    "pivot": 60.6349983215332,
-    "buy_limit": 63.67,
-    "stop": 56.09,
+    "symbol": "TOST",
+    "name": "Toast Inc",
+    "price": 35.650001525878906,
+    "pivot": 35.22999954223633,
+    "buy_limit": 36.99,
+    "stop": 32.59,
     "catalysts": [
-     "뉴스: PayPal Stock Is Down 81% From Its Record. Time to Buy the Dip?",
-     "뉴스: How PayPal is wooing merchants",
-     "뉴스: Cathie Wood, Dan Loeb and Another Famous Investor Own Block. Here’s Who Bought Recently"
+     "뉴스: Toast (TOST) Stock May Be 14% Undervalued On Hotel Tech Deal",
+     "뉴스: Should Earnings Beat Require Action From Toast (TOST) Investors?",
+     "뉴스: Toast (TOST) Could Be 23% Undervalued On Raised Full Year Guidance"
     ],
-    "pivot_dist": -0.45352967558998214,
+    "pivot_dist": 1.1921714138515633,
     "pattern": "cup_with_handle",
-    "rs": 88.0,
-    "industry": "Credit Services",
-    "group_rank": 40,
-    "next_earnings": "2027-02-02",
-    "inst_pct": 77.6,
-    "shares_change_pct": -7.4,
+    "rs": 86.0,
+    "industry": "Software - Infrastructure",
+    "group_rank": 51,
+    "next_earnings": "2027-02-12",
+    "inst_pct": 95.4,
+    "shares_change_pct": 3.0,
     "last_bar": "2026-12-03",
     "checks": [
      {
       "name": "트렌드 템플릿(일봉 재계산)",
       "status": "통과",
-      "value": "고점 -8.4%, 저점 +52.2%"
+      "value": "고점 -4.8%, 저점 +60.1%"
      },
      {
       "name": "200일선 상승 기간",
+      "status": "탈락",
+      "value": "20거래일"
+     },
+     {
+      "name": "베이스 횟수(근사)",
+      "status": "통과",
+      "value": "1번째"
+     },
+     {
+      "name": "베이스 전 상승 30%",
+      "status": "통과",
+      "value": "67.1%"
+     },
+     {
+      "name": "업종 순위",
       "status": "주의",
-      "value": "23거래일"
+      "value": "51위"
+     },
+     {
+      "name": "베이스 길이",
+      "status": "통과",
+      "value": "25.0주 (cup_with_handle)"
+     },
+     {
+      "name": "변동성 수축",
+      "status": "통과",
+      "value": "[22.9, 12.9]"
+     },
+     {
+      "name": "마지막 수축 거래량",
+      "status": "주의",
+      "value": "50일 평균의 1.11배"
+     },
+     {
+      "name": "핸들 위치(상단 절반, 15% 이내)",
+      "status": "통과",
+      "value": "위치 0.56, 깊이 11.0%"
+     },
+     {
+      "name": "컵 깊이·길이",
+      "status": "통과",
+      "value": "28.3092%, 25.0주"
+     },
+     {
+      "name": "피봇 위치(+5% 이내)",
+      "status": "통과",
+      "value": "1.2%"
+     },
+     {
+      "name": "돌파일 거래량 +50%",
+      "status": "주의",
+      "value": "1.13배"
+     },
+     {
+      "name": "RS 라인 신고가",
+      "status": "주의",
+      "value": "RS 86.0"
+     },
+     {
+      "name": "기관 10곳 이상",
+      "status": "통과",
+      "value": "1115곳, 2026-12-03 1115곳에서 +0"
+     },
+     {
+      "name": "분기 EPS +25%",
+      "status": "통과",
+      "value": "81.2%"
+     },
+     {
+      "name": "매출 +25% 또는 가속",
+      "status": "탈락",
+      "value": "21.3%"
+     },
+     {
+      "name": "ROE 17%",
+      "status": "통과",
+      "value": "25.6%"
+     },
+     {
+      "name": "세전이익률 18%",
+      "status": "탈락",
+      "value": "5.6%"
+     },
+     {
+      "name": "연 EPS 3년 성장",
+      "status": "통과",
+      "value": "[-0.47, 0.03, 0.56]"
+     },
+     {
+      "name": "Code 33",
+      "status": "탈락",
+      "value": "이익 [125.0, 92.5, 61.0] 매출 [21.9, 23.1, 21.3] 이익률 [7.7, 8.1, 8.5]"
+     }
+    ],
+    "tally": {
+     "통과": 12,
+     "주의": 4,
+     "탈락": 4,
+     "확인불가": 0
+    }
+   },
+   {
+    "symbol": "USFD",
+    "name": "US Foods Holding Corp",
+    "price": 113.43000030517578,
+    "pivot": 110.97000122070312,
+    "buy_limit": 116.52,
+    "stop": 102.65,
+    "catalysts": [
+     "뉴스: Artisan Partners Trimmed Its Position in US Foods (USFD) After a Strong Rally",
+     "뉴스: iShares Core S&P Mid-Cap ETF (IJH) Sells UTHR and USFD on Wednesday",
+     "뉴스: SPDR S&P MidCap 400 (MDY) Sells United Therapeutics and US Foods on Nov. 25"
+    ],
+    "pivot_dist": 2.2168145060934776,
+    "pattern": "cup_with_handle",
+    "rs": 93.0,
+    "industry": "Food Distribution",
+    "group_rank": 35,
+    "next_earnings": "2027-02-11",
+    "inst_pct": 113.1,
+    "shares_change_pct": -4.3,
+    "last_bar": "2026-12-03",
+    "checks": [
+     {
+      "name": "트렌드 템플릿(일봉 재계산)",
+      "status": "통과",
+      "value": "고점 -0.0%, 저점 +53.0%"
+     },
+     {
+      "name": "200일선 상승 기간",
+      "status": "통과",
+      "value": "132거래일"
      },
      {
       "name": "베이스 횟수(근사)",
@@ -1908,95 +2308,95 @@
      {
       "name": "베이스 전 상승 30%",
       "status": "통과",
-      "value": "64.1%"
+      "value": "61.3%"
      },
      {
       "name": "업종 순위",
       "status": "통과",
-      "value": "40위"
+      "value": "35위"
      },
      {
       "name": "베이스 길이",
       "status": "주의",
-      "value": "28.0주 (cup_with_handle)"
+      "value": "47.0주 (cup_with_handle)"
      },
      {
       "name": "변동성 수축",
-      "status": "통과",
-      "value": "[18.8, 12.8, 5.5]"
-     },
-     {
-      "name": "마지막 수축 거래량",
       "status": "주의",
-      "value": "50일 평균의 1.05배"
+      "value": "[]"
      },
      {
       "name": "핸들 위치(상단 절반, 15% 이내)",
       "status": "통과",
-      "value": "위치 0.58, 깊이 12.4%"
+      "value": "위치 0.81, 깊이 4.9%"
      },
      {
       "name": "컵 깊이·길이",
-      "status": "통과",
-      "value": "23.1358%, 28.0주"
+      "status": "주의",
+      "value": "12.9988%, 47.0주"
      },
      {
       "name": "피봇 위치(+5% 이내)",
       "status": "통과",
-      "value": "-0.5%"
+      "value": "2.2%"
+     },
+     {
+      "name": "돌파일 거래량 +50%",
+      "status": "주의",
+      "value": "0.61배"
      },
      {
       "name": "RS 라인 신고가",
       "status": "주의",
-      "value": "RS 88.0"
+      "value": "RS 93.0"
      },
      {
       "name": "기관 10곳 이상",
       "status": "통과",
-      "value": "2062곳, 2026-12-03 2062곳에서 +0"
+      "value": "919곳, 2026-12-03 919곳에서 +0"
      },
      {
       "name": "분기 EPS +25%",
-      "status": "탈락",
-      "value": "-14.0%"
+      "status": "통과",
+      "value": "49.3%"
      },
      {
       "name": "매출 +25% 또는 가속",
       "status": "탈락",
-      "value": "2.0%"
+      "value": "2.1%"
      },
      {
       "name": "ROE 17%",
       "status": "통과",
-      "value": "23.8%"
+      "value": "18.0%"
      },
      {
       "name": "세전이익률 18%",
-      "status": "통과",
-      "value": "19.0%"
+      "status": "탈락",
+      "value": "2.3%"
      },
      {
       "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
+      "status": "탈락",
+      "value": "[2.02, 2.02, 2.94]"
      },
      {
       "name": "Code 33",
       "status": "탈락",
-      "value": "이익 [-13.5, -12.5, -14.0] 매출 [7.2, 4.8, 2.0] 이익률 [13.3, 12.7, 12.5]"
+      "value": "이익 [0.9, 22.8, 42.5] 매출 [2.8, 4.5, 2.1] 이익률 [1.2, 2.6, 2.1]"
      }
     ],
     "tally": {
-     "통과": 11,
-     "주의": 4,
-     "탈락": 3,
-     "확인불가": 1
+     "통과": 10,
+     "주의": 5,
+     "탈락": 4,
+     "확인불가": 0
     }
    },
    {
     "symbol": "TTC",
     "name": "Toro Co",
-    "price": 106.48999786376953,
+    "price": 106.58999633789062,
     "pivot": 109.08000183105469,
     "buy_limit": 114.53,
     "stop": 100.9,
@@ -2005,11 +2405,11 @@
      "뉴스: Is Stanley Black & Decker Stock Really Cheap?",
      "뉴스: What Really Drove Deere Stock's 81% Rise?"
     ],
-    "pivot_dist": -2.3744077042615075,
+    "pivot_dist": -2.282733270412512,
     "pattern": "cup_with_handle",
-    "rs": 84.0,
+    "rs": 86.0,
     "industry": "Tools & Accessories",
-    "group_rank": 6,
+    "group_rank": 5,
     "next_earnings": "2026-12-16",
     "inst_pct": 96.2,
     "shares_change_pct": -3.5,
@@ -2038,7 +2438,7 @@
      {
       "name": "업종 순위",
       "status": "통과",
-      "value": "6위"
+      "value": "5위"
      },
      {
       "name": "베이스 길이",
@@ -2068,12 +2468,12 @@
      {
       "name": "피봇 위치(+5% 이내)",
       "status": "통과",
-      "value": "-2.4%"
+      "value": "-2.3%"
      },
      {
       "name": "RS 라인 신고가",
       "status": "주의",
-      "value": "RS 84.0"
+      "value": "RS 86.0"
      },
      {
       "name": "기관 10곳 이상",
@@ -2088,7 +2488,7 @@
      {
       "name": "분기 EPS +25%",
       "status": "통과",
-      "value": "43.9%"
+      "value": "50.0%"
      },
      {
       "name": "매출 +25% 또는 가속",
@@ -2107,8 +2507,8 @@
      },
      {
       "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
+      "status": "탈락",
+      "value": "[3.13, 4.01, 3.17]"
      },
      {
       "name": "Code 33",
@@ -2119,139 +2519,14 @@
     "tally": {
      "통과": 11,
      "주의": 5,
-     "탈락": 3,
-     "확인불가": 1
-    }
-   },
-   {
-    "symbol": "USFD",
-    "name": "US Foods Holding Corp",
-    "price": 111.44000244140625,
-    "pivot": 110.97000122070312,
-    "buy_limit": 116.52,
-    "stop": 102.65,
-    "catalysts": [
-     "뉴스: Artisan Partners Trimmed Its Position in US Foods (USFD) After a Strong Rally",
-     "뉴스: iShares Core S&P Mid-Cap ETF (IJH) Sells UTHR and USFD on Wednesday",
-     "뉴스: SPDR S&P MidCap 400 (MDY) Sells United Therapeutics and US Foods on Nov. 25"
-    ],
-    "pivot_dist": 0.42353898849506294,
-    "pattern": "cup_with_handle",
-    "rs": 90.0,
-    "industry": "Food Distribution",
-    "group_rank": 64,
-    "next_earnings": "2027-02-11",
-    "inst_pct": 113.1,
-    "shares_change_pct": -4.3,
-    "last_bar": "2026-12-03",
-    "checks": [
-     {
-      "name": "트렌드 템플릿(일봉 재계산)",
-      "status": "통과",
-      "value": "고점 -0.0%, 저점 +53.0%"
-     },
-     {
-      "name": "200일선 상승 기간",
-      "status": "통과",
-      "value": "132거래일"
-     },
-     {
-      "name": "베이스 횟수(근사)",
-      "status": "통과",
-      "value": "2번째"
-     },
-     {
-      "name": "베이스 전 상승 30%",
-      "status": "통과",
-      "value": "61.3%"
-     },
-     {
-      "name": "업종 순위",
-      "status": "주의",
-      "value": "64위"
-     },
-     {
-      "name": "베이스 길이",
-      "status": "주의",
-      "value": "47.0주 (cup_with_handle)"
-     },
-     {
-      "name": "변동성 수축",
-      "status": "주의",
-      "value": "[]"
-     },
-     {
-      "name": "핸들 위치(상단 절반, 15% 이내)",
-      "status": "통과",
-      "value": "위치 0.81, 깊이 4.9%"
-     },
-     {
-      "name": "컵 깊이·길이",
-      "status": "주의",
-      "value": "12.9988%, 47.0주"
-     },
-     {
-      "name": "피봇 위치(+5% 이내)",
-      "status": "통과",
-      "value": "0.4%"
-     },
-     {
-      "name": "돌파일 거래량 +50%",
-      "status": "주의",
-      "value": "0.15배"
-     },
-     {
-      "name": "RS 라인 신고가",
-      "status": "주의",
-      "value": "RS 90.0"
-     },
-     {
-      "name": "기관 10곳 이상",
-      "status": "통과",
-      "value": "919곳, 2026-12-03 919곳에서 +0"
-     },
-     {
-      "name": "분기 EPS +25%",
-      "status": "통과",
-      "value": "42.5%"
-     },
-     {
-      "name": "매출 +25% 또는 가속",
-      "status": "탈락",
-      "value": "2.1%"
-     },
-     {
-      "name": "ROE 17%",
-      "status": "통과",
-      "value": "18.0%"
-     },
-     {
-      "name": "세전이익률 18%",
-      "status": "탈락",
-      "value": "2.3%"
-     },
-     {
-      "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
-     },
-     {
-      "name": "Code 33",
-      "status": "탈락",
-      "value": "이익 [0.9, 22.8, 42.5] 매출 [2.8, 4.5, 2.1] 이익률 [1.2, 2.6, 2.1]"
-     }
-    ],
-    "tally": {
-     "통과": 9,
-     "주의": 6,
-     "탈락": 3,
-     "확인불가": 1
+     "탈락": 4,
+     "확인불가": 0
     }
    },
    {
     "symbol": "KDP",
     "name": "Keurig Dr Pepper Inc",
-    "price": 35.20000076293945,
+    "price": 34.9900016784668,
     "pivot": 36.91999816894531,
     "buy_limit": 38.77,
     "stop": 34.15,
@@ -2260,11 +2535,11 @@
      "뉴스: 4 Dividend Stocks Behind the Products Already in Your Shopping Cart",
      "뉴스: The Strategy Behind Coca-Cola’s Planned 8% Revenue Drop in 2027"
     ],
-    "pivot_dist": -4.658714765193593,
+    "pivot_dist": -5.227509713426536,
     "pattern": "cup_with_handle",
-    "rs": 81.0,
+    "rs": 85.0,
     "industry": "Beverages - Non-Alcoholic",
-    "group_rank": 54,
+    "group_rank": 31,
     "next_earnings": "2027-02-23",
     "inst_pct": 105.4,
     "shares_change_pct": 0.1,
@@ -2292,8 +2567,8 @@
      },
      {
       "name": "업종 순위",
-      "status": "주의",
-      "value": "54위"
+      "status": "통과",
+      "value": "31위"
      },
      {
       "name": "베이스 길이",
@@ -2323,12 +2598,12 @@
      {
       "name": "피봇 위치(+5% 이내)",
       "status": "통과",
-      "value": "-4.7%"
+      "value": "-5.2%"
      },
      {
       "name": "RS 라인 신고가",
       "status": "주의",
-      "value": "RS 81.0"
+      "value": "RS 85.0"
      },
      {
       "name": "기관 10곳 이상",
@@ -2337,8 +2612,8 @@
      },
      {
       "name": "분기 EPS +25%",
-      "status": "통과",
-      "value": "33.2%"
+      "status": "주의",
+      "value": "20.4%"
      },
      {
       "name": "매출 +25% 또는 가속",
@@ -2357,8 +2632,8 @@
      },
      {
       "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
+      "status": "탈락",
+      "value": "[1.55, 1.05, 1.53]"
      },
      {
       "name": "Code 33",
@@ -2369,121 +2644,106 @@
     "tally": {
      "통과": 9,
      "주의": 6,
-     "탈락": 3,
-     "확인불가": 1
+     "탈락": 4,
+     "확인불가": 0
     }
    },
    {
-    "symbol": "DSGX",
-    "name": "Descartes Systems Group Inc",
-    "price": 94.77999877929688,
-    "pivot": 96.23999786376953,
-    "buy_limit": 101.05,
-    "stop": 89.02,
+    "symbol": "JHX",
+    "name": "James Hardie Industries plc",
+    "price": 28.424999237060547,
+    "pivot": 29.3700008392334,
+    "buy_limit": 30.84,
+    "stop": 27.17,
     "catalysts": [
-     "뉴스: Descartes: 3 Key Takeaways for Long-Term Investors",
-     "뉴스: Descartes (DSGX) Q3 2027 Earnings Call Transcript",
-     "뉴스: The Descartes Systems Group Q3 Earnings Call Highlights"
+     "뉴스: Can JHX Turn Its Higher Cash Flow Target Into Faster Debt Reduction?",
+     "뉴스: Is JHX Worth Buying as Growth Gains Meet a Premium Stock Valuation?",
+     "뉴스: Knife River (KNF) Stock Is Up 7.1% Today Alongside Materials Peers"
     ],
-    "pivot_dist": -1.5170398138820895,
-    "pattern": "cup_with_handle",
-    "rs": 88.0,
-    "industry": "Software - Application",
-    "group_rank": 159,
-    "next_earnings": "2027-03-11",
-    "inst_pct": 97.5,
-    "shares_change_pct": 0.5,
+    "pivot_dist": -3.2005465005024214,
+    "pattern": "3c",
+    "rs": 83.0,
+    "industry": "Building Materials",
+    "group_rank": 28,
+    "next_earnings": "2027-02-10",
+    "inst_pct": 57.6,
+    "shares_change_pct": 35.0,
     "last_bar": "2026-12-03",
     "checks": [
      {
       "name": "트렌드 템플릿(일봉 재계산)",
-      "status": "탈락",
-      "value": "고점 -8.9%, 저점 +40.9%"
+      "status": "통과",
+      "value": "고점 -9.5%, 저점 +63.8%"
      },
      {
       "name": "200일선 상승 기간",
-      "status": "주의",
-      "value": "31거래일"
+      "status": "통과",
+      "value": "122거래일"
      },
      {
       "name": "베이스 횟수(근사)",
-      "status": "통과",
-      "value": "1번째"
+      "status": "주의",
+      "value": "3번째"
      },
      {
       "name": "베이스 전 상승 30%",
       "status": "통과",
-      "value": "54.7%"
+      "value": "59.4%"
      },
      {
       "name": "업종 순위",
-      "status": "주의",
-      "value": "159위"
-     },
-     {
-      "name": "베이스 길이",
       "status": "통과",
-      "value": "22.0주 (cup_with_handle)"
+      "value": "28위"
      },
      {
-      "name": "변동성 수축",
-      "status": "주의",
-      "value": "[13.0]"
+      "name": "패턴 3c",
+      "status": "통과",
+      "value": "앞선 상승 +91%, 조정 24%, 컵 위치 0.61, 최근 폭 7.4%"
      },
      {
       "name": "마지막 수축 거래량",
       "status": "통과",
-      "value": "50일 평균의 0.89배"
-     },
-     {
-      "name": "핸들 위치(상단 절반, 15% 이내)",
-      "status": "통과",
-      "value": "위치 0.6, 깊이 12.5%"
-     },
-     {
-      "name": "컵 깊이·길이",
-      "status": "통과",
-      "value": "19.0158%, 22.0주"
+      "value": "50일 평균의 0.64배"
      },
      {
       "name": "피봇 위치(+5% 이내)",
       "status": "통과",
-      "value": "-1.5%"
+      "value": "-3.2%"
      },
      {
       "name": "RS 라인 신고가",
       "status": "주의",
-      "value": "RS 88.0"
+      "value": "RS 83.0"
      },
      {
       "name": "기관 10곳 이상",
       "status": "통과",
-      "value": "558곳, 2026-12-03 558곳에서 +0"
+      "value": "505곳, 2026-12-03 505곳에서 +0"
      },
      {
       "name": "분기 EPS +25%",
-      "status": "통과",
-      "value": "31.6%"
+      "status": "주의",
+      "value": "20.0%"
      },
      {
       "name": "매출 +25% 또는 가속",
       "status": "탈락",
-      "value": "11.8%"
+      "value": "23.7%"
      },
      {
       "name": "ROE 17%",
       "status": "탈락",
-      "value": "11.9%"
+      "value": "5.5%"
      },
      {
       "name": "세전이익률 18%",
-      "status": "통과",
-      "value": "29.8%"
+      "status": "탈락",
+      "value": "4.3%"
      },
      {
       "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
+      "status": "탈락",
+      "value": "[1.16, 0.98, 0.19]"
      },
      {
       "name": "Code 33",
@@ -2492,16 +2752,16 @@
      }
     ],
     "tally": {
-     "통과": 10,
-     "주의": 4,
-     "탈락": 3,
-     "확인불가": 2
+     "통과": 8,
+     "주의": 3,
+     "탈락": 4,
+     "확인불가": 1
     }
    },
    {
     "symbol": "SONO",
     "name": "Sonos Inc",
-    "price": 18.770000457763672,
+    "price": 18.670000076293945,
     "pivot": 18.350000381469727,
     "buy_limit": 19.27,
     "stop": 16.97,
@@ -2510,11 +2770,11 @@
      "뉴스: Zacks Industry Outlook Highlights Sony, Dolby Laboratories and Sonos",
      "뉴스: 3 Audio Video Stocks to Watch Amid Favorable Industry Trends"
     ],
-    "pivot_dist": 2.2888287060640695,
+    "pivot_dist": 1.7438675104735266,
     "pattern": "cup_with_handle",
     "rs": 88.0,
     "industry": "Consumer Electronics",
-    "group_rank": 174,
+    "group_rank": 180,
     "next_earnings": "2027-02-03",
     "inst_pct": 103.6,
     "shares_change_pct": -2.1,
@@ -2543,7 +2803,7 @@
      {
       "name": "업종 순위",
       "status": "주의",
-      "value": "174위"
+      "value": "180위"
      },
      {
       "name": "베이스 길이",
@@ -2573,12 +2833,12 @@
      {
       "name": "피봇 위치(+5% 이내)",
       "status": "통과",
-      "value": "2.3%"
+      "value": "1.7%"
      },
      {
       "name": "돌파일 거래량 +50%",
       "status": "주의",
-      "value": "0.34배"
+      "value": "0.82배"
      },
      {
       "name": "RS 라인 신고가",
@@ -2612,8 +2872,8 @@
      },
      {
       "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
+      "status": "탈락",
+      "value": "[-0.31, -0.51, 0.73]"
      },
      {
       "name": "Code 33",
@@ -2624,369 +2884,139 @@
     "tally": {
      "통과": 10,
      "주의": 5,
-     "탈락": 3,
-     "확인불가": 2
-    }
-   },
-   {
-    "symbol": "SPOT",
-    "name": "Spotify Technology SA",
-    "price": 633.6199951171875,
-    "pivot": 616.5640258789062,
-    "buy_limit": 647.39,
-    "stop": 570.32,
-    "catalysts": [
-     "뉴스: Why Is Calix (CALX) Up 3.3% Since Last Earnings Report?",
-     "뉴스: Spotify Wrapped became a marketing phenomenon every company wanted to copy. Now it must get the AI balance right",
-     "뉴스: Guggenheim Raises Its Spotify Target to $700. Is It Still Too Low?"
-    ],
-    "pivot_dist": 2.7662932838107324,
-    "pattern": "cup_with_handle",
-    "rs": 87.0,
-    "industry": "Internet Content & Information",
-    "group_rank": 101,
-    "next_earnings": "2027-02-09",
-    "inst_pct": 70.2,
-    "shares_change_pct": 1.0,
-    "last_bar": "2026-12-03",
-    "checks": [
-     {
-      "name": "트렌드 템플릿(일봉 재계산)",
-      "status": "통과",
-      "value": "고점 -1.0%, 저점 +55.5%"
-     },
-     {
-      "name": "200일선 상승 기간",
-      "status": "주의",
-      "value": "26거래일"
-     },
-     {
-      "name": "베이스 횟수(근사)",
-      "status": "통과",
-      "value": "0번째"
-     },
-     {
-      "name": "베이스 전 상승 30%",
-      "status": "통과",
-      "value": "54.4%"
-     },
-     {
-      "name": "업종 순위",
-      "status": "주의",
-      "value": "101위"
-     },
-     {
-      "name": "베이스 길이",
-      "status": "통과",
-      "value": "9.0주 (cup_with_handle)"
-     },
-     {
-      "name": "변동성 수축",
-      "status": "주의",
-      "value": "[9.7]"
-     },
-     {
-      "name": "마지막 수축 거래량",
-      "status": "통과",
-      "value": "50일 평균의 0.86배"
-     },
-     {
-      "name": "핸들 위치(상단 절반, 15% 이내)",
-      "status": "통과",
-      "value": "위치 0.62, 깊이 7.0%"
-     },
-     {
-      "name": "컵 깊이·길이",
-      "status": "통과",
-      "value": "18.3594%, 9.0주"
-     },
-     {
-      "name": "피봇 위치(+5% 이내)",
-      "status": "통과",
-      "value": "2.8%"
-     },
-     {
-      "name": "돌파일 거래량 +50%",
-      "status": "주의",
-      "value": "0.19배"
-     },
-     {
-      "name": "RS 라인 신고가",
-      "status": "주의",
-      "value": "RS 87.0"
-     },
-     {
-      "name": "기관 10곳 이상",
-      "status": "통과",
-      "value": "1876곳, 2026-12-03 1877곳에서 -1"
-     },
-     {
-      "name": "기관 수 증가",
-      "status": "주의",
-      "value": "-1곳"
-     },
-     {
-      "name": "분기 EPS +25%",
-      "status": "탈락",
-      "value": "-42.4%"
-     },
-     {
-      "name": "매출 +25% 또는 가속",
-      "status": "탈락",
-      "value": "16.3%"
-     },
-     {
-      "name": "ROE 17%",
-      "status": "통과",
-      "value": "35.8%"
-     },
-     {
-      "name": "세전이익률 18%",
-      "status": "탈락",
-      "value": "12.9%"
-     },
-     {
-      "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
-     },
-     {
-      "name": "Code 33",
-      "status": "확인불가",
-      "value": "분기 5개"
-     }
-    ],
-    "tally": {
-     "통과": 10,
-     "주의": 6,
-     "탈락": 3,
-     "확인불가": 2
-    }
-   },
-   {
-    "symbol": "JHX",
-    "name": "James Hardie Industries plc",
-    "price": 28.670000076293945,
-    "pivot": 29.3700008392334,
-    "buy_limit": 30.84,
-    "stop": 27.17,
-    "catalysts": [
-     "뉴스: Can JHX Turn Its Higher Cash Flow Target Into Faster Debt Reduction?",
-     "뉴스: Is JHX Worth Buying as Growth Gains Meet a Premium Stock Valuation?",
-     "뉴스: Knife River (KNF) Stock Is Up 7.1% Today Alongside Materials Peers"
-    ],
-    "pivot_dist": -3.2005465005024214,
-    "pattern": "3c",
-    "rs": 87.0,
-    "industry": "Building Materials",
-    "group_rank": 32,
-    "next_earnings": "2027-02-10",
-    "inst_pct": 57.6,
-    "shares_change_pct": 35.0,
-    "last_bar": "2026-12-03",
-    "checks": [
-     {
-      "name": "트렌드 템플릿(일봉 재계산)",
-      "status": "통과",
-      "value": "고점 -9.5%, 저점 +63.8%"
-     },
-     {
-      "name": "200일선 상승 기간",
-      "status": "통과",
-      "value": "122거래일"
-     },
-     {
-      "name": "베이스 횟수(근사)",
-      "status": "주의",
-      "value": "3번째"
-     },
-     {
-      "name": "베이스 전 상승 30%",
-      "status": "통과",
-      "value": "59.4%"
-     },
-     {
-      "name": "업종 순위",
-      "status": "통과",
-      "value": "32위"
-     },
-     {
-      "name": "패턴 3c",
-      "status": "통과",
-      "value": "앞선 상승 +91%, 조정 24%, 컵 위치 0.61, 최근 폭 7.4%"
-     },
-     {
-      "name": "마지막 수축 거래량",
-      "status": "통과",
-      "value": "50일 평균의 0.64배"
-     },
-     {
-      "name": "피봇 위치(+5% 이내)",
-      "status": "통과",
-      "value": "-3.2%"
-     },
-     {
-      "name": "RS 라인 신고가",
-      "status": "주의",
-      "value": "RS 87.0"
-     },
-     {
-      "name": "기관 10곳 이상",
-      "status": "통과",
-      "value": "505곳, 2026-12-03 505곳에서 +0"
-     },
-     {
-      "name": "분기 EPS +25%",
-      "status": "확인불가",
-      "value": ""
-     },
-     {
-      "name": "매출 +25% 또는 가속",
-      "status": "탈락",
-      "value": "23.7%"
-     },
-     {
-      "name": "ROE 17%",
-      "status": "탈락",
-      "value": "5.5%"
-     },
-     {
-      "name": "세전이익률 18%",
-      "status": "탈락",
-      "value": "4.3%"
-     },
-     {
-      "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
-     },
-     {
-      "name": "Code 33",
-      "status": "확인불가",
-      "value": "분기 5개"
-     }
-    ],
-    "tally": {
-     "통과": 8,
-     "주의": 2,
-     "탈락": 3,
-     "확인불가": 3
-    }
-   },
-   {
-    "symbol": "BTSG",
-    "name": "BrightSpring Health Services Inc",
-    "price": 66.91999816894531,
-    "pivot": 69.33499908447266,
-    "buy_limit": 72.8,
-    "stop": 64.13,
-    "catalysts": [
-     "뉴스: Is BrightSpring Health Services, Inc. (BTSG) Stock Outpacing Its Medical Peers This Year?",
-     "뉴스: Cigna Stock Trades at a Discount: Should Investors Hold or Buy?",
-     "뉴스: Here's Why Pediatrix Medical Stock Is a Compelling Buy Now"
-    ],
-    "pivot_dist": -2.8196464366760265,
-    "pattern": "3c",
-    "rs": 88.0,
-    "industry": "Health Information Services",
-    "group_rank": 20,
-    "next_earnings": "2027-02-26",
-    "inst_pct": 109.9,
-    "shares_change_pct": 10.3,
-    "last_bar": "2026-12-03",
-    "checks": [
-     {
-      "name": "트렌드 템플릿(일봉 재계산)",
-      "status": "통과",
-      "value": "고점 -8.6%, 저점 +96.4%"
-     },
-     {
-      "name": "200일선 상승 기간",
-      "status": "통과",
-      "value": "297거래일"
-     },
-     {
-      "name": "베이스 횟수(근사)",
-      "status": "탈락",
-      "value": "9번째"
-     },
-     {
-      "name": "베이스 전 상승 30%",
-      "status": "통과",
-      "value": "376.3%"
-     },
-     {
-      "name": "업종 순위",
-      "status": "통과",
-      "value": "20위"
-     },
-     {
-      "name": "패턴 3c",
-      "status": "통과",
-      "value": "앞선 상승 +223%, 조정 26%, 컵 위치 0.66, 최근 폭 8.8%"
-     },
-     {
-      "name": "마지막 수축 거래량",
-      "status": "통과",
-      "value": "50일 평균의 0.99배"
-     },
-     {
-      "name": "피봇 위치(+5% 이내)",
-      "status": "통과",
-      "value": "-2.8%"
-     },
-     {
-      "name": "RS 라인 신고가",
-      "status": "주의",
-      "value": "RS 88.0"
-     },
-     {
-      "name": "기관 10곳 이상",
-      "status": "통과",
-      "value": "631곳, 2026-12-03 631곳에서 +0"
-     },
-     {
-      "name": "분기 EPS +25%",
-      "status": "통과",
-      "value": "79.3%"
-     },
-     {
-      "name": "매출 +25% 또는 가속",
-      "status": "통과",
-      "value": "26.4%"
-     },
-     {
-      "name": "ROE 17%",
-      "status": "탈락",
-      "value": "15.5%"
-     },
-     {
-      "name": "세전이익률 18%",
-      "status": "탈락",
-      "value": "1.1%"
-     },
-     {
-      "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
-     },
-     {
-      "name": "Code 33",
-      "status": "탈락",
-      "value": "이익 [403.6, 198.8, 79.3] 매출 [25.6, 23.0, 26.4] 이익률 [4.1, 2.2, 2.4]"
-     }
-    ],
-    "tally": {
-     "통과": 10,
-     "주의": 1,
      "탈락": 4,
      "확인불가": 1
     }
    },
    {
+    "symbol": "THC",
+    "name": "Tenet Healthcare Corp",
+    "price": 274.04998779296875,
+    "pivot": 295.6099853515625,
+    "buy_limit": 310.39,
+    "stop": 273.44,
+    "catalysts": [
+     "뉴스: The Unshrinking Of Obamacare — Or Trumpcare: What The Blue Wave Means For Healthcare",
+     "뉴스: Is Trending Stock Tenet Healthcare Corporation (THC) a Buy Now?",
+     "뉴스: Tenet Healthcare: 3 Key Takeaways for Long-Term Investors"
+    ],
+    "pivot_dist": -7.293392857806517,
+    "pattern": "cup_with_handle",
+    "rs": 87.0,
+    "industry": "Medical Care Facilities",
+    "group_rank": 57,
+    "next_earnings": "2027-02-10",
+    "inst_pct": 96.5,
+    "shares_change_pct": -8.6,
+    "last_bar": "2026-12-03",
+    "checks": [
+     {
+      "name": "트렌드 템플릿(일봉 재계산)",
+      "status": "통과",
+      "value": "고점 -9.1%, 저점 +73.9%"
+     },
+     {
+      "name": "200일선 상승 기간",
+      "status": "통과",
+      "value": "93거래일"
+     },
+     {
+      "name": "베이스 횟수(근사)",
+      "status": "통과",
+      "value": "2번째"
+     },
+     {
+      "name": "베이스 전 상승 30%",
+      "status": "통과",
+      "value": "91.3%"
+     },
+     {
+      "name": "업종 순위",
+      "status": "주의",
+      "value": "57위"
+     },
+     {
+      "name": "베이스 길이",
+      "status": "통과",
+      "value": "10.0주 (cup_with_handle)"
+     },
+     {
+      "name": "변동성 수축",
+      "status": "통과",
+      "value": "[14.0, 7.6]"
+     },
+     {
+      "name": "마지막 수축 거래량",
+      "status": "통과",
+      "value": "50일 평균의 0.97배"
+     },
+     {
+      "name": "핸들 위치(상단 절반, 15% 이내)",
+      "status": "탈락",
+      "value": "위치 0.2, 깊이 12.3%"
+     },
+     {
+      "name": "컵 깊이·길이",
+      "status": "주의",
+      "value": "12.0791%, 10.0주"
+     },
+     {
+      "name": "피봇 위치(+5% 이내)",
+      "status": "통과",
+      "value": "-7.3%"
+     },
+     {
+      "name": "RS 라인 신고가",
+      "status": "주의",
+      "value": "RS 87.0"
+     },
+     {
+      "name": "기관 10곳 이상",
+      "status": "통과",
+      "value": "1021곳, 2026-12-03 1021곳에서 +0"
+     },
+     {
+      "name": "분기 EPS +25%",
+      "status": "통과",
+      "value": "221.5%"
+     },
+     {
+      "name": "매출 +25% 또는 가속",
+      "status": "탈락",
+      "value": "18.7%"
+     },
+     {
+      "name": "ROE 17%",
+      "status": "통과",
+      "value": "41.7%"
+     },
+     {
+      "name": "세전이익률 18%",
+      "status": "탈락",
+      "value": "13.1%"
+     },
+     {
+      "name": "연 EPS 3년 성장",
+      "status": "탈락",
+      "value": "[5.71, 32.7, 15.49]"
+     },
+     {
+      "name": "Code 33",
+      "status": "탈락",
+      "value": "이익 [45.7, 100.2, 110.5] 매출 [2.8, 6.8, 6.5] 이익률 [16.9, 18.6, 21.6]"
+     }
+    ],
+    "tally": {
+     "통과": 11,
+     "주의": 3,
+     "탈락": 5,
+     "확인불가": 0
+    }
+   },
+   {
     "symbol": "GPN",
     "name": "Global Payments Inc",
-    "price": 96.62000274658203,
+    "price": 95.62000274658203,
     "pivot": 97.88999938964844,
     "buy_limit": 102.78,
     "stop": 90.55,
@@ -2997,9 +3027,9 @@
     ],
     "pivot_dist": -2.349579186943007,
     "pattern": "3c",
-    "rs": 80.0,
+    "rs": 82.0,
     "industry": "Software - Infrastructure",
-    "group_rank": 40,
+    "group_rank": 51,
     "next_earnings": "2027-02-17",
     "inst_pct": 106.7,
     "shares_change_pct": -4.8,
@@ -3027,8 +3057,8 @@
      },
      {
       "name": "업종 순위",
-      "status": "통과",
-      "value": "40위"
+      "status": "주의",
+      "value": "51위"
      },
      {
       "name": "패턴 3c",
@@ -3048,7 +3078,7 @@
      {
       "name": "RS 라인 신고가",
       "status": "주의",
-      "value": "RS 80.0"
+      "value": "RS 82.0"
      },
      {
       "name": "기관 10곳 이상",
@@ -3058,7 +3088,7 @@
      {
       "name": "분기 EPS +25%",
       "status": "탈락",
-      "value": "-55.8%"
+      "value": "-59.8%"
      },
      {
       "name": "매출 +25% 또는 가속",
@@ -3077,8 +3107,8 @@
      },
      {
       "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
+      "status": "탈락",
+      "value": "[3.77, 6.16, 5.78]"
      },
      {
       "name": "Code 33",
@@ -3087,146 +3117,141 @@
      }
     ],
     "tally": {
-     "통과": 9,
-     "주의": 2,
-     "탈락": 4,
-     "확인불가": 1
+     "통과": 8,
+     "주의": 3,
+     "탈락": 5,
+     "확인불가": 0
     }
    },
    {
-    "symbol": "TOST",
-    "name": "Toast Inc",
-    "price": 35.625,
-    "pivot": 35.22999954223633,
-    "buy_limit": 36.99,
-    "stop": 32.59,
+    "symbol": "HAE",
+    "name": "Haemonetics Corp",
+    "price": 122.83999633789062,
+    "pivot": 126.08999633789062,
+    "buy_limit": 132.39,
+    "stop": 116.63,
     "catalysts": [
-     "뉴스: Why Is Toast (TOST) Down 0.8% Since Last Earnings Report?",
-     "뉴스: Cathie Wood’s ARK Invest Sells Fintech Stock That Is Up 21% This Quarter, Trims NVDA, CRWD, PLTR Stakes",
-     "뉴스: Morgan Stanley just called out 5 software names to watch now"
+     "뉴스: Haemonetics Gains 50.8% Year to Date: What's Driving the Rally?",
+     "뉴스: Is it Apt to Hold Haemonetics Stock in Your Portfolio for Now?",
+     "뉴스: Roblox downgraded, Palo Alto upgraded: Wall Street's top analyst calls"
     ],
-    "pivot_dist": 1.1212048336535347,
+    "pivot_dist": -2.577524065660838,
     "pattern": "cup_with_handle",
-    "rs": 87.0,
-    "industry": "Software - Infrastructure",
-    "group_rank": 40,
-    "next_earnings": "2027-02-12",
-    "inst_pct": 95.4,
-    "shares_change_pct": 3.0,
+    "rs": 94.0,
+    "industry": "Medical Devices",
+    "group_rank": 94,
+    "next_earnings": "2027-02-04",
+    "inst_pct": 111.4,
+    "shares_change_pct": -6.1,
     "last_bar": "2026-12-03",
     "checks": [
      {
       "name": "트렌드 템플릿(일봉 재계산)",
       "status": "통과",
-      "value": "고점 -4.8%, 저점 +60.1%"
+      "value": "고점 -6.9%, 저점 +141.0%"
      },
      {
       "name": "200일선 상승 기간",
-      "status": "탈락",
-      "value": "20거래일"
+      "status": "통과",
+      "value": "132거래일"
      },
      {
       "name": "베이스 횟수(근사)",
-      "status": "통과",
-      "value": "1번째"
+      "status": "주의",
+      "value": "3번째"
      },
      {
       "name": "베이스 전 상승 30%",
       "status": "통과",
-      "value": "67.1%"
+      "value": "158.8%"
      },
      {
       "name": "업종 순위",
-      "status": "통과",
-      "value": "40위"
+      "status": "주의",
+      "value": "94위"
      },
      {
       "name": "베이스 길이",
       "status": "통과",
-      "value": "25.0주 (cup_with_handle)"
+      "value": "18.0주 (cup_with_handle)"
      },
      {
       "name": "변동성 수축",
       "status": "통과",
-      "value": "[22.9, 12.9]"
+      "value": "[11.6, 7.0]"
      },
      {
       "name": "마지막 수축 거래량",
-      "status": "주의",
-      "value": "50일 평균의 1.11배"
+      "status": "통과",
+      "value": "50일 평균의 0.79배"
      },
      {
       "name": "핸들 위치(상단 절반, 15% 이내)",
       "status": "통과",
-      "value": "위치 0.56, 깊이 11.0%"
+      "value": "위치 0.74, 깊이 7.0%"
      },
      {
       "name": "컵 깊이·길이",
       "status": "통과",
-      "value": "28.3092%, 25.0주"
+      "value": "18.7639%, 18.0주"
      },
      {
       "name": "피봇 위치(+5% 이내)",
       "status": "통과",
-      "value": "1.1%"
-     },
-     {
-      "name": "돌파일 거래량 +50%",
-      "status": "주의",
-      "value": "0.36배"
+      "value": "-2.6%"
      },
      {
       "name": "RS 라인 신고가",
       "status": "주의",
-      "value": "RS 87.0"
+      "value": "RS 94.0"
      },
      {
       "name": "기관 10곳 이상",
       "status": "통과",
-      "value": "1115곳, 2026-12-03 1115곳에서 +0"
+      "value": "509곳, 2026-12-03 509곳에서 +0"
      },
      {
       "name": "분기 EPS +25%",
-      "status": "통과",
-      "value": "61.0%"
+      "status": "주의",
+      "value": "23.5%"
      },
      {
       "name": "매출 +25% 또는 가속",
       "status": "탈락",
-      "value": "21.3%"
+      "value": "9.3%"
      },
      {
       "name": "ROE 17%",
-      "status": "통과",
-      "value": "25.6%"
+      "status": "탈락",
+      "value": "11.9%"
      },
      {
       "name": "세전이익률 18%",
       "status": "탈락",
-      "value": "5.6%"
+      "value": "9.6%"
      },
      {
       "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
+      "status": "탈락",
+      "value": "[2.29, 3.31, 2.05]"
      },
      {
       "name": "Code 33",
       "status": "탈락",
-      "value": "이익 [125.0, 92.5, 61.0] 매출 [21.9, 23.1, 21.3] 이익률 [7.7, 8.1, 8.5]"
+      "value": "이익 [19.3, -3.0, 19.7] 매출 [4.8, 5.6, 9.3] 이익률 [-33.9, 9.7, 12.9]"
      }
     ],
     "tally": {
-     "통과": 12,
-     "주의": 3,
-     "탈락": 4,
-     "확인불가": 1
+     "통과": 10,
+     "주의": 4,
+     "탈락": 5,
+     "확인불가": 0
     }
    },
    {
     "symbol": "DRH",
     "name": "Diamondrock Hospitality Co",
-    "price": 14.664999961853027,
+    "price": 14.670000076293945,
     "pivot": 14.710000038146973,
     "buy_limit": 15.45,
     "stop": 13.61,
@@ -3235,9 +3260,9 @@
      "뉴스: DiamondRock: 3 Key Takeaways for Long-Term Investors",
      "뉴스: Does DiamondRock Hospitality (DRH) Still Trade Below Fair Value After Its Hotel Deal?"
     ],
-    "pivot_dist": -0.3059148618439705,
+    "pivot_dist": -0.2719236012868574,
     "pattern": "cup_with_handle",
-    "rs": 95.0,
+    "rs": 93.0,
     "industry": "REIT - Hotel & Motel",
     "group_rank": 82,
     "next_earnings": "2027-02-26",
@@ -3298,7 +3323,7 @@
      {
       "name": "RS 라인 신고가",
       "status": "주의",
-      "value": "RS 95.0"
+      "value": "RS 93.0"
      },
      {
       "name": "기관 10곳 이상",
@@ -3308,7 +3333,7 @@
      {
       "name": "분기 EPS +25%",
       "status": "통과",
-      "value": "47.9%"
+      "value": "60.0%"
      },
      {
       "name": "매출 +25% 또는 가속",
@@ -3327,8 +3352,8 @@
      },
      {
       "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
+      "status": "탈락",
+      "value": "[0.36, 0.18, 0.44]"
      },
      {
       "name": "Code 33",
@@ -3339,277 +3364,27 @@
     "tally": {
      "통과": 9,
      "주의": 4,
-     "탈락": 4,
-     "확인불가": 1
-    }
-   },
-   {
-    "symbol": "HAE",
-    "name": "Haemonetics Corp",
-    "price": 124.23999786376953,
-    "pivot": 126.08999633789062,
-    "buy_limit": 132.39,
-    "stop": 116.63,
-    "catalysts": [
-     "뉴스: Haemonetics Gains 50.8% Year to Date: What's Driving the Rally?",
-     "뉴스: Is it Apt to Hold Haemonetics Stock in Your Portfolio for Now?",
-     "뉴스: Roblox downgraded, Palo Alto upgraded: Wall Street's top analyst calls"
-    ],
-    "pivot_dist": -1.4672047964562915,
-    "pattern": "cup_with_handle",
-    "rs": 94.0,
-    "industry": "Medical Devices",
-    "group_rank": 93,
-    "next_earnings": "2027-02-04",
-    "inst_pct": 111.4,
-    "shares_change_pct": -6.1,
-    "last_bar": "2026-12-03",
-    "checks": [
-     {
-      "name": "트렌드 템플릿(일봉 재계산)",
-      "status": "통과",
-      "value": "고점 -6.9%, 저점 +141.0%"
-     },
-     {
-      "name": "200일선 상승 기간",
-      "status": "통과",
-      "value": "132거래일"
-     },
-     {
-      "name": "베이스 횟수(근사)",
-      "status": "주의",
-      "value": "3번째"
-     },
-     {
-      "name": "베이스 전 상승 30%",
-      "status": "통과",
-      "value": "158.8%"
-     },
-     {
-      "name": "업종 순위",
-      "status": "주의",
-      "value": "93위"
-     },
-     {
-      "name": "베이스 길이",
-      "status": "통과",
-      "value": "18.0주 (cup_with_handle)"
-     },
-     {
-      "name": "변동성 수축",
-      "status": "통과",
-      "value": "[11.6, 7.0]"
-     },
-     {
-      "name": "마지막 수축 거래량",
-      "status": "통과",
-      "value": "50일 평균의 0.79배"
-     },
-     {
-      "name": "핸들 위치(상단 절반, 15% 이내)",
-      "status": "통과",
-      "value": "위치 0.74, 깊이 7.0%"
-     },
-     {
-      "name": "컵 깊이·길이",
-      "status": "통과",
-      "value": "18.7639%, 18.0주"
-     },
-     {
-      "name": "피봇 위치(+5% 이내)",
-      "status": "통과",
-      "value": "-1.5%"
-     },
-     {
-      "name": "RS 라인 신고가",
-      "status": "주의",
-      "value": "RS 94.0"
-     },
-     {
-      "name": "기관 10곳 이상",
-      "status": "통과",
-      "value": "509곳, 2026-12-03 509곳에서 +0"
-     },
-     {
-      "name": "분기 EPS +25%",
-      "status": "주의",
-      "value": "19.7%"
-     },
-     {
-      "name": "매출 +25% 또는 가속",
-      "status": "탈락",
-      "value": "9.3%"
-     },
-     {
-      "name": "ROE 17%",
-      "status": "탈락",
-      "value": "11.9%"
-     },
-     {
-      "name": "세전이익률 18%",
-      "status": "탈락",
-      "value": "9.6%"
-     },
-     {
-      "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
-     },
-     {
-      "name": "Code 33",
-      "status": "탈락",
-      "value": "이익 [19.3, -3.0, 19.7] 매출 [4.8, 5.6, 9.3] 이익률 [-33.9, 9.7, 12.9]"
-     }
-    ],
-    "tally": {
-     "통과": 10,
-     "주의": 4,
-     "탈락": 4,
-     "확인불가": 1
-    }
-   },
-   {
-    "symbol": "SPG",
-    "name": "Simon Property Group Inc",
-    "price": 233.42999267578125,
-    "pivot": 234.8300018310547,
-    "buy_limit": 246.57,
-    "stop": 217.22,
-    "catalysts": [
-     "뉴스: A $400,000 Portfolio in Simon Property, Dominion and American Tower Pays $15,681 a Year in Dividends. Here’s What Happens if One Cuts",
-     "뉴스: Forget Realty Income. These 3 High-Yield REITs All Raised Their Dividends This Year",
-     "뉴스: 5 Dividend Stocks With High Insider Buying"
-    ],
-    "pivot_dist": -0.5961798511080605,
-    "pattern": "cup_with_handle",
-    "rs": 88.0,
-    "industry": "REIT - Retail",
-    "group_rank": 82,
-    "next_earnings": "2027-02-02",
-    "inst_pct": 95.4,
-    "shares_change_pct": -0.3,
-    "last_bar": "2026-12-03",
-    "checks": [
-     {
-      "name": "트렌드 템플릿(일봉 재계산)",
-      "status": "통과",
-      "value": "고점 -2.8%, 저점 +34.0%"
-     },
-     {
-      "name": "200일선 상승 기간",
-      "status": "통과",
-      "value": "297거래일"
-     },
-     {
-      "name": "베이스 횟수(근사)",
-      "status": "통과",
-      "value": "0번째"
-     },
-     {
-      "name": "베이스 전 상승 30%",
-      "status": "탈락",
-      "value": "22.8%"
-     },
-     {
-      "name": "업종 순위",
-      "status": "주의",
-      "value": "82위"
-     },
-     {
-      "name": "베이스 길이",
-      "status": "통과",
-      "value": "8.0주 (cup_with_handle)"
-     },
-     {
-      "name": "변동성 수축",
-      "status": "통과",
-      "value": "[5.6, 3.4]"
-     },
-     {
-      "name": "마지막 수축 거래량",
-      "status": "주의",
-      "value": "50일 평균의 1.29배"
-     },
-     {
-      "name": "핸들 위치(상단 절반, 15% 이내)",
-      "status": "통과",
-      "value": "위치 0.67, 깊이 4.7%"
-     },
-     {
-      "name": "컵 깊이·길이",
-      "status": "주의",
-      "value": "13.28%, 8.0주"
-     },
-     {
-      "name": "피봇 위치(+5% 이내)",
-      "status": "통과",
-      "value": "-0.6%"
-     },
-     {
-      "name": "RS 라인 신고가",
-      "status": "주의",
-      "value": "RS 88.0"
-     },
-     {
-      "name": "기관 10곳 이상",
-      "status": "통과",
-      "value": "1897곳, 2026-12-03 1897곳에서 +0"
-     },
-     {
-      "name": "분기 EPS +25%",
-      "status": "탈락",
-      "value": "-17.7%"
-     },
-     {
-      "name": "매출 +25% 또는 가속",
-      "status": "탈락",
-      "value": "13.3%"
-     },
-     {
-      "name": "ROE 17%",
-      "status": "통과",
-      "value": "125.2%"
-     },
-     {
-      "name": "세전이익률 18%",
-      "status": "통과",
-      "value": "84.8%"
-     },
-     {
-      "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
-     },
-     {
-      "name": "Code 33",
-      "status": "탈락",
-      "value": "이익 [19.0, -10.8, -19.6] 매출 [19.3, 19.5, 13.3] 이익률 [32.4, 32.1, 31.2]"
-     }
-    ],
-    "tally": {
-     "통과": 10,
-     "주의": 4,
-     "탈락": 4,
-     "확인불가": 1
+     "탈락": 5,
+     "확인불가": 0
     }
    },
    {
     "symbol": "AMG",
     "name": "Affiliated Managers Group Inc",
-    "price": 385.4200134277344,
+    "price": 401.489990234375,
     "pivot": 398.95001220703125,
     "buy_limit": 418.9,
     "stop": 369.03,
     "catalysts": [
-     "뉴스: 3 Active Asset Manager Stocks Investors May Reprice After Warren Buffett’s Death",
+     "뉴스: Affiliated Managers Group (AMG) Stock Looks Fully Valued After A 194% Run",
      "뉴스: Is Affiliated Managers Group (AMG) Stock Outpacing Its Finance Peers This Year?",
      "뉴스: APO Targets More Than 20% FRE Growth in 2027: What's Driving It?"
     ],
-    "pivot_dist": -3.3914020216336307,
+    "pivot_dist": 0.6366657349607131,
     "pattern": "cup_with_handle",
-    "rs": 87.0,
+    "rs": 92.0,
     "industry": "Asset Management",
-    "group_rank": 105,
+    "group_rank": 111,
     "next_earnings": "2027-02-11",
     "inst_pct": 101.5,
     "shares_change_pct": -8.8,
@@ -3638,7 +3413,7 @@
      {
       "name": "업종 순위",
       "status": "주의",
-      "value": "105위"
+      "value": "111위"
      },
      {
       "name": "베이스 길이",
@@ -3668,12 +3443,17 @@
      {
       "name": "피봇 위치(+5% 이내)",
       "status": "통과",
-      "value": "-3.4%"
+      "value": "0.6%"
+     },
+     {
+      "name": "돌파일 거래량 +50%",
+      "status": "주의",
+      "value": "0.89배"
      },
      {
       "name": "RS 라인 신고가",
-      "status": "주의",
-      "value": "RS 87.0"
+      "status": "통과",
+      "value": "RS 92.0"
      },
      {
       "name": "기관 10곳 이상",
@@ -3683,7 +3463,7 @@
      {
       "name": "분기 EPS +25%",
       "status": "탈락",
-      "value": "-18.4%"
+      "value": "-3.3%"
      },
      {
       "name": "매출 +25% 또는 가속",
@@ -3702,8 +3482,8 @@
      },
      {
       "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
+      "status": "탈락",
+      "value": "[17.42, 15.13, 22.74]"
      },
      {
       "name": "Code 33",
@@ -3712,16 +3492,396 @@
      }
     ],
     "tally": {
-     "통과": 10,
+     "통과": 11,
      "주의": 4,
-     "탈락": 4,
-     "확인불가": 1
+     "탈락": 5,
+     "확인불가": 0
+    }
+   },
+   {
+    "symbol": "NATL",
+    "name": "NCR Atleos Corp",
+    "price": 49.27000045776367,
+    "pivot": 47.93000030517578,
+    "buy_limit": 50.33,
+    "stop": 44.34,
+    "catalysts": [
+     "뉴스: Brink's (BCO) Stock Still Looks Priced At A Premium Despite Its 110% Run",
+     "뉴스: Will AllTM Launch Change NCR Atleos Stock Narrative",
+     "뉴스: What Could Target (TGT) Gain From Surcharge Free ATMs In 2,000 Stores?"
+    ],
+    "pivot_dist": 2.79574409358639,
+    "pattern": "cup_with_handle",
+    "rs": 85.0,
+    "industry": "Software - Application",
+    "group_rank": 127,
+    "next_earnings": "2027-02-25",
+    "inst_pct": 101.1,
+    "shares_change_pct": 1.4,
+    "last_bar": "2026-12-03",
+    "checks": [
+     {
+      "name": "트렌드 템플릿(일봉 재계산)",
+      "status": "통과",
+      "value": "고점 -1.5%, 저점 +37.0%"
+     },
+     {
+      "name": "200일선 상승 기간",
+      "status": "통과",
+      "value": "297거래일"
+     },
+     {
+      "name": "베이스 횟수(근사)",
+      "status": "탈락",
+      "value": "4번째"
+     },
+     {
+      "name": "베이스 전 상승 30%",
+      "status": "통과",
+      "value": "45.9%"
+     },
+     {
+      "name": "업종 순위",
+      "status": "주의",
+      "value": "127위"
+     },
+     {
+      "name": "베이스 길이",
+      "status": "주의",
+      "value": "33.0주 (cup_with_handle)"
+     },
+     {
+      "name": "변동성 수축",
+      "status": "통과",
+      "value": "[4.9, 3.7]"
+     },
+     {
+      "name": "마지막 수축 거래량",
+      "status": "통과",
+      "value": "50일 평균의 0.61배"
+     },
+     {
+      "name": "핸들 위치(상단 절반, 15% 이내)",
+      "status": "탈락",
+      "value": "위치 0.37, 깊이 6.7%"
+     },
+     {
+      "name": "컵 깊이·길이",
+      "status": "통과",
+      "value": "18.3178%, 33.0주"
+     },
+     {
+      "name": "피봇 위치(+5% 이내)",
+      "status": "통과",
+      "value": "2.8%"
+     },
+     {
+      "name": "돌파일 거래량 +50%",
+      "status": "주의",
+      "value": "0.87배"
+     },
+     {
+      "name": "RS 라인 신고가",
+      "status": "주의",
+      "value": "RS 85.0"
+     },
+     {
+      "name": "기관 10곳 이상",
+      "status": "통과",
+      "value": "460곳, 2026-12-03 460곳에서 +0"
+     },
+     {
+      "name": "분기 EPS +25%",
+      "status": "통과",
+      "value": "273.5%"
+     },
+     {
+      "name": "매출 +25% 또는 가속",
+      "status": "탈락",
+      "value": "-2.0%"
+     },
+     {
+      "name": "ROE 17%",
+      "status": "통과",
+      "value": "60.2%"
+     },
+     {
+      "name": "세전이익률 18%",
+      "status": "탈락",
+      "value": "4.3%"
+     },
+     {
+      "name": "연 EPS 3년 성장",
+      "status": "통과",
+      "value": "[-2.12, 1.08, 2.14]"
+     },
+     {
+      "name": "Code 33",
+      "status": "탈락",
+      "value": "이익 [57.1, 66.7, 273.1] 매출 [6.5, 0.1, -2.0] 이익률 [2.1, 5.9, 8.8]"
+     }
+    ],
+    "tally": {
+     "통과": 11,
+     "주의": 4,
+     "탈락": 5,
+     "확인불가": 0
+    }
+   },
+   {
+    "symbol": "TPC",
+    "name": "Tutor Perini Corp",
+    "price": 97.91000366210938,
+    "pivot": 102.25080108642578,
+    "buy_limit": 107.36,
+    "stop": 94.58,
+    "catalysts": [
+     "뉴스: AT&T challenges Elon Musk's ambitious $8 billion deal",
+     "뉴스: Why Is AT&T Stock's Cash Yield So High?",
+     "뉴스: Sell T-Mobile Stock, Says Wells Fargo. Yes, It’s SpaceX’s Starlink."
+    ],
+    "pivot_dist": -4.245245394847733,
+    "pattern": "cup_with_handle",
+    "rs": 94.0,
+    "industry": "Engineering & Construction",
+    "group_rank": 81,
+    "next_earnings": "2027-02-25",
+    "inst_pct": 92.0,
+    "shares_change_pct": 0.6,
+    "last_bar": "2026-12-03",
+    "checks": [
+     {
+      "name": "트렌드 템플릿(일봉 재계산)",
+      "status": "통과",
+      "value": "고점 -4.1%, 저점 +52.1%"
+     },
+     {
+      "name": "200일선 상승 기간",
+      "status": "통과",
+      "value": "297거래일"
+     },
+     {
+      "name": "베이스 횟수(근사)",
+      "status": "통과",
+      "value": "0번째"
+     },
+     {
+      "name": "베이스 전 상승 30%",
+      "status": "통과",
+      "value": "135.6%"
+     },
+     {
+      "name": "업종 순위",
+      "status": "주의",
+      "value": "81위"
+     },
+     {
+      "name": "베이스 길이",
+      "status": "주의",
+      "value": "45.0주 (cup_with_handle)"
+     },
+     {
+      "name": "변동성 수축",
+      "status": "통과",
+      "value": "[26.8, 15.8, 4.6]"
+     },
+     {
+      "name": "마지막 수축 거래량",
+      "status": "주의",
+      "value": "50일 평균의 1.21배"
+     },
+     {
+      "name": "핸들 위치(상단 절반, 15% 이내)",
+      "status": "탈락",
+      "value": "위치 0.23, 깊이 26.9%"
+     },
+     {
+      "name": "컵 깊이·길이",
+      "status": "주의",
+      "value": "14.9655%, 45.0주"
+     },
+     {
+      "name": "피봇 위치(+5% 이내)",
+      "status": "통과",
+      "value": "-4.2%"
+     },
+     {
+      "name": "RS 라인 신고가",
+      "status": "주의",
+      "value": "RS 94.0"
+     },
+     {
+      "name": "기관 10곳 이상",
+      "status": "통과",
+      "value": "485곳, 2026-12-03 485곳에서 +0"
+     },
+     {
+      "name": "분기 EPS +25%",
+      "status": "통과",
+      "value": "457.1%"
+     },
+     {
+      "name": "매출 +25% 또는 가속",
+      "status": "탈락",
+      "value": "21.5%"
+     },
+     {
+      "name": "ROE 17%",
+      "status": "탈락",
+      "value": "14.9%"
+     },
+     {
+      "name": "세전이익률 18%",
+      "status": "탈락",
+      "value": "3.7%"
+     },
+     {
+      "name": "연 EPS 3년 성장",
+      "status": "통과",
+      "value": "[-3.3, -3.13, 1.51]"
+     },
+     {
+      "name": "Code 33",
+      "status": "탈락",
+      "value": "이익 [-8.2, 229.1, 470.1] 매출 [11.5, 19.2, 21.5] 이익률 [1.8, 4.0, 1.2]"
+     }
+    ],
+    "tally": {
+     "통과": 9,
+     "주의": 5,
+     "탈락": 5,
+     "확인불가": 0
+    }
+   },
+   {
+    "symbol": "RLI",
+    "name": "RLI Corp",
+    "price": 66.125,
+    "pivot": 64.80000305175781,
+    "buy_limit": 68.04,
+    "stop": 59.94,
+    "catalysts": [
+     "뉴스: ETFs Are Net Sellers of RLI Corp. (RLI) on Nov. 25",
+     "뉴스: Are You Looking for a Top Momentum Pick? Why RLI Corp. (RLI) is a Great Choice",
+     "뉴스: Why Is Arch Capital (ACGL) Up 7.6% Since Last Earnings Report?"
+    ],
+    "pivot_dist": 2.0447482806194786,
+    "pattern": "cup_with_handle",
+    "rs": 87.0,
+    "industry": "Insurance - Property & Casualty",
+    "group_rank": 38,
+    "next_earnings": "2027-01-21",
+    "inst_pct": 98.3,
+    "shares_change_pct": 0.2,
+    "last_bar": "2026-12-03",
+    "checks": [
+     {
+      "name": "트렌드 템플릿(일봉 재계산)",
+      "status": "통과",
+      "value": "고점 -5.2%, 저점 +53.3%"
+     },
+     {
+      "name": "200일선 상승 기간",
+      "status": "주의",
+      "value": "31거래일"
+     },
+     {
+      "name": "베이스 횟수(근사)",
+      "status": "통과",
+      "value": "0번째"
+     },
+     {
+      "name": "베이스 전 상승 30%",
+      "status": "탈락",
+      "value": "27.6%"
+     },
+     {
+      "name": "업종 순위",
+      "status": "통과",
+      "value": "38위"
+     },
+     {
+      "name": "베이스 길이",
+      "status": "주의",
+      "value": "28.0주 (cup_with_handle)"
+     },
+     {
+      "name": "변동성 수축",
+      "status": "주의",
+      "value": "[]"
+     },
+     {
+      "name": "핸들 위치(상단 절반, 15% 이내)",
+      "status": "탈락",
+      "value": "위치 0.41, 깊이 19.6%"
+     },
+     {
+      "name": "컵 깊이·길이",
+      "status": "통과",
+      "value": "25.7035%, 28.0주"
+     },
+     {
+      "name": "피봇 위치(+5% 이내)",
+      "status": "통과",
+      "value": "2.0%"
+     },
+     {
+      "name": "돌파일 거래량 +50%",
+      "status": "주의",
+      "value": "0.61배"
+     },
+     {
+      "name": "RS 라인 신고가",
+      "status": "주의",
+      "value": "RS 87.0"
+     },
+     {
+      "name": "기관 10곳 이상",
+      "status": "통과",
+      "value": "565곳, 2026-12-03 565곳에서 +0"
+     },
+     {
+      "name": "분기 EPS +25%",
+      "status": "탈락",
+      "value": "-34.8%"
+     },
+     {
+      "name": "매출 +25% 또는 가속",
+      "status": "탈락",
+      "value": "-6.3%"
+     },
+     {
+      "name": "ROE 17%",
+      "status": "통과",
+      "value": "22.1%"
+     },
+     {
+      "name": "세전이익률 18%",
+      "status": "통과",
+      "value": "26.9%"
+     },
+     {
+      "name": "연 EPS 3년 성장",
+      "status": "통과",
+      "value": "[3.31, 3.74, 4.37]"
+     },
+     {
+      "name": "Code 33",
+      "status": "탈락",
+      "value": "이익 [-13.2, 35.1, -35.0] 매출 [4.0, 15.2, -6.3] 이익률 [12.9, 29.2, 17.0]"
+     }
+    ],
+    "tally": {
+     "통과": 9,
+     "주의": 5,
+     "탈락": 5,
+     "확인불가": 0
     }
    },
    {
     "symbol": "BAX",
     "name": "Baxter International Inc",
-    "price": 25.895000457763672,
+    "price": 25.989999771118164,
     "pivot": 27.579878864471265,
     "buy_limit": 28.96,
     "stop": 25.51,
@@ -3732,9 +3892,9 @@
     ],
     "pivot_dist": -5.764634069517982,
     "pattern": "3c",
-    "rs": 91.0,
+    "rs": 87.0,
     "industry": "Medical Instruments & Supplies",
-    "group_rank": 97,
+    "group_rank": 102,
     "next_earnings": "2027-02-11",
     "inst_pct": 103.6,
     "shares_change_pct": 0.7,
@@ -3763,7 +3923,7 @@
      {
       "name": "업종 순위",
       "status": "주의",
-      "value": "97위"
+      "value": "102위"
      },
      {
       "name": "패턴 3c",
@@ -3783,7 +3943,7 @@
      {
       "name": "RS 라인 신고가",
       "status": "주의",
-      "value": "RS 91.0"
+      "value": "RS 87.0"
      },
      {
       "name": "기관 10곳 이상",
@@ -3812,8 +3972,8 @@
      },
      {
       "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
+      "status": "탈락",
+      "value": "[5.25, -1.27, -1.87]"
      },
      {
       "name": "Code 33",
@@ -3824,14 +3984,14 @@
     "tally": {
      "통과": 7,
      "주의": 3,
-     "탈락": 4,
-     "확인불가": 2
+     "탈락": 5,
+     "확인불가": 1
     }
    },
    {
     "symbol": "SGRY",
     "name": "Surgery Partners Inc",
-    "price": 26.674999237060547,
+    "price": 26.450000762939453,
     "pivot": 27.06999969482422,
     "buy_limit": 28.42,
     "stop": 25.04,
@@ -3840,11 +4000,11 @@
      "뉴스: What Really Drove HCA Stock Higher?",
      "뉴스: Surgery Partners (SGRY) Stock Could Be 13% Overvalued On Cash Flow"
     ],
-    "pivot_dist": -1.4591816114397516,
+    "pivot_dist": -2.2903544103227653,
     "pattern": "cup_with_handle",
-    "rs": 98.0,
+    "rs": 97.0,
     "industry": "Medical Care Facilities",
-    "group_rank": 65,
+    "group_rank": 57,
     "next_earnings": "2027-03-02",
     "inst_pct": 111.0,
     "shares_change_pct": 1.7,
@@ -3873,7 +4033,7 @@
      {
       "name": "업종 순위",
       "status": "주의",
-      "value": "65위"
+      "value": "57위"
      },
      {
       "name": "베이스 길이",
@@ -3903,12 +4063,12 @@
      {
       "name": "피봇 위치(+5% 이내)",
       "status": "통과",
-      "value": "-1.5%"
+      "value": "-2.3%"
      },
      {
       "name": "RS 라인 신고가",
       "status": "주의",
-      "value": "RS 98.0"
+      "value": "RS 97.0"
      },
      {
       "name": "기관 10곳 이상",
@@ -3937,8 +4097,8 @@
      },
      {
       "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
+      "status": "탈락",
+      "value": "[-0.09, -1.33, -0.61]"
      },
      {
       "name": "Code 33",
@@ -3949,14 +4109,14 @@
     "tally": {
      "통과": 8,
      "주의": 5,
-     "탈락": 4,
-     "확인불가": 2
+     "탈락": 5,
+     "확인불가": 1
     }
    },
    {
     "symbol": "VTRS",
     "name": "Viatris Inc",
-    "price": 20.045000076293945,
+    "price": 19.8700008392334,
     "pivot": 20.989999771118164,
     "buy_limit": 22.04,
     "stop": 19.42,
@@ -3965,11 +4125,11 @@
      "뉴스: David Einhorn Bought These 3 Dividend Stocks Last Quarter",
      "뉴스: Mentari Therapeutics (MTRI) Stock Is Up 11.2% Today Without Company News"
     ],
-    "pivot_dist": -4.502142473219653,
+    "pivot_dist": -5.33586919531968,
     "pattern": "cup_with_handle",
-    "rs": 93.0,
+    "rs": 94.0,
     "industry": "Drug Manufacturers - Specialty & Generic",
-    "group_rank": 72,
+    "group_rank": 47,
     "next_earnings": "2027-02-25",
     "inst_pct": 92.7,
     "shares_change_pct": -3.6,
@@ -3998,7 +4158,7 @@
      {
       "name": "업종 순위",
       "status": "주의",
-      "value": "72위"
+      "value": "47위"
      },
      {
       "name": "베이스 길이",
@@ -4028,12 +4188,12 @@
      {
       "name": "피봇 위치(+5% 이내)",
       "status": "통과",
-      "value": "-4.5%"
+      "value": "-5.3%"
      },
      {
       "name": "RS 라인 신고가",
       "status": "주의",
-      "value": "RS 93.0"
+      "value": "RS 94.0"
      },
      {
       "name": "기관 10곳 이상",
@@ -4067,8 +4227,8 @@
      },
      {
       "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
+      "status": "탈락",
+      "value": "[0.05, -0.53, -3.0]"
      },
      {
       "name": "Code 33",
@@ -4079,14 +4239,14 @@
     "tally": {
      "통과": 7,
      "주의": 6,
-     "탈락": 4,
-     "확인불가": 3
+     "탈락": 5,
+     "확인불가": 2
     }
    },
    {
     "symbol": "FA",
     "name": "First Advantage Corp",
-    "price": 22.3799991607666,
+    "price": 22.049999237060547,
     "pivot": 22.65399932861328,
     "buy_limit": 23.79,
     "stop": 20.95,
@@ -4099,7 +4259,7 @@
     "pattern": "3c",
     "rs": 91.0,
     "industry": "Specialty Business Services",
-    "group_rank": 98,
+    "group_rank": 85,
     "next_earnings": "2027-02-25",
     "inst_pct": 95.8,
     "shares_change_pct": 0.6,
@@ -4128,7 +4288,7 @@
      {
       "name": "업종 순위",
       "status": "주의",
-      "value": "98위"
+      "value": "85위"
      },
      {
       "name": "패턴 3c",
@@ -4158,7 +4318,7 @@
      {
       "name": "분기 EPS +25%",
       "status": "통과",
-      "value": "690.2%"
+      "value": "1100.0%"
      },
      {
       "name": "매출 +25% 또는 가속",
@@ -4177,8 +4337,8 @@
      },
      {
       "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
+      "status": "탈락",
+      "value": "[0.26, -0.74, -0.2]"
      },
      {
       "name": "Code 33",
@@ -4189,41 +4349,41 @@
     "tally": {
      "통과": 8,
      "주의": 2,
-     "탈락": 5,
-     "확인불가": 1
+     "탈락": 6,
+     "확인불가": 0
     }
    },
    {
-    "symbol": "PRU",
-    "name": "Prudential Wealth Advisors",
-    "price": 121.31500244140625,
-    "pivot": 124.33999633789062,
-    "buy_limit": 130.56,
-    "stop": 115.01,
+    "symbol": "DAL",
+    "name": "Delta Air Lines Inc",
+    "price": 83.98999786376953,
+    "pivot": 85.31999969482422,
+    "buy_limit": 89.59,
+    "stop": 78.92,
     "catalysts": [
-     "뉴스: Why Is Prudential (PRU) Down 4.5% Since Last Earnings Report?",
-     "뉴스: A 65-Year-Old With $350,000 in Prudential, Agree Realty and Nike Collects $1,341 a Month in Dividends. How Safe Is Each Check?",
-     "뉴스: 3 Large Cap Value Stocks That Look Better As Rates Stay Higher"
+     "뉴스: 3 Airline Stocks That Could Benefit Most From Lower Oil Prices",
+     "뉴스: Should Card Partnership Growth Require Action From Delta (DAL) Investors?",
+     "뉴스: Delta Air Lines (DAL) Beats Stock Market Upswing: What Investors Need to Know"
     ],
-    "pivot_dist": -2.4328405867602205,
-    "pattern": "cup_with_handle",
-    "rs": 86.0,
-    "industry": "Insurance - Life",
-    "group_rank": 27,
-    "next_earnings": "2027-02-03",
-    "inst_pct": 66.5,
-    "shares_change_pct": -1.9,
+    "pivot_dist": -1.5471163848401859,
+    "pattern": "3c",
+    "rs": 83.0,
+    "industry": "Airlines",
+    "group_rank": 18,
+    "next_earnings": "2027-01-13",
+    "inst_pct": 78.7,
+    "shares_change_pct": 1.0,
     "last_bar": "2026-12-03",
     "checks": [
      {
       "name": "트렌드 템플릿(일봉 재계산)",
       "status": "통과",
-      "value": "고점 -6.2%, 저점 +34.8%"
+      "value": "고점 -11.7%, 저점 +53.2%"
      },
      {
       "name": "200일선 상승 기간",
       "status": "통과",
-      "value": "147거래일"
+      "value": "252거래일"
      },
      {
       "name": "베이스 횟수(근사)",
@@ -4233,95 +4393,195 @@
      {
       "name": "베이스 전 상승 30%",
       "status": "통과",
-      "value": "43.7%"
+      "value": "101.2%"
      },
      {
       "name": "업종 순위",
       "status": "통과",
-      "value": "27위"
+      "value": "18위"
      },
      {
-      "name": "베이스 길이",
-      "status": "주의",
-      "value": "33.0주 (cup_with_handle)"
-     },
-     {
-      "name": "변동성 수축",
+      "name": "패턴 3c",
       "status": "통과",
-      "value": "[9.0, 4.6]"
+      "value": "앞선 상승 +82%, 조정 22%, 컵 위치 0.47, 최근 폭 6.7%"
      },
      {
       "name": "마지막 수축 거래량",
       "status": "통과",
-      "value": "50일 평균의 0.86배"
-     },
-     {
-      "name": "핸들 위치(상단 절반, 15% 이내)",
-      "status": "통과",
-      "value": "위치 0.7, 깊이 6.8%"
-     },
-     {
-      "name": "컵 깊이·길이",
-      "status": "통과",
-      "value": "22.3312%, 33.0주"
+      "value": "50일 평균의 0.7배"
      },
      {
       "name": "피봇 위치(+5% 이내)",
       "status": "통과",
-      "value": "-2.4%"
+      "value": "-1.5%"
      },
      {
       "name": "RS 라인 신고가",
       "status": "주의",
-      "value": "RS 86.0"
+      "value": "RS 83.0"
      },
      {
       "name": "기관 10곳 이상",
       "status": "통과",
-      "value": "1920곳, 2026-12-03 1920곳에서 +0"
+      "value": "1953곳, 2026-12-03 1954곳에서 -1"
+     },
+     {
+      "name": "기관 수 증가",
+      "status": "주의",
+      "value": "-1곳"
      },
      {
       "name": "분기 EPS +25%",
       "status": "탈락",
-      "value": "-3.0%"
+      "value": "-47.0%"
      },
      {
       "name": "매출 +25% 또는 가속",
       "status": "탈락",
-      "value": "-19.2%"
+      "value": "21.1%"
      },
      {
       "name": "ROE 17%",
       "status": "탈락",
-      "value": "11.9%"
+      "value": "15.9%"
      },
      {
       "name": "세전이익률 18%",
       "status": "탈락",
-      "value": "7.6%"
+      "value": "9.8%"
      },
      {
       "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
+      "status": "탈락",
+      "value": "[7.17, 5.33, 7.66]"
      },
      {
       "name": "Code 33",
       "status": "탈락",
-      "value": "이익 [-15.6, 84.8, -3.0] 매출 [15.3, 14.1, -19.2] 이익률 [3.8, 6.3, 9.6]"
+      "value": "이익 [-220.4, -24.7, -46.6] 매출 [12.9, 18.7, 21.1] 이익률 [-1.8, 8.1, 3.7]"
      }
     ],
     "tally": {
-     "통과": 11,
+     "통과": 9,
      "주의": 2,
-     "탈락": 5,
-     "확인불가": 1
+     "탈락": 6,
+     "확인불가": 0
+    }
+   },
+   {
+    "symbol": "RVTY",
+    "name": "Revvity Inc",
+    "price": 155.85499572753906,
+    "pivot": 158.22000122070312,
+    "buy_limit": 166.13,
+    "stop": 146.35,
+    "catalysts": [
+     "뉴스: Is Revvity (RVTY) Fully Priced After Its Margin Outlook Lift?",
+     "뉴스: Did Raised Margin Outlook Just Shift Revvity (RVTY) Investment Narrative?",
+     "뉴스: Why Revvity (RVTY) Is Getting Attention Now"
+    ],
+    "pivot_dist": -1.491594357314896,
+    "pattern": "3c",
+    "rs": 90.0,
+    "industry": "Diagnostics & Research",
+    "group_rank": 45,
+    "next_earnings": "2027-02-01",
+    "inst_pct": 104.2,
+    "shares_change_pct": -6.9,
+    "last_bar": "2026-12-03",
+    "checks": [
+     {
+      "name": "트렌드 템플릿(일봉 재계산)",
+      "status": "통과",
+      "value": "고점 -9.2%, 저점 +92.1%"
+     },
+     {
+      "name": "200일선 상승 기간",
+      "status": "통과",
+      "value": "139거래일"
+     },
+     {
+      "name": "베이스 횟수(근사)",
+      "status": "탈락",
+      "value": "4번째"
+     },
+     {
+      "name": "베이스 전 상승 30%",
+      "status": "통과",
+      "value": "111.8%"
+     },
+     {
+      "name": "업종 순위",
+      "status": "주의",
+      "value": "45위"
+     },
+     {
+      "name": "패턴 3c",
+      "status": "통과",
+      "value": "앞선 상승 +112%, 조정 16%, 컵 위치 0.44, 최근 폭 8.2%"
+     },
+     {
+      "name": "마지막 수축 거래량",
+      "status": "주의",
+      "value": "50일 평균의 1.02배"
+     },
+     {
+      "name": "피봇 위치(+5% 이내)",
+      "status": "통과",
+      "value": "-1.5%"
+     },
+     {
+      "name": "RS 라인 신고가",
+      "status": "주의",
+      "value": "RS 90.0"
+     },
+     {
+      "name": "기관 10곳 이상",
+      "status": "통과",
+      "value": "860곳, 증감은 다음 실행부터"
+     },
+     {
+      "name": "분기 EPS +25%",
+      "status": "통과",
+      "value": "39.6%"
+     },
+     {
+      "name": "매출 +25% 또는 가속",
+      "status": "탈락",
+      "value": "4.3%"
+     },
+     {
+      "name": "ROE 17%",
+      "status": "탈락",
+      "value": "3.5%"
+     },
+     {
+      "name": "세전이익률 18%",
+      "status": "탈락",
+      "value": "9.4%"
+     },
+     {
+      "name": "연 EPS 3년 성장",
+      "status": "탈락",
+      "value": "[5.55, 2.2, 2.07]"
+     },
+     {
+      "name": "Code 33",
+      "status": "탈락",
+      "value": "이익 [-3.6, -3.9, 33.5] 매출 [7.0, 1.3, 4.3] 이익률 [5.7, 7.1, 8.5]"
+     }
+    ],
+    "tally": {
+     "통과": 7,
+     "주의": 3,
+     "탈락": 6,
+     "확인불가": 0
     }
    },
    {
     "symbol": "SIGI",
     "name": "Selective Insurance Group Inc",
-    "price": 103.83000183105469,
+    "price": 102.37000274658203,
     "pivot": 104.94999694824219,
     "buy_limit": 110.2,
     "stop": 97.08,
@@ -4330,11 +4590,11 @@
      "뉴스: AXS Underperforms Industry, Trades at a Discount: Time to Hold or Buy?",
      "뉴스: Selective Insurance (SIGI) is a Great Momentum Stock: Should You Buy?"
     ],
-    "pivot_dist": -1.067170223682659,
+    "pivot_dist": -2.458308029234648,
     "pattern": "cup_with_handle",
-    "rs": 91.0,
+    "rs": 88.0,
     "industry": "Insurance - Property & Casualty",
-    "group_rank": 35,
+    "group_rank": 38,
     "next_earnings": "2027-01-29",
     "inst_pct": 91.3,
     "shares_change_pct": -1.3,
@@ -4363,7 +4623,7 @@
      {
       "name": "업종 순위",
       "status": "통과",
-      "value": "35위"
+      "value": "38위"
      },
      {
       "name": "베이스 길이",
@@ -4393,12 +4653,12 @@
      {
       "name": "피봇 위치(+5% 이내)",
       "status": "통과",
-      "value": "-1.1%"
+      "value": "-2.5%"
      },
      {
       "name": "RS 라인 신고가",
       "status": "주의",
-      "value": "RS 91.0"
+      "value": "RS 88.0"
      },
      {
       "name": "기관 10곳 이상",
@@ -4408,7 +4668,7 @@
      {
       "name": "분기 EPS +25%",
       "status": "탈락",
-      "value": "11.5%"
+      "value": "14.1%"
      },
      {
       "name": "매출 +25% 또는 가속",
@@ -4427,8 +4687,8 @@
      },
      {
       "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
+      "status": "탈락",
+      "value": "[5.84, 3.23, 7.49]"
      },
      {
       "name": "Code 33",
@@ -4439,51 +4699,161 @@
     "tally": {
      "통과": 10,
      "주의": 3,
-     "탈락": 5,
-     "확인불가": 1
+     "탈락": 6,
+     "확인불가": 0
     }
    },
    {
-    "symbol": "RVTY",
-    "name": "Revvity Inc",
-    "price": 157.24000549316406,
-    "pivot": 158.22000122070312,
-    "buy_limit": 166.13,
-    "stop": 146.35,
+    "symbol": "PACS",
+    "name": "PACS Group Inc",
+    "price": 46.91999816894531,
+    "pivot": 47.005001068115234,
+    "buy_limit": 49.36,
+    "stop": 43.48,
     "catalysts": [
-     "뉴스: Is Revvity (RVTY) Fully Priced After Its Margin Outlook Lift?",
-     "뉴스: Did Raised Margin Outlook Just Shift Revvity (RVTY) Investment Narrative?",
-     "뉴스: Why Revvity (RVTY) Is Getting Attention Now"
+     "뉴스: PACS Group (PACS) Stock Could Be 39% Overvalued On Current Cash Flow",
+     "뉴스: 3 Healthcare REITs Are Cashing In on America’s Aging Population",
+     "뉴스: Doctors’ Offices, Labs and Nursing Homes Pay Rent to These 3 REITs, and $150,000 Yields $8,510 a Year"
     ],
-    "pivot_dist": -1.491594357314896,
+    "pivot_dist": -0.1595591133606633,
     "pattern": "3c",
-    "rs": 91.0,
-    "industry": "Diagnostics & Research",
-    "group_rank": 52,
-    "next_earnings": "2027-02-01",
-    "inst_pct": 104.2,
-    "shares_change_pct": -6.9,
+    "rs": 88.0,
+    "industry": "Medical Care Facilities",
+    "group_rank": 57,
+    "next_earnings": "2027-02-26",
+    "inst_pct": 33.2,
+    "shares_change_pct": 0.9,
     "last_bar": "2026-12-03",
     "checks": [
      {
       "name": "트렌드 템플릿(일봉 재계산)",
       "status": "통과",
-      "value": "고점 -9.2%, 저점 +92.1%"
+      "value": "고점 -9.2%, 저점 +60.4%"
      },
      {
       "name": "200일선 상승 기간",
       "status": "통과",
-      "value": "139거래일"
+      "value": "260거래일"
      },
      {
       "name": "베이스 횟수(근사)",
       "status": "탈락",
-      "value": "4번째"
+      "value": "10번째"
      },
      {
       "name": "베이스 전 상승 30%",
       "status": "통과",
-      "value": "111.8%"
+      "value": "589.1%"
+     },
+     {
+      "name": "업종 순위",
+      "status": "주의",
+      "value": "57위"
+     },
+     {
+      "name": "패턴 3c",
+      "status": "통과",
+      "value": "앞선 상승 +76%, 조정 20%, 컵 위치 0.54, 최근 폭 6.2%"
+     },
+     {
+      "name": "마지막 수축 거래량",
+      "status": "주의",
+      "value": "50일 평균의 1.16배"
+     },
+     {
+      "name": "피봇 위치(+5% 이내)",
+      "status": "통과",
+      "value": "-0.2%"
+     },
+     {
+      "name": "RS 라인 신고가",
+      "status": "주의",
+      "value": "RS 88.0"
+     },
+     {
+      "name": "기관 10곳 이상",
+      "status": "통과",
+      "value": "364곳, 증감은 다음 실행부터"
+     },
+     {
+      "name": "분기 EPS +25%",
+      "status": "탈락",
+      "value": "15.6%"
+     },
+     {
+      "name": "매출 +25% 또는 가속",
+      "status": "탈락",
+      "value": "11.5%"
+     },
+     {
+      "name": "ROE 17%",
+      "status": "통과",
+      "value": "26.5%"
+     },
+     {
+      "name": "세전이익률 18%",
+      "status": "탈락",
+      "value": "5.4%"
+     },
+     {
+      "name": "연 EPS 3년 성장",
+      "status": "탈락",
+      "value": "[0.76, 0.38, 1.22]"
+     },
+     {
+      "name": "Code 33",
+      "status": "탈락",
+      "value": "이익 [183.4, 49.9, 16.1] 매출 [11.2, 9.1, 11.4] 이익률 [5.7, 5.3, 4.1]"
+     }
+    ],
+    "tally": {
+     "통과": 7,
+     "주의": 3,
+     "탈락": 6,
+     "확인불가": 0
+    }
+   },
+   {
+    "symbol": "MOH",
+    "name": "Molina Healthcare Inc",
+    "price": 210.13999938964844,
+    "pivot": 210.1699981689453,
+    "buy_limit": 220.68,
+    "stop": 194.41,
+    "catalysts": [
+     "뉴스: Can Oscar Health Balance Membership Growth With Tighter CMS Rules?",
+     "뉴스: Oscar Health Trading at a Discount to 52-Week High: More Upside Left?",
+     "뉴스: Michael Burry Sends Warning Againt Apple, Costco and Coca-Cola. These 10 Stocks Are in Focus"
+    ],
+    "pivot_dist": -0.04282073496441052,
+    "pattern": "3c",
+    "rs": 84.0,
+    "industry": "Healthcare Plans",
+    "group_rank": 52,
+    "next_earnings": "2027-02-03",
+    "inst_pct": 104.8,
+    "shares_change_pct": -8.2,
+    "last_bar": "2026-12-03",
+    "checks": [
+     {
+      "name": "트렌드 템플릿(일봉 재계산)",
+      "status": "통과",
+      "value": "고점 -14.2%, 저점 +73.5%"
+     },
+     {
+      "name": "200일선 상승 기간",
+      "status": "통과",
+      "value": "85거래일"
+     },
+     {
+      "name": "베이스 횟수(근사)",
+      "status": "통과",
+      "value": "1번째"
+     },
+     {
+      "name": "베이스 전 상승 30%",
+      "status": "통과",
+      "value": "83.6%"
      },
      {
       "name": "업종 순위",
@@ -4493,7 +4863,7 @@
      {
       "name": "패턴 3c",
       "status": "통과",
-      "value": "앞선 상승 +112%, 조정 16%, 컵 위치 0.44, 최근 폭 8.2%"
+      "value": "앞선 상승 +102%, 조정 27%, 컵 위치 0.48, 최근 폭 7.2%"
      },
      {
       "name": "마지막 수축 거래량",
@@ -4503,185 +4873,170 @@
      {
       "name": "피봇 위치(+5% 이내)",
       "status": "통과",
-      "value": "-1.5%"
+      "value": "-0.0%"
      },
      {
       "name": "RS 라인 신고가",
       "status": "주의",
-      "value": "RS 91.0"
+      "value": "RS 84.0"
      },
      {
       "name": "기관 10곳 이상",
       "status": "통과",
-      "value": "860곳, 증감은 다음 실행부터"
+      "value": "805곳, 2026-12-03 805곳에서 +0"
      },
      {
       "name": "분기 EPS +25%",
-      "status": "통과",
-      "value": "33.5%"
+      "status": "탈락",
+      "value": "-51.7%"
      },
      {
       "name": "매출 +25% 또는 가속",
       "status": "탈락",
-      "value": "4.3%"
+      "value": "-3.4%"
      },
      {
       "name": "ROE 17%",
       "status": "탈락",
-      "value": "3.5%"
+      "value": "-1.1%"
      },
      {
       "name": "세전이익률 18%",
       "status": "탈락",
-      "value": "9.4%"
+      "value": "1.3%"
      },
      {
       "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
+      "status": "탈락",
+      "value": "[18.71, 20.42, 8.92]"
      },
      {
       "name": "Code 33",
       "status": "탈락",
-      "value": "이익 [-3.6, -3.9, 33.5] 매출 [7.0, 1.3, 4.3] 이익률 [5.7, 7.1, 8.5]"
+      "value": "이익 [-95.3, -76.5, -51.9] 매출 [-3.1, -4.8, -3.4] 이익률 [0.1, 0.6, 0.3]"
      }
     ],
     "tally": {
      "통과": 7,
      "주의": 3,
-     "탈락": 5,
-     "확인불가": 1
+     "탈락": 6,
+     "확인불가": 0
     }
    },
    {
-    "symbol": "TPC",
-    "name": "Tutor Perini Corp",
-    "price": 98.5,
-    "pivot": 102.25080108642578,
-    "buy_limit": 107.36,
-    "stop": 94.58,
+    "symbol": "HURN",
+    "name": "Huron Consulting Group Inc",
+    "price": 180.3000030517578,
+    "pivot": 182.52999877929688,
+    "buy_limit": 191.66,
+    "stop": 168.84,
     "catalysts": [
-     "뉴스: AT&T challenges Elon Musk's ambitious $8 billion deal",
-     "뉴스: Why Is AT&T Stock's Cash Yield So High?",
-     "뉴스: Sell T-Mobile Stock, Says Wells Fargo. Yes, It’s SpaceX’s Starlink."
+     "뉴스: Huron Consulting Group (HURN) Stock Looks Reasonable At Current Earnings Levels",
+     "뉴스: Huron Consulting: the case for outperformance in an underwatched compounder",
+     "뉴스: Robust Results and Raised Guidance Drove Huron Consulting’s (HURN) Outperformance"
     ],
-    "pivot_dist": -3.668236382085143,
-    "pattern": "cup_with_handle",
-    "rs": 95.0,
-    "industry": "Engineering & Construction",
-    "group_rank": 80,
-    "next_earnings": "2027-02-25",
-    "inst_pct": 92.0,
-    "shares_change_pct": 0.6,
+    "pivot_dist": -1.22171464551174,
+    "pattern": "3c",
+    "rs": 80.0,
+    "industry": "Consulting Services",
+    "group_rank": 58,
+    "next_earnings": "2027-03-02",
+    "inst_pct": 106.1,
+    "shares_change_pct": -2.9,
     "last_bar": "2026-12-03",
     "checks": [
      {
       "name": "트렌드 템플릿(일봉 재계산)",
       "status": "통과",
-      "value": "고점 -4.1%, 저점 +52.1%"
+      "value": "고점 -11.3%, 저점 +112.4%"
      },
      {
       "name": "200일선 상승 기간",
-      "status": "통과",
-      "value": "297거래일"
+      "status": "탈락",
+      "value": "12거래일"
      },
      {
       "name": "베이스 횟수(근사)",
-      "status": "통과",
-      "value": "0번째"
+      "status": "주의",
+      "value": "3번째"
      },
      {
       "name": "베이스 전 상승 30%",
       "status": "통과",
-      "value": "135.6%"
+      "value": "139.6%"
      },
      {
       "name": "업종 순위",
       "status": "주의",
-      "value": "80위"
+      "value": "58위"
      },
      {
-      "name": "베이스 길이",
-      "status": "주의",
-      "value": "45.0주 (cup_with_handle)"
-     },
-     {
-      "name": "변동성 수축",
+      "name": "패턴 3c",
       "status": "통과",
-      "value": "[26.8, 15.8, 4.4]"
+      "value": "앞선 상승 +140%, 조정 22%, 컵 위치 0.49, 최근 폭 5.7%"
      },
      {
       "name": "마지막 수축 거래량",
-      "status": "주의",
-      "value": "50일 평균의 1.21배"
-     },
-     {
-      "name": "핸들 위치(상단 절반, 15% 이내)",
-      "status": "탈락",
-      "value": "위치 0.23, 깊이 26.9%"
-     },
-     {
-      "name": "컵 깊이·길이",
-      "status": "주의",
-      "value": "14.9655%, 45.0주"
+      "status": "통과",
+      "value": "50일 평균의 0.56배"
      },
      {
       "name": "피봇 위치(+5% 이내)",
       "status": "통과",
-      "value": "-3.7%"
+      "value": "-1.2%"
      },
      {
       "name": "RS 라인 신고가",
       "status": "주의",
-      "value": "RS 95.0"
+      "value": "RS 80.0"
      },
      {
       "name": "기관 10곳 이상",
       "status": "통과",
-      "value": "485곳, 2026-12-03 485곳에서 +0"
+      "value": "402곳, 증감은 다음 실행부터"
      },
      {
       "name": "분기 EPS +25%",
-      "status": "통과",
-      "value": "470.1%"
+      "status": "탈락",
+      "value": "2.3%"
      },
      {
       "name": "매출 +25% 또는 가속",
       "status": "탈락",
-      "value": "21.5%"
+      "value": "11.4%"
      },
      {
       "name": "ROE 17%",
-      "status": "탈락",
-      "value": "14.9%"
+      "status": "통과",
+      "value": "25.5%"
      },
      {
       "name": "세전이익률 18%",
       "status": "탈락",
-      "value": "3.7%"
+      "value": "7.9%"
      },
      {
       "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
+      "status": "탈락",
+      "value": "[3.19, 6.27, 5.84]"
      },
      {
       "name": "Code 33",
       "status": "탈락",
-      "value": "이익 [-8.2, 229.1, 470.1] 매출 [11.5, 19.2, 21.5] 이익률 [1.8, 4.0, 1.2]"
+      "value": "이익 [-5.3, 60.8, -6.6] 매출 [11.8, 15.4, 11.4] 이익률 [5.1, 6.6, 5.8]"
      }
     ],
     "tally": {
-     "통과": 8,
-     "주의": 5,
-     "탈락": 5,
-     "확인불가": 1
+     "통과": 7,
+     "주의": 3,
+     "탈락": 6,
+     "확인불가": 0
     }
    },
    {
     "symbol": "RGA",
     "name": "Reinsurance Group Of America Inc",
-    "price": 271.7799987792969,
+    "price": 267.989990234375,
     "pivot": 269.2200012207031,
     "buy_limit": 282.68,
     "stop": 249.03,
@@ -4690,11 +5045,11 @@
      "뉴스: Reinsurance Group of America, Incorporated (RGA) Hits Fresh High: Is There Still Room to Run?",
      "뉴스: Zacks.com featured highlights include Dollar General, Powell Industries and Reinsurance Group of America"
     ],
-    "pivot_dist": 0.9508942675084145,
+    "pivot_dist": -0.45687949660165766,
     "pattern": "cup_with_handle",
-    "rs": 92.0,
+    "rs": 88.0,
     "industry": "Insurance - Reinsurance",
-    "group_rank": 27,
+    "group_rank": 37,
     "next_earnings": "2027-02-12",
     "inst_pct": 104.6,
     "shares_change_pct": -0.6,
@@ -4723,7 +5078,7 @@
      {
       "name": "업종 순위",
       "status": "통과",
-      "value": "27위"
+      "value": "37위"
      },
      {
       "name": "베이스 길이",
@@ -4753,17 +5108,12 @@
      {
       "name": "피봇 위치(+5% 이내)",
       "status": "통과",
-      "value": "1.0%"
-     },
-     {
-      "name": "돌파일 거래량 +50%",
-      "status": "주의",
-      "value": "0.27배"
+      "value": "-0.5%"
      },
      {
       "name": "RS 라인 신고가",
       "status": "주의",
-      "value": "RS 92.0"
+      "value": "RS 88.0"
      },
      {
       "name": "기관 10곳 이상",
@@ -4773,7 +5123,7 @@
      {
       "name": "분기 EPS +25%",
       "status": "통과",
-      "value": "80.2%"
+      "value": "81.6%"
      },
      {
       "name": "매출 +25% 또는 가속",
@@ -4792,8 +5142,8 @@
      },
      {
       "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
+      "status": "탈락",
+      "value": "[13.44, 10.73, 17.69]"
      },
      {
       "name": "Code 33",
@@ -4803,15 +5153,15 @@
     ],
     "tally": {
      "통과": 9,
-     "주의": 5,
-     "탈락": 5,
-     "확인불가": 1
+     "주의": 4,
+     "탈락": 6,
+     "확인불가": 0
     }
    },
    {
     "symbol": "HST",
     "name": "Host Hotels & Resorts Inc",
-    "price": 25.538400650024414,
+    "price": 25.655000686645508,
     "pivot": 26.020000457763672,
     "buy_limit": 27.32,
     "stop": 24.07,
@@ -4820,9 +5170,9 @@
      "뉴스: Host Hotels & Resorts (HST) Stock May Be 17% Undervalued As Cash Flows Look Reasonable",
      "뉴스: Can Host Hotels & Resorts (HST) Still Look Undervalued On Acquisitions And Higher Guidance?"
     ],
-    "pivot_dist": -1.8508831639761227,
+    "pivot_dist": -1.4027661979124135,
     "pattern": "cup_with_handle",
-    "rs": 90.0,
+    "rs": 88.0,
     "industry": "REIT - Hotel & Motel",
     "group_rank": 82,
     "next_earnings": "2027-02-18",
@@ -4833,7 +5183,7 @@
      {
       "name": "트렌드 템플릿(일봉 재계산)",
       "status": "통과",
-      "value": "고점 -2.0%, 저점 +62.5%"
+      "value": "고점 -2.0%, 저점 +62.6%"
      },
      {
       "name": "200일선 상승 기간",
@@ -4883,12 +5233,12 @@
      {
       "name": "피봇 위치(+5% 이내)",
       "status": "통과",
-      "value": "-1.9%"
+      "value": "-1.4%"
      },
      {
       "name": "RS 라인 신고가",
       "status": "주의",
-      "value": "RS 90.0"
+      "value": "RS 88.0"
      },
      {
       "name": "기관 10곳 이상",
@@ -4917,8 +5267,8 @@
      },
      {
       "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
+      "status": "탈락",
+      "value": "[1.04, 0.99, 1.1]"
      },
      {
       "name": "Code 33",
@@ -4929,139 +5279,14 @@
     "tally": {
      "통과": 8,
      "주의": 5,
-     "탈락": 5,
-     "확인불가": 1
-    }
-   },
-   {
-    "symbol": "RLI",
-    "name": "RLI Corp",
-    "price": 67.0999984741211,
-    "pivot": 64.80000305175781,
-    "buy_limit": 68.04,
-    "stop": 59.94,
-    "catalysts": [
-     "뉴스: ETFs Are Net Sellers of RLI Corp. (RLI) on Nov. 25",
-     "뉴스: Are You Looking for a Top Momentum Pick? Why RLI Corp. (RLI) is a Great Choice",
-     "뉴스: Why Is Arch Capital (ACGL) Up 7.6% Since Last Earnings Report?"
-    ],
-    "pivot_dist": 3.5493754846372494,
-    "pattern": "cup_with_handle",
-    "rs": 90.0,
-    "industry": "Insurance - Property & Casualty",
-    "group_rank": 35,
-    "next_earnings": "2027-01-21",
-    "inst_pct": 98.3,
-    "shares_change_pct": 0.2,
-    "last_bar": "2026-12-03",
-    "checks": [
-     {
-      "name": "트렌드 템플릿(일봉 재계산)",
-      "status": "통과",
-      "value": "고점 -5.2%, 저점 +53.3%"
-     },
-     {
-      "name": "200일선 상승 기간",
-      "status": "주의",
-      "value": "31거래일"
-     },
-     {
-      "name": "베이스 횟수(근사)",
-      "status": "통과",
-      "value": "0번째"
-     },
-     {
-      "name": "베이스 전 상승 30%",
-      "status": "탈락",
-      "value": "27.6%"
-     },
-     {
-      "name": "업종 순위",
-      "status": "통과",
-      "value": "35위"
-     },
-     {
-      "name": "베이스 길이",
-      "status": "주의",
-      "value": "28.0주 (cup_with_handle)"
-     },
-     {
-      "name": "변동성 수축",
-      "status": "주의",
-      "value": "[]"
-     },
-     {
-      "name": "핸들 위치(상단 절반, 15% 이내)",
-      "status": "탈락",
-      "value": "위치 0.41, 깊이 19.6%"
-     },
-     {
-      "name": "컵 깊이·길이",
-      "status": "통과",
-      "value": "25.7035%, 28.0주"
-     },
-     {
-      "name": "피봇 위치(+5% 이내)",
-      "status": "통과",
-      "value": "3.5%"
-     },
-     {
-      "name": "돌파일 거래량 +50%",
-      "status": "주의",
-      "value": "0.12배"
-     },
-     {
-      "name": "RS 라인 신고가",
-      "status": "주의",
-      "value": "RS 90.0"
-     },
-     {
-      "name": "기관 10곳 이상",
-      "status": "통과",
-      "value": "565곳, 2026-12-03 565곳에서 +0"
-     },
-     {
-      "name": "분기 EPS +25%",
-      "status": "탈락",
-      "value": "-35.0%"
-     },
-     {
-      "name": "매출 +25% 또는 가속",
-      "status": "탈락",
-      "value": "-6.3%"
-     },
-     {
-      "name": "ROE 17%",
-      "status": "통과",
-      "value": "22.1%"
-     },
-     {
-      "name": "세전이익률 18%",
-      "status": "통과",
-      "value": "26.9%"
-     },
-     {
-      "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
-     },
-     {
-      "name": "Code 33",
-      "status": "탈락",
-      "value": "이익 [-13.2, 35.1, -35.0] 매출 [4.0, 15.2, -6.3] 이익률 [12.9, 29.2, 17.0]"
-     }
-    ],
-    "tally": {
-     "통과": 8,
-     "주의": 5,
-     "탈락": 5,
-     "확인불가": 1
+     "탈락": 6,
+     "확인불가": 0
     }
    },
    {
     "symbol": "PEB",
     "name": "Pebblebrook Hotel Trust",
-    "price": 22.209999084472656,
+    "price": 21.899999618530273,
     "pivot": 22.360000610351562,
     "buy_limit": 23.48,
     "stop": 20.68,
@@ -5070,9 +5295,9 @@
      "뉴스: Best Value Stocks to Buy for December 3rd",
      "뉴스: PEB vs. NHI: Which Stock Is the Better Value Option?"
     ],
-    "pivot_dist": -0.6708475929533877,
+    "pivot_dist": -2.057249460039512,
     "pattern": "cup_with_handle",
-    "rs": 94.0,
+    "rs": 93.0,
     "industry": "REIT - Hotel & Motel",
     "group_rank": 82,
     "next_earnings": "2027-02-25",
@@ -5128,12 +5353,12 @@
      {
       "name": "피봇 위치(+5% 이내)",
       "status": "통과",
-      "value": "-0.7%"
+      "value": "-2.1%"
      },
      {
       "name": "RS 라인 신고가",
       "status": "주의",
-      "value": "RS 94.0"
+      "value": "RS 93.0"
      },
      {
       "name": "기관 10곳 이상",
@@ -5162,8 +5387,8 @@
      },
      {
       "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
+      "status": "탈락",
+      "value": "[-0.93, -0.39, -0.9]"
      },
      {
       "name": "Code 33",
@@ -5174,14 +5399,14 @@
     "tally": {
      "통과": 7,
      "주의": 4,
-     "탈락": 5,
-     "확인불가": 2
+     "탈락": 6,
+     "확인불가": 1
     }
    },
    {
     "symbol": "ICUI",
     "name": "ICU Medical Inc",
-    "price": 172.32000732421875,
+    "price": 168.32000732421875,
     "pivot": 166.7100067138672,
     "buy_limit": 175.05,
     "stop": 154.21,
@@ -5190,11 +5415,11 @@
      "뉴스: Volume Screen Finds IBD Growth Stock Winners In Real Time",
      "뉴스: 3 Reasons Growth Investors Will Love ICU Medical (ICUI)"
     ],
-    "pivot_dist": 3.365125298075412,
+    "pivot_dist": 0.9657492325070133,
     "pattern": "cup_with_handle",
     "rs": 83.0,
     "industry": "Medical Instruments & Supplies",
-    "group_rank": 97,
+    "group_rank": 102,
     "next_earnings": "2027-02-19",
     "inst_pct": 113.8,
     "shares_change_pct": 0.7,
@@ -5223,7 +5448,7 @@
      {
       "name": "업종 순위",
       "status": "주의",
-      "value": "97위"
+      "value": "102위"
      },
      {
       "name": "베이스 길이",
@@ -5253,12 +5478,12 @@
      {
       "name": "피봇 위치(+5% 이내)",
       "status": "통과",
-      "value": "3.4%"
+      "value": "1.0%"
      },
      {
       "name": "돌파일 거래량 +50%",
       "status": "주의",
-      "value": "0.2배"
+      "value": "0.75배"
      },
      {
       "name": "RS 라인 신고가",
@@ -5292,8 +5517,8 @@
      },
      {
       "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
+      "status": "탈락",
+      "value": "[-1.23, -4.83, 0.03]"
      },
      {
       "name": "Code 33",
@@ -5304,256 +5529,6 @@
     "tally": {
      "통과": 9,
      "주의": 4,
-     "탈락": 5,
-     "확인불가": 2
-    }
-   },
-   {
-    "symbol": "ZBH",
-    "name": "Zimmer Biomet Holdings Inc",
-    "price": 105.81990051269531,
-    "pivot": 109.31999969482422,
-    "buy_limit": 114.79,
-    "stop": 101.12,
-    "catalysts": [
-     "뉴스: Meta upgraded, Zillow downgraded: Wall Street's top analyst calls",
-     "뉴스: 3 AI Healthcare Stocks With Up To 24% Earnings Growth",
-     "뉴스: DraftKings downgraded, Dollar General upgraded: Wall Street's top analyst calls"
-    ],
-    "pivot_dist": -3.2017006877970378,
-    "pattern": "cup_with_handle",
-    "rs": 86.0,
-    "industry": "Medical Devices",
-    "group_rank": 97,
-    "next_earnings": "2027-02-10",
-    "inst_pct": 104.6,
-    "shares_change_pct": -1.8,
-    "last_bar": "2026-12-03",
-    "checks": [
-     {
-      "name": "트렌드 템플릿(일봉 재계산)",
-      "status": "통과",
-      "value": "고점 -5.7%, 저점 +34.8%"
-     },
-     {
-      "name": "200일선 상승 기간",
-      "status": "주의",
-      "value": "39거래일"
-     },
-     {
-      "name": "베이스 횟수(근사)",
-      "status": "통과",
-      "value": "1번째"
-     },
-     {
-      "name": "베이스 전 상승 30%",
-      "status": "통과",
-      "value": "43.0%"
-     },
-     {
-      "name": "업종 순위",
-      "status": "주의",
-      "value": "97위"
-     },
-     {
-      "name": "베이스 길이",
-      "status": "통과",
-      "value": "9.0주 (cup_with_handle)"
-     },
-     {
-      "name": "변동성 수축",
-      "status": "통과",
-      "value": "[11.4, 7.2]"
-     },
-     {
-      "name": "마지막 수축 거래량",
-      "status": "통과",
-      "value": "50일 평균의 0.88배"
-     },
-     {
-      "name": "핸들 위치(상단 절반, 15% 이내)",
-      "status": "탈락",
-      "value": "위치 0.49, 깊이 8.8%"
-     },
-     {
-      "name": "컵 깊이·길이",
-      "status": "통과",
-      "value": "15.3121%, 9.0주"
-     },
-     {
-      "name": "피봇 위치(+5% 이내)",
-      "status": "통과",
-      "value": "-3.2%"
-     },
-     {
-      "name": "RS 라인 신고가",
-      "status": "주의",
-      "value": "RS 86.0"
-     },
-     {
-      "name": "기관 10곳 이상",
-      "status": "통과",
-      "value": "1321곳, 증감은 다음 실행부터"
-     },
-     {
-      "name": "분기 EPS +25%",
-      "status": "탈락",
-      "value": "-17.0%"
-     },
-     {
-      "name": "매출 +25% 또는 가속",
-      "status": "탈락",
-      "value": "3.1%"
-     },
-     {
-      "name": "ROE 17%",
-      "status": "탈락",
-      "value": "6.0%"
-     },
-     {
-      "name": "세전이익률 18%",
-      "status": "탈락",
-      "value": "10.1%"
-     },
-     {
-      "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
-     },
-     {
-      "name": "Code 33",
-      "status": "탈락",
-      "value": "이익 [30.8, 29.8, -17.0] 매출 [9.3, 4.8, 3.1] 이익률 [11.4, 9.1, 9.3]"
-     }
-    ],
-    "tally": {
-     "통과": 9,
-     "주의": 3,
-     "탈락": 6,
-     "확인불가": 1
-    }
-   },
-   {
-    "symbol": "LGND",
-    "name": "Ligand Pharmaceuticals Inc",
-    "price": 313.8699951171875,
-    "pivot": 325.8900146484375,
-    "buy_limit": 342.18,
-    "stop": 301.45,
-    "catalysts": [
-     "뉴스: Ligand Pharmaceuticals (LGND) Stock May Be A Bargain On Royalty Cash Flows",
-     "뉴스: Oracle upgraded, Reddit downgraded: Wall Street's top analyst calls",
-     "뉴스: Ligand Pharmaceuticals Sees Strong Royalty Growth Ahead of Investor Day, Oppenheimer Says"
-    ],
-    "pivot_dist": -3.688366930854545,
-    "pattern": "cup_with_handle",
-    "rs": 82.0,
-    "industry": "Biotechnology",
-    "group_rank": 145,
-    "next_earnings": "2027-02-25",
-    "inst_pct": 118.3,
-    "shares_change_pct": 3.5,
-    "last_bar": "2026-12-03",
-    "checks": [
-     {
-      "name": "트렌드 템플릿(일봉 재계산)",
-      "status": "통과",
-      "value": "고점 -5.4%, 저점 +75.8%"
-     },
-     {
-      "name": "200일선 상승 기간",
-      "status": "통과",
-      "value": "297거래일"
-     },
-     {
-      "name": "베이스 횟수(근사)",
-      "status": "탈락",
-      "value": "9번째"
-     },
-     {
-      "name": "베이스 전 상승 30%",
-      "status": "통과",
-      "value": "72.8%"
-     },
-     {
-      "name": "업종 순위",
-      "status": "주의",
-      "value": "145위"
-     },
-     {
-      "name": "베이스 길이",
-      "status": "통과",
-      "value": "13.0주 (cup_with_handle)"
-     },
-     {
-      "name": "변동성 수축",
-      "status": "통과",
-      "value": "[13.4, 7.0]"
-     },
-     {
-      "name": "마지막 수축 거래량",
-      "status": "주의",
-      "value": "50일 평균의 1.04배"
-     },
-     {
-      "name": "핸들 위치(상단 절반, 15% 이내)",
-      "status": "탈락",
-      "value": "위치 0.21, 깊이 13.4%"
-     },
-     {
-      "name": "컵 깊이·길이",
-      "status": "주의",
-      "value": "14.7154%, 13.0주"
-     },
-     {
-      "name": "피봇 위치(+5% 이내)",
-      "status": "통과",
-      "value": "-3.7%"
-     },
-     {
-      "name": "RS 라인 신고가",
-      "status": "주의",
-      "value": "RS 82.0"
-     },
-     {
-      "name": "기관 10곳 이상",
-      "status": "통과",
-      "value": "585곳, 2026-12-03 585곳에서 +0"
-     },
-     {
-      "name": "분기 EPS +25%",
-      "status": "탈락",
-      "value": "-124.3%"
-     },
-     {
-      "name": "매출 +25% 또는 가속",
-      "status": "탈락",
-      "value": "-31.8%"
-     },
-     {
-      "name": "ROE 17%",
-      "status": "탈락",
-      "value": "5.4%"
-     },
-     {
-      "name": "세전이익률 18%",
-      "status": "통과",
-      "value": "59.3%"
-     },
-     {
-      "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
-     },
-     {
-      "name": "Code 33",
-      "status": "탈락",
-      "value": "이익 [-149.3, 900.8, -124.3] 매출 [14.1, 33.7, -31.8] 이익률 [-25.8, 76.2, -36.2]"
-     }
-    ],
-    "tally": {
-     "통과": 8,
-     "주의": 4,
      "탈락": 6,
      "확인불가": 1
     }
@@ -5561,7 +5536,7 @@
    {
     "symbol": "GSAT",
     "name": "Globalstar Inc",
-    "price": 86.6449966430664,
+    "price": 86.48999786376953,
     "pivot": 84.02999877929688,
     "buy_limit": 88.23,
     "stop": 77.73,
@@ -5570,11 +5545,11 @@
      "뉴스: Rocket Lab’s Visibility is Precisely Why It Separates From AST Space Mobile Into 2027",
      "뉴스: Three Reasons To Rethink AST SpaceMobile Stock Now"
     ],
-    "pivot_dist": 3.111981318288212,
+    "pivot_dist": 2.927524836616736,
     "pattern": "cup_with_handle",
-    "rs": 88.0,
+    "rs": 86.0,
     "industry": "Telecom Services",
-    "group_rank": 108,
+    "group_rank": 125,
     "next_earnings": "2027-02-26",
     "inst_pct": 30.6,
     "shares_change_pct": 1.3,
@@ -5603,7 +5578,7 @@
      {
       "name": "업종 순위",
       "status": "주의",
-      "value": "108위"
+      "value": "125위"
      },
      {
       "name": "베이스 길이",
@@ -5633,17 +5608,17 @@
      {
       "name": "피봇 위치(+5% 이내)",
       "status": "통과",
-      "value": "3.1%"
+      "value": "2.9%"
      },
      {
       "name": "돌파일 거래량 +50%",
       "status": "주의",
-      "value": "0.25배"
+      "value": "0.76배"
      },
      {
       "name": "RS 라인 신고가",
       "status": "주의",
-      "value": "RS 88.0"
+      "value": "RS 86.0"
      },
      {
       "name": "기관 10곳 이상",
@@ -5652,8 +5627,8 @@
      },
      {
       "name": "분기 EPS +25%",
-      "status": "탈락",
-      "value": "-1538.7%"
+      "status": "확인불가",
+      "value": ""
      },
      {
       "name": "매출 +25% 또는 가속",
@@ -5672,8 +5647,8 @@
      },
      {
       "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
+      "status": "탈락",
+      "value": "[-0.3, -0.59, -0.15]"
      },
      {
       "name": "Code 33",
@@ -5686,6 +5661,256 @@
      "주의": 6,
      "탈락": 6,
      "확인불가": 1
+    }
+   },
+   {
+    "symbol": "ZBH",
+    "name": "Zimmer Biomet Holdings Inc",
+    "price": 106.05999755859375,
+    "pivot": 109.31999969482422,
+    "buy_limit": 114.79,
+    "stop": 101.12,
+    "catalysts": [
+     "뉴스: Meta upgraded, Zillow downgraded: Wall Street's top analyst calls",
+     "뉴스: 3 AI Healthcare Stocks With Up To 24% Earnings Growth",
+     "뉴스: DraftKings downgraded, Dollar General upgraded: Wall Street's top analyst calls"
+    ],
+    "pivot_dist": -2.982072946698713,
+    "pattern": "cup_with_handle",
+    "rs": 87.0,
+    "industry": "Medical Devices",
+    "group_rank": 102,
+    "next_earnings": "2027-02-10",
+    "inst_pct": 104.6,
+    "shares_change_pct": -1.8,
+    "last_bar": "2026-12-03",
+    "checks": [
+     {
+      "name": "트렌드 템플릿(일봉 재계산)",
+      "status": "통과",
+      "value": "고점 -5.7%, 저점 +34.8%"
+     },
+     {
+      "name": "200일선 상승 기간",
+      "status": "주의",
+      "value": "39거래일"
+     },
+     {
+      "name": "베이스 횟수(근사)",
+      "status": "통과",
+      "value": "1번째"
+     },
+     {
+      "name": "베이스 전 상승 30%",
+      "status": "통과",
+      "value": "43.0%"
+     },
+     {
+      "name": "업종 순위",
+      "status": "주의",
+      "value": "102위"
+     },
+     {
+      "name": "베이스 길이",
+      "status": "통과",
+      "value": "9.0주 (cup_with_handle)"
+     },
+     {
+      "name": "변동성 수축",
+      "status": "통과",
+      "value": "[11.4, 7.2]"
+     },
+     {
+      "name": "마지막 수축 거래량",
+      "status": "통과",
+      "value": "50일 평균의 0.88배"
+     },
+     {
+      "name": "핸들 위치(상단 절반, 15% 이내)",
+      "status": "탈락",
+      "value": "위치 0.49, 깊이 8.8%"
+     },
+     {
+      "name": "컵 깊이·길이",
+      "status": "통과",
+      "value": "15.3121%, 9.0주"
+     },
+     {
+      "name": "피봇 위치(+5% 이내)",
+      "status": "통과",
+      "value": "-3.0%"
+     },
+     {
+      "name": "RS 라인 신고가",
+      "status": "주의",
+      "value": "RS 87.0"
+     },
+     {
+      "name": "기관 10곳 이상",
+      "status": "통과",
+      "value": "1321곳, 증감은 다음 실행부터"
+     },
+     {
+      "name": "분기 EPS +25%",
+      "status": "탈락",
+      "value": "-13.8%"
+     },
+     {
+      "name": "매출 +25% 또는 가속",
+      "status": "탈락",
+      "value": "3.1%"
+     },
+     {
+      "name": "ROE 17%",
+      "status": "탈락",
+      "value": "6.0%"
+     },
+     {
+      "name": "세전이익률 18%",
+      "status": "탈락",
+      "value": "10.1%"
+     },
+     {
+      "name": "연 EPS 3년 성장",
+      "status": "탈락",
+      "value": "[4.88, 4.43, 3.55]"
+     },
+     {
+      "name": "Code 33",
+      "status": "탈락",
+      "value": "이익 [30.8, 29.8, -17.0] 매출 [9.3, 4.8, 3.1] 이익률 [11.4, 9.1, 9.3]"
+     }
+    ],
+    "tally": {
+     "통과": 9,
+     "주의": 3,
+     "탈락": 7,
+     "확인불가": 0
+    }
+   },
+   {
+    "symbol": "LGND",
+    "name": "Ligand Pharmaceuticals Inc",
+    "price": 309.1400146484375,
+    "pivot": 325.8900146484375,
+    "buy_limit": 342.18,
+    "stop": 301.45,
+    "catalysts": [
+     "뉴스: Ligand Pharmaceuticals (LGND) Stock May Be A Bargain On Royalty Cash Flows",
+     "뉴스: Oracle upgraded, Reddit downgraded: Wall Street's top analyst calls",
+     "뉴스: Ligand Pharmaceuticals Sees Strong Royalty Growth Ahead of Investor Day, Oppenheimer Says"
+    ],
+    "pivot_dist": -5.139770857376378,
+    "pattern": "cup_with_handle",
+    "rs": 88.0,
+    "industry": "Biotechnology",
+    "group_rank": 140,
+    "next_earnings": "2027-02-25",
+    "inst_pct": 118.3,
+    "shares_change_pct": 3.5,
+    "last_bar": "2026-12-03",
+    "checks": [
+     {
+      "name": "트렌드 템플릿(일봉 재계산)",
+      "status": "통과",
+      "value": "고점 -5.4%, 저점 +75.8%"
+     },
+     {
+      "name": "200일선 상승 기간",
+      "status": "통과",
+      "value": "297거래일"
+     },
+     {
+      "name": "베이스 횟수(근사)",
+      "status": "탈락",
+      "value": "9번째"
+     },
+     {
+      "name": "베이스 전 상승 30%",
+      "status": "통과",
+      "value": "72.8%"
+     },
+     {
+      "name": "업종 순위",
+      "status": "주의",
+      "value": "140위"
+     },
+     {
+      "name": "베이스 길이",
+      "status": "통과",
+      "value": "13.0주 (cup_with_handle)"
+     },
+     {
+      "name": "변동성 수축",
+      "status": "통과",
+      "value": "[13.4, 7.0]"
+     },
+     {
+      "name": "마지막 수축 거래량",
+      "status": "주의",
+      "value": "50일 평균의 1.04배"
+     },
+     {
+      "name": "핸들 위치(상단 절반, 15% 이내)",
+      "status": "탈락",
+      "value": "위치 0.21, 깊이 13.4%"
+     },
+     {
+      "name": "컵 깊이·길이",
+      "status": "주의",
+      "value": "14.7154%, 13.0주"
+     },
+     {
+      "name": "피봇 위치(+5% 이내)",
+      "status": "통과",
+      "value": "-5.1%"
+     },
+     {
+      "name": "RS 라인 신고가",
+      "status": "주의",
+      "value": "RS 88.0"
+     },
+     {
+      "name": "기관 10곳 이상",
+      "status": "통과",
+      "value": "585곳, 2026-12-03 585곳에서 +0"
+     },
+     {
+      "name": "분기 EPS +25%",
+      "status": "탈락",
+      "value": "-125.2%"
+     },
+     {
+      "name": "매출 +25% 또는 가속",
+      "status": "탈락",
+      "value": "-31.8%"
+     },
+     {
+      "name": "ROE 17%",
+      "status": "탈락",
+      "value": "5.4%"
+     },
+     {
+      "name": "세전이익률 18%",
+      "status": "통과",
+      "value": "59.3%"
+     },
+     {
+      "name": "연 EPS 3년 성장",
+      "status": "탈락",
+      "value": "[2.94, -0.22, 6.13]"
+     },
+     {
+      "name": "Code 33",
+      "status": "탈락",
+      "value": "이익 [-149.3, 900.8, -124.3] 매출 [14.1, 33.7, -31.8] 이익률 [-25.8, 76.2, -36.2]"
+     }
+    ],
+    "tally": {
+     "통과": 8,
+     "주의": 4,
+     "탈락": 7,
+     "확인불가": 0
     }
    }
   ],
@@ -5703,7 +5928,7 @@
    "트렌드": 92,
    "셋업": 31,
    "실적": 3,
-   "패턴추가": 6
+   "패턴추가": 4
   },
   "trend_summary": {
    "index_trend": "neutral",
@@ -5916,7 +6141,7 @@
     "next_earnings": null,
     "inst_pct": 16.0,
     "shares_change_pct": 0.3,
-    "last_bar": "2026-12-03",
+    "last_bar": "2026-12-04",
     "checks": [
      {
       "name": "트렌드 템플릿(일봉 재계산)",
@@ -5926,7 +6151,7 @@
      {
       "name": "200일선 상승 기간",
       "status": "통과",
-      "value": "105거래일"
+      "value": "106거래일"
      },
      {
       "name": "베이스 횟수(근사)",
@@ -5946,7 +6171,7 @@
      {
       "name": "패턴 power_play",
       "status": "통과",
-      "value": "8주 내 +111%, 조정 14%, 24일 횡보, 최근 폭 0.2%"
+      "value": "8주 내 +111%, 조정 14%, 25일 횡보, 최근 폭 0.2%"
      },
      {
       "name": "마지막 수축 거래량",
@@ -6012,116 +6237,6 @@
     }
    },
    {
-    "symbol": "4373.T",
-    "name": "シンプレクス・ホールディングス",
-    "price": 1219.0,
-    "pivot": 1227.0,
-    "buy_limit": 1288.35,
-    "stop": 1134.98,
-    "catalysts": [
-     "뉴스: Simplex Holdings (TSE:4373) Stock Price Chases Q2 Earnings As Margins Tighten",
-     "뉴스: Simplex Holdings (TSE:4373) Stock Could Be Pricey On Cash Flow Assumptions",
-     "뉴스: High Growth Tech Stocks Including Simplex Holdings And Two Others"
-    ],
-    "pivot_dist": -0.6519967400163029,
-    "pattern": "3c",
-    "rs": 85.0,
-    "industry": "Information Technology Services",
-    "group_rank": 63,
-    "next_earnings": "2027-01-28",
-    "inst_pct": 20.4,
-    "shares_change_pct": -1.8,
-    "last_bar": "2026-12-03",
-    "checks": [
-     {
-      "name": "트렌드 템플릿(일봉 재계산)",
-      "status": "통과",
-      "value": "고점 -7.0%, 저점 +64.5%"
-     },
-     {
-      "name": "200일선 상승 기간",
-      "status": "통과",
-      "value": "87거래일"
-     },
-     {
-      "name": "베이스 횟수(근사)",
-      "status": "주의",
-      "value": "3번째"
-     },
-     {
-      "name": "베이스 전 상승 30%",
-      "status": "통과",
-      "value": "115.8%"
-     },
-     {
-      "name": "업종 순위",
-      "status": "주의",
-      "value": "63위"
-     },
-     {
-      "name": "패턴 3c",
-      "status": "통과",
-      "value": "앞선 상승 +77%, 조정 17%, 컵 위치 0.58, 최근 폭 6.4%"
-     },
-     {
-      "name": "마지막 수축 거래량",
-      "status": "주의",
-      "value": "50일 평균의 1.03배"
-     },
-     {
-      "name": "피봇 위치(+5% 이내)",
-      "status": "통과",
-      "value": "-0.7%"
-     },
-     {
-      "name": "RS 라인 신고가",
-      "status": "주의",
-      "value": "RS 85.0"
-     },
-     {
-      "name": "기관 10곳 이상",
-      "status": "통과",
-      "value": "94곳, 증감은 다음 실행부터"
-     },
-     {
-      "name": "분기 EPS +25%",
-      "status": "탈락",
-      "value": "-2.2%"
-     },
-     {
-      "name": "매출 +25% 또는 가속",
-      "status": "탈락",
-      "value": "18.5%"
-     },
-     {
-      "name": "ROE 17%",
-      "status": "통과",
-      "value": "20.6%"
-     },
-     {
-      "name": "세전이익률 18%",
-      "status": "통과",
-      "value": "24.5%"
-     },
-     {
-      "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
-     },
-     {
-      "name": "Code 33",
-      "status": "확인불가",
-      "value": "분기 5개"
-     }
-    ],
-    "tally": {
-     "통과": 8,
-     "주의": 4,
-     "탈락": 2,
-     "확인불가": 2
-    }
-   },
-   {
     "symbol": "8725.T",
     "name": "ＭＳ＆ＡＤインシュアランスグループホールディングス",
     "price": 5430.0,
@@ -6139,19 +6254,19 @@
     "industry": "Insurance - Property & Casualty",
     "group_rank": 43,
     "next_earnings": "2027-02-12",
-    "inst_pct": 49.9,
+    "inst_pct": 49.8,
     "shares_change_pct": -4.0,
-    "last_bar": "2026-12-03",
+    "last_bar": "2026-12-04",
     "checks": [
      {
       "name": "트렌드 템플릿(일봉 재계산)",
       "status": "통과",
-      "value": "고점 -2.4%, 저점 +72.5%"
+      "value": "고점 -2.0%, 저점 +71.9%"
      },
      {
       "name": "200일선 상승 기간",
       "status": "통과",
-      "value": "261거래일"
+      "value": "262거래일"
      },
      {
       "name": "베이스 횟수(근사)",
@@ -6186,7 +6301,7 @@
      {
       "name": "마지막 수축 거래량",
       "status": "통과",
-      "value": "50일 평균의 0.72배"
+      "value": "50일 평균의 0.71배"
      },
      {
       "name": "핸들 위치(상단 절반, 15% 이내)",
@@ -6216,7 +6331,12 @@
      {
       "name": "기관 10곳 이상",
       "status": "통과",
-      "value": "407곳, 2026-12-03 407곳에서 +0"
+      "value": "405곳, 2026-12-03 407곳에서 -2"
+     },
+     {
+      "name": "기관 수 증가",
+      "status": "주의",
+      "value": "-2곳"
      },
      {
       "name": "분기 EPS +25%",
@@ -6251,7 +6371,7 @@
     ],
     "tally": {
      "통과": 12,
-     "주의": 5,
+     "주의": 6,
      "탈락": 2,
      "확인불가": 2
     }
@@ -6260,13 +6380,13 @@
     "symbol": "4768.T",
     "name": "大塚商会",
     "price": 3967.0,
-    "pivot": 4084.0,
-    "buy_limit": 4288.2,
-    "stop": 3777.7,
+    "pivot": 4287.0,
+    "buy_limit": 4501.35,
+    "stop": 3965.48,
     "catalysts": [
      "뉴스: CrowdStrike Expands JAPAC MSSP Partnerships To Broaden Falcon SMB Reach"
     ],
-    "pivot_dist": -2.864838393731639,
+    "pivot_dist": -0.6764637275484042,
     "pattern": "3c",
     "rs": 93.0,
     "industry": "Information Technology Services",
@@ -6274,17 +6394,17 @@
     "next_earnings": "2027-02-02",
     "inst_pct": 34.9,
     "shares_change_pct": 0.0,
-    "last_bar": "2026-12-03",
+    "last_bar": "2026-12-04",
     "checks": [
      {
       "name": "트렌드 템플릿(일봉 재계산)",
       "status": "통과",
-      "value": "고점 -12.2%, 저점 +50.1%"
+      "value": "고점 -5.8%, 저점 +61.1%"
      },
      {
       "name": "200일선 상승 기간",
       "status": "통과",
-      "value": "87거래일"
+      "value": "88거래일"
      },
      {
       "name": "베이스 횟수(근사)",
@@ -6304,17 +6424,17 @@
      {
       "name": "패턴 3c",
       "status": "통과",
-      "value": "앞선 상승 +71%, 조정 21%, 컵 위치 0.42, 최근 폭 4.8%"
+      "value": "앞선 상승 +71%, 조정 21%, 컵 위치 0.73, 최근 폭 9.3%"
      },
      {
       "name": "마지막 수축 거래량",
-      "status": "통과",
-      "value": "50일 평균의 0.75배"
+      "status": "주의",
+      "value": "50일 평균의 1.58배"
      },
      {
       "name": "피봇 위치(+5% 이내)",
       "status": "통과",
-      "value": "-2.9%"
+      "value": "-0.7%"
      },
      {
       "name": "RS 라인 신고가",
@@ -6324,7 +6444,12 @@
      {
       "name": "기관 10곳 이상",
       "status": "통과",
-      "value": "290곳, 2026-12-01 290곳에서 +0"
+      "value": "289곳, 2026-12-01 290곳에서 -1"
+     },
+     {
+      "name": "기관 수 증가",
+      "status": "주의",
+      "value": "-1곳"
      },
      {
       "name": "분기 EPS +25%",
@@ -6358,114 +6483,8 @@
      }
     ],
     "tally": {
-     "통과": 9,
-     "주의": 2,
-     "탈락": 3,
-     "확인불가": 2
-    }
-   },
-   {
-    "symbol": "3762.T",
-    "name": "テクマトリックス",
-    "price": 3180.0,
-    "pivot": 3300.0,
-    "buy_limit": 3465.0,
-    "stop": 3052.5,
-    "catalysts": [],
-    "pivot_dist": -3.6363636363636376,
-    "pattern": "3c",
-    "rs": 92.0,
-    "industry": "Information Technology Services",
-    "group_rank": 63,
-    "next_earnings": null,
-    "inst_pct": 43.0,
-    "shares_change_pct": 0.0,
-    "last_bar": "2026-12-03",
-    "checks": [
-     {
-      "name": "트렌드 템플릿(일봉 재계산)",
-      "status": "통과",
-      "value": "고점 -15.2%, 저점 +99.3%"
-     },
-     {
-      "name": "200일선 상승 기간",
-      "status": "주의",
-      "value": "82거래일"
-     },
-     {
-      "name": "베이스 횟수(근사)",
-      "status": "통과",
-      "value": "1번째"
-     },
-     {
-      "name": "베이스 전 상승 30%",
-      "status": "통과",
-      "value": "135.1%"
-     },
-     {
-      "name": "업종 순위",
-      "status": "주의",
-      "value": "63위"
-     },
-     {
-      "name": "패턴 3c",
-      "status": "통과",
-      "value": "앞선 상승 +135%, 조정 21%, 컵 위치 0.28, 최근 폭 6.7%"
-     },
-     {
-      "name": "마지막 수축 거래량",
-      "status": "통과",
-      "value": "50일 평균의 0.74배"
-     },
-     {
-      "name": "피봇 위치(+5% 이내)",
-      "status": "통과",
-      "value": "-3.6%"
-     },
-     {
-      "name": "RS 라인 신고가",
-      "status": "주의",
-      "value": "RS 92.0"
-     },
-     {
-      "name": "기관 10곳 이상",
-      "status": "통과",
-      "value": "72곳, 2026-12-01 72곳에서 +0"
-     },
-     {
-      "name": "분기 EPS +25%",
-      "status": "탈락",
-      "value": "5.1%"
-     },
-     {
-      "name": "매출 +25% 또는 가속",
-      "status": "탈락",
-      "value": "14.8%"
-     },
-     {
-      "name": "ROE 17%",
-      "status": "통과",
-      "value": "18.2%"
-     },
-     {
-      "name": "세전이익률 18%",
-      "status": "탈락",
-      "value": "11.0%"
-     },
-     {
-      "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
-     },
-     {
-      "name": "Code 33",
-      "status": "확인불가",
-      "value": "분기 5개"
-     }
-    ],
-    "tally": {
      "통과": 8,
-     "주의": 3,
+     "주의": 4,
      "탈락": 3,
      "확인불가": 2
     }
@@ -6490,12 +6509,12 @@
     "next_earnings": "2027-02-11",
     "inst_pct": 46.4,
     "shares_change_pct": -5.1,
-    "last_bar": "2026-12-03",
+    "last_bar": "2026-12-04",
     "checks": [
      {
       "name": "트렌드 템플릿(일봉 재계산)",
       "status": "통과",
-      "value": "고점 -2.5%, 저점 +66.1%"
+      "value": "고점 -0.7%, 저점 +57.2%"
      },
      {
       "name": "200일선 상승 기간",
@@ -6560,7 +6579,12 @@
      {
       "name": "기관 10곳 이상",
       "status": "통과",
-      "value": "421곳, 2026-12-03 421곳에서 +0"
+      "value": "420곳, 2026-12-03 421곳에서 -1"
+     },
+     {
+      "name": "기관 수 증가",
+      "status": "주의",
+      "value": "-1곳"
      },
      {
       "name": "분기 EPS +25%",
@@ -6595,7 +6619,142 @@
     ],
     "tally": {
      "통과": 10,
-     "주의": 5,
+     "주의": 6,
+     "탈락": 3,
+     "확인불가": 2
+    }
+   },
+   {
+    "symbol": "6758.T",
+    "name": "ソニーグループ",
+    "price": 4339.0,
+    "pivot": 4359.0,
+    "buy_limit": 4576.95,
+    "stop": 4032.08,
+    "catalysts": [
+     "뉴스: This Day 32 Years Ago, Sony Released the PlayStation and Built the World’s Largest Gaming Company",
+     "뉴스: Five Iron Golf founders on when to take investors' money",
+     "뉴스: Is Jensen Huang Nvidia's biggest risk?"
+    ],
+    "pivot_dist": -0.4588208304657031,
+    "pattern": "cup_with_handle",
+    "rs": 90.0,
+    "industry": "Consumer Electronics",
+    "group_rank": 59,
+    "next_earnings": "2027-02-04",
+    "inst_pct": 45.7,
+    "shares_change_pct": -1.9,
+    "last_bar": "2026-12-04",
+    "checks": [
+     {
+      "name": "트렌드 템플릿(일봉 재계산)",
+      "status": "통과",
+      "value": "고점 -7.0%, 저점 +40.2%"
+     },
+     {
+      "name": "200일선 상승 기간",
+      "status": "주의",
+      "value": "21거래일"
+     },
+     {
+      "name": "베이스 횟수(근사)",
+      "status": "통과",
+      "value": "1번째"
+     },
+     {
+      "name": "베이스 전 상승 30%",
+      "status": "통과",
+      "value": "50.7%"
+     },
+     {
+      "name": "조정장 방어",
+      "status": "통과",
+      "value": "시장 조정에도 버팀"
+     },
+     {
+      "name": "업종 순위",
+      "status": "주의",
+      "value": "59위"
+     },
+     {
+      "name": "베이스 길이",
+      "status": "주의",
+      "value": "27.0주 (cup_with_handle)"
+     },
+     {
+      "name": "변동성 수축",
+      "status": "주의",
+      "value": "[8.5]"
+     },
+     {
+      "name": "마지막 수축 거래량",
+      "status": "주의",
+      "value": "50일 평균의 1.05배"
+     },
+     {
+      "name": "핸들 위치(상단 절반, 15% 이내)",
+      "status": "통과",
+      "value": "위치 0.74, 깊이 4.2%"
+     },
+     {
+      "name": "컵 깊이·길이",
+      "status": "통과",
+      "value": "16.7442%, 27.0주"
+     },
+     {
+      "name": "피봇 위치(+5% 이내)",
+      "status": "통과",
+      "value": "-0.5%"
+     },
+     {
+      "name": "RS 라인 신고가",
+      "status": "주의",
+      "value": "RS 90.0"
+     },
+     {
+      "name": "기관 10곳 이상",
+      "status": "통과",
+      "value": "695곳, 2026-12-03 696곳에서 -1"
+     },
+     {
+      "name": "기관 수 증가",
+      "status": "주의",
+      "value": "-1곳"
+     },
+     {
+      "name": "분기 EPS +25%",
+      "status": "주의",
+      "value": "24.2%"
+     },
+     {
+      "name": "매출 +25% 또는 가속",
+      "status": "탈락",
+      "value": "10.3%"
+     },
+     {
+      "name": "ROE 17%",
+      "status": "탈락",
+      "value": "15.0%"
+     },
+     {
+      "name": "세전이익률 18%",
+      "status": "탈락",
+      "value": "11.4%"
+     },
+     {
+      "name": "연 EPS 3년 성장",
+      "status": "확인불가",
+      "value": "[]"
+     },
+     {
+      "name": "Code 33",
+      "status": "확인불가",
+      "value": "분기 5개"
+     }
+    ],
+    "tally": {
+     "통과": 8,
+     "주의": 8,
      "탈락": 3,
      "확인불가": 2
     }
@@ -6608,7 +6767,7 @@
     "buy_limit": 3437.7,
     "stop": 3028.45,
     "catalysts": [],
-    "pivot_dist": -2.779474648747704,
+    "pivot_dist": -3.145998778252901,
     "pattern": "3c",
     "rs": 93.0,
     "industry": "Department Stores",
@@ -6616,12 +6775,12 @@
     "next_earnings": "2026-12-25",
     "inst_pct": 55.1,
     "shares_change_pct": -3.0,
-    "last_bar": "2026-12-03",
+    "last_bar": "2026-12-04",
     "checks": [
      {
       "name": "트렌드 템플릿(일봉 재계산)",
       "status": "통과",
-      "value": "고점 -11.2%, 저점 +54.3%"
+      "value": "고점 -11.5%, 저점 +53.7%"
      },
      {
       "name": "200일선 상승 기간",
@@ -6651,7 +6810,7 @@
      {
       "name": "패턴 3c",
       "status": "통과",
-      "value": "앞선 상승 +84%, 조정 29%, 컵 위치 0.62, 최근 폭 6.7%"
+      "value": "앞선 상승 +84%, 조정 29%, 컵 위치 0.61, 최근 폭 6.7%"
      },
      {
       "name": "마지막 수축 거래량",
@@ -6661,7 +6820,7 @@
      {
       "name": "피봇 위치(+5% 이내)",
       "status": "통과",
-      "value": "-2.8%"
+      "value": "-3.1%"
      },
      {
       "name": "RS 라인 신고가",
@@ -6712,136 +6871,6 @@
     }
    },
    {
-    "symbol": "6758.T",
-    "name": "ソニーグループ",
-    "price": 4339.0,
-    "pivot": 4359.0,
-    "buy_limit": 4576.95,
-    "stop": 4032.08,
-    "catalysts": [
-     "뉴스: Five Iron Golf founders on when to take investors' money",
-     "뉴스: Is Jensen Huang Nvidia's biggest risk?",
-     "뉴스: Acorns CEO: You should get to decide where your tax dollars go"
-    ],
-    "pivot_dist": -0.4588208304657031,
-    "pattern": "cup_with_handle",
-    "rs": 90.0,
-    "industry": "Consumer Electronics",
-    "group_rank": 59,
-    "next_earnings": "2027-02-04",
-    "inst_pct": 45.7,
-    "shares_change_pct": -1.9,
-    "last_bar": "2026-12-03",
-    "checks": [
-     {
-      "name": "트렌드 템플릿(일봉 재계산)",
-      "status": "통과",
-      "value": "고점 -5.0%, 저점 +43.3%"
-     },
-     {
-      "name": "200일선 상승 기간",
-      "status": "탈락",
-      "value": "20거래일"
-     },
-     {
-      "name": "베이스 횟수(근사)",
-      "status": "통과",
-      "value": "1번째"
-     },
-     {
-      "name": "베이스 전 상승 30%",
-      "status": "통과",
-      "value": "50.7%"
-     },
-     {
-      "name": "조정장 방어",
-      "status": "통과",
-      "value": "시장 조정에도 버팀"
-     },
-     {
-      "name": "업종 순위",
-      "status": "주의",
-      "value": "59위"
-     },
-     {
-      "name": "베이스 길이",
-      "status": "주의",
-      "value": "27.0주 (cup_with_handle)"
-     },
-     {
-      "name": "변동성 수축",
-      "status": "주의",
-      "value": "[7.3]"
-     },
-     {
-      "name": "마지막 수축 거래량",
-      "status": "주의",
-      "value": "50일 평균의 1.09배"
-     },
-     {
-      "name": "핸들 위치(상단 절반, 15% 이내)",
-      "status": "통과",
-      "value": "위치 0.74, 깊이 3.9%"
-     },
-     {
-      "name": "컵 깊이·길이",
-      "status": "통과",
-      "value": "16.7442%, 27.0주"
-     },
-     {
-      "name": "피봇 위치(+5% 이내)",
-      "status": "통과",
-      "value": "-0.5%"
-     },
-     {
-      "name": "RS 라인 신고가",
-      "status": "주의",
-      "value": "RS 90.0"
-     },
-     {
-      "name": "기관 10곳 이상",
-      "status": "통과",
-      "value": "696곳, 2026-12-03 696곳에서 +0"
-     },
-     {
-      "name": "분기 EPS +25%",
-      "status": "주의",
-      "value": "24.2%"
-     },
-     {
-      "name": "매출 +25% 또는 가속",
-      "status": "탈락",
-      "value": "10.3%"
-     },
-     {
-      "name": "ROE 17%",
-      "status": "탈락",
-      "value": "15.0%"
-     },
-     {
-      "name": "세전이익률 18%",
-      "status": "탈락",
-      "value": "11.4%"
-     },
-     {
-      "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
-     },
-     {
-      "name": "Code 33",
-      "status": "확인불가",
-      "value": "분기 5개"
-     }
-    ],
-    "tally": {
-     "통과": 8,
-     "주의": 6,
-     "탈락": 4,
-     "확인불가": 2
-    }
-   },
-   {
     "symbol": "2531.T",
     "name": "宝ホールディングス",
     "price": 2825.0,
@@ -6853,7 +6882,7 @@
      "뉴스: Takara Holdings (TSE:2531) Stock Looks Pricey After ValueAct Board Challenge",
      "뉴스: Takara Holdings (TSE:2531) Stock Price And Q1 Results Meet A P/E Reality Check"
     ],
-    "pivot_dist": -1.085434173669464,
+    "pivot_dist": -0.682773109243695,
     "pattern": "3c",
     "rs": 87.0,
     "industry": "Beverages - Brewers",
@@ -6861,12 +6890,12 @@
     "next_earnings": "2027-02-12",
     "inst_pct": 65.3,
     "shares_change_pct": -1.2,
-    "last_bar": "2026-12-03",
+    "last_bar": "2026-12-04",
     "checks": [
      {
       "name": "트렌드 템플릿(일봉 재계산)",
       "status": "통과",
-      "value": "고점 -20.3%, 저점 +110.7%"
+      "value": "고점 -20.0%, 저점 +111.5%"
      },
      {
       "name": "200일선 상승 기간",
@@ -6891,17 +6920,17 @@
      {
       "name": "패턴 3c",
       "status": "통과",
-      "value": "앞선 상승 +164%, 조정 28%, 컵 위치 0.28, 최근 폭 7.1%"
+      "value": "앞선 상승 +164%, 조정 28%, 컵 위치 0.29, 최근 폭 7.1%"
      },
      {
       "name": "마지막 수축 거래량",
       "status": "통과",
-      "value": "50일 평균의 0.45배"
+      "value": "50일 평균의 0.43배"
      },
      {
       "name": "피봇 위치(+5% 이내)",
       "status": "통과",
-      "value": "-1.1%"
+      "value": "-0.7%"
      },
      {
       "name": "RS 라인 신고가",
@@ -6952,7 +6981,7 @@
     }
    }
   ],
-  "stale_days": -2
+  "stale_days": 0
  },
  {
   "market": "CN",
@@ -7151,17 +7180,17 @@
     "next_earnings": null,
     "inst_pct": 5.5,
     "shares_change_pct": -1.1,
-    "last_bar": "2026-12-03",
+    "last_bar": "2026-12-04",
     "checks": [
      {
       "name": "트렌드 템플릿(일봉 재계산)",
       "status": "통과",
-      "value": "고점 -3.9%, 저점 +50.6%"
+      "value": "고점 -2.9%, 저점 +52.1%"
      },
      {
       "name": "200일선 상승 기간",
       "status": "주의",
-      "value": "82거래일"
+      "value": "83거래일"
      },
      {
       "name": "베이스 횟수(근사)",
@@ -7244,9 +7273,9 @@
     "buy_limit": 6.86,
     "stop": 6.04,
     "catalysts": [
-     "뉴스: Pinterest vs. Reddit: Which Social Media Stock Is a Better Buy for 2027?",
-     "뉴스: CoreWeave’s $4.3B Loan Offering Is Getting Enough Takers, Helping Reduce Its Financing Cost",
-     "뉴스: Blackstone, Sequoia Looking to Lead Waymo Tender at $140B Price Tag"
+     "뉴스: Can Netflix Stock Bounce Here As Growth Slows?",
+     "뉴스: Palo Alto Up 31% In 6 Days. Too Late?",
+     "뉴스: Is Verizon Communications (VZ) Undervalued On Its New York Subway 5G Expansion?"
     ],
     "pivot_dist": 4.900459418070435,
     "pattern": "cup_with_handle",
@@ -7256,17 +7285,17 @@
     "next_earnings": null,
     "inst_pct": 3.4,
     "shares_change_pct": 0.0,
-    "last_bar": "2026-12-03",
+    "last_bar": "2026-12-04",
     "checks": [
      {
       "name": "트렌드 템플릿(일봉 재계산)",
       "status": "통과",
-      "value": "고점 -6.5%, 저점 +37.3%"
+      "value": "고점 -5.6%, 저점 +38.7%"
      },
      {
       "name": "200일선 상승 기간",
       "status": "주의",
-      "value": "37거래일"
+      "value": "38거래일"
      },
      {
       "name": "베이스 횟수(근사)",
@@ -7357,7 +7386,7 @@
     "next_earnings": null,
     "inst_pct": 9.4,
     "shares_change_pct": 0.0,
-    "last_bar": "2026-12-03",
+    "last_bar": "2026-12-04",
     "checks": [
      {
       "name": "트렌드 템플릿(일봉 재계산)",
@@ -7367,7 +7396,7 @@
      {
       "name": "200일선 상승 기간",
       "status": "통과",
-      "value": "106거래일"
+      "value": "107거래일"
      },
      {
       "name": "베이스 횟수(근사)",
@@ -7392,12 +7421,12 @@
      {
       "name": "변동성 수축",
       "status": "통과",
-      "value": "[11.6, 5.2, 3.2]"
+      "value": "[11.6, 5.2, 3.9]"
      },
      {
       "name": "마지막 수축 거래량",
       "status": "통과",
-      "value": "50일 평균의 0.78배"
+      "value": "50일 평균의 0.77배"
      },
      {
       "name": "핸들 위치(상단 절반, 15% 이내)",
@@ -7482,17 +7511,17 @@
     "next_earnings": null,
     "inst_pct": 4.1,
     "shares_change_pct": -3.3,
-    "last_bar": "2026-12-03",
+    "last_bar": "2026-12-04",
     "checks": [
      {
       "name": "트렌드 템플릿(일봉 재계산)",
       "status": "통과",
-      "value": "고점 -2.0%, 저점 +40.0%"
+      "value": "고점 -1.5%, 저점 +40.7%"
      },
      {
       "name": "200일선 상승 기간",
       "status": "통과",
-      "value": "96거래일"
+      "value": "97거래일"
      },
      {
       "name": "베이스 횟수(근사)",
@@ -7527,7 +7556,7 @@
      {
       "name": "마지막 수축 거래량",
       "status": "주의",
-      "value": "50일 평균의 1.07배"
+      "value": "50일 평균의 1.08배"
      },
      {
       "name": "핸들 위치(상단 절반, 15% 이내)",
@@ -7608,17 +7637,17 @@
     "next_earnings": null,
     "inst_pct": 19.4,
     "shares_change_pct": 0.8,
-    "last_bar": "2026-12-03",
+    "last_bar": "2026-12-04",
     "checks": [
      {
       "name": "트렌드 템플릿(일봉 재계산)",
       "status": "통과",
-      "value": "고점 -3.7%, 저점 +48.8%"
+      "value": "고점 -7.4%, 저점 +43.0%"
      },
      {
       "name": "200일선 상승 기간",
       "status": "주의",
-      "value": "29거래일"
+      "value": "30거래일"
      },
      {
       "name": "베이스 횟수(근사)",
@@ -7648,12 +7677,12 @@
      {
       "name": "변동성 수축",
       "status": "주의",
-      "value": "[5.5]"
+      "value": "[8.0]"
      },
      {
       "name": "마지막 수축 거래량",
-      "status": "통과",
-      "value": "50일 평균의 0.87배"
+      "status": "주의",
+      "value": "50일 평균의 1.0배"
      },
      {
       "name": "핸들 위치(상단 절반, 15% 이내)",
@@ -7717,8 +7746,8 @@
      }
     ],
     "tally": {
-     "통과": 13,
-     "주의": 4,
+     "통과": 12,
+     "주의": 5,
      "탈락": 2,
      "확인불가": 2
     }
@@ -7739,17 +7768,17 @@
     "next_earnings": null,
     "inst_pct": 11.0,
     "shares_change_pct": 0.0,
-    "last_bar": "2026-12-03",
+    "last_bar": "2026-12-04",
     "checks": [
      {
       "name": "트렌드 템플릿(일봉 재계산)",
       "status": "통과",
-      "value": "고점 -6.0%, 저점 +41.4%"
+      "value": "고점 -4.9%, 저점 +43.0%"
      },
      {
       "name": "200일선 상승 기간",
       "status": "주의",
-      "value": "71거래일"
+      "value": "72거래일"
      },
      {
       "name": "베이스 횟수(근사)",
@@ -7845,112 +7874,6 @@
     }
    },
    {
-    "symbol": "600267.SS",
-    "name": "海正药业",
-    "price": 12.56,
-    "pivot": 12.829999923706055,
-    "buy_limit": 13.47,
-    "stop": 11.87,
-    "catalysts": [],
-    "pivot_dist": -0.8573628786544218,
-    "pattern": "3c",
-    "rs": 94.0,
-    "industry": "Drug Manufacturers - Specialty & Generic",
-    "group_rank": 32,
-    "next_earnings": null,
-    "inst_pct": 2.3,
-    "shares_change_pct": 0.0,
-    "last_bar": "2026-12-03",
-    "checks": [
-     {
-      "name": "트렌드 템플릿(일봉 재계산)",
-      "status": "통과",
-      "value": "고점 -15.2%, 저점 +38.3%"
-     },
-     {
-      "name": "200일선 상승 기간",
-      "status": "통과",
-      "value": "102거래일"
-     },
-     {
-      "name": "베이스 횟수(근사)",
-      "status": "주의",
-      "value": "3번째"
-     },
-     {
-      "name": "베이스 전 상승 30%",
-      "status": "통과",
-      "value": "62.8%"
-     },
-     {
-      "name": "업종 순위",
-      "status": "통과",
-      "value": "32위"
-     },
-     {
-      "name": "패턴 3c",
-      "status": "통과",
-      "value": "앞선 상승 +63%, 조정 28%, 컵 위치 0.45, 최근 폭 7.3%"
-     },
-     {
-      "name": "마지막 수축 거래량",
-      "status": "통과",
-      "value": "50일 평균의 0.99배"
-     },
-     {
-      "name": "피봇 위치(+5% 이내)",
-      "status": "통과",
-      "value": "-0.9%"
-     },
-     {
-      "name": "RS 라인 신고가",
-      "status": "주의",
-      "value": "RS 94.0"
-     },
-     {
-      "name": "기관 10곳 이상",
-      "status": "통과",
-      "value": "59곳, 2026-12-01 58곳에서 +1"
-     },
-     {
-      "name": "분기 EPS +25%",
-      "status": "통과",
-      "value": "167.8%"
-     },
-     {
-      "name": "매출 +25% 또는 가속",
-      "status": "탈락",
-      "value": "-20.4%"
-     },
-     {
-      "name": "ROE 17%",
-      "status": "탈락",
-      "value": "13.3%"
-     },
-     {
-      "name": "세전이익률 18%",
-      "status": "탈락",
-      "value": "7.7%"
-     },
-     {
-      "name": "연 EPS 3년 성장",
-      "status": "확인불가",
-      "value": "[]"
-     },
-     {
-      "name": "Code 33",
-      "status": "확인불가",
-      "value": "분기 5개"
-     }
-    ],
-    "tally": {
-     "통과": 9,
-     "주의": 2,
-     "탈락": 3,
-     "확인불가": 2
-    }
-   },
-   {
     "symbol": "601998.SS",
     "name": "XD中信银",
     "price": 9.38,
@@ -7970,17 +7893,17 @@
     "next_earnings": null,
     "inst_pct": 6.7,
     "shares_change_pct": 2.3,
-    "last_bar": "2026-12-03",
+    "last_bar": "2026-12-04",
     "checks": [
      {
       "name": "트렌드 템플릿(일봉 재계산)",
       "status": "통과",
-      "value": "고점 -5.6%, 저점 +37.7%"
+      "value": "고점 -2.1%, 저점 +42.7%"
      },
      {
       "name": "200일선 상승 기간",
       "status": "통과",
-      "value": "92거래일"
+      "value": "93거래일"
      },
      {
       "name": "베이스 횟수(근사)",
@@ -8015,7 +7938,7 @@
      {
       "name": "마지막 수축 거래량",
       "status": "주의",
-      "value": "50일 평균의 1.15배"
+      "value": "50일 평균의 1.13배"
      },
      {
       "name": "피봇 위치(+5% 이내)",
@@ -8076,6 +7999,112 @@
     }
    },
    {
+    "symbol": "600267.SS",
+    "name": "海正药业",
+    "price": 12.56,
+    "pivot": 12.920000076293945,
+    "buy_limit": 13.57,
+    "stop": 11.95,
+    "catalysts": [],
+    "pivot_dist": -3.328175717001425,
+    "pattern": "3c",
+    "rs": 94.0,
+    "industry": "Drug Manufacturers - Specialty & Generic",
+    "group_rank": 32,
+    "next_earnings": null,
+    "inst_pct": 2.3,
+    "shares_change_pct": 0.0,
+    "last_bar": "2026-12-04",
+    "checks": [
+     {
+      "name": "트렌드 템플릿(일봉 재계산)",
+      "status": "탈락",
+      "value": "고점 -16.7%, 저점 +35.8%"
+     },
+     {
+      "name": "200일선 상승 기간",
+      "status": "통과",
+      "value": "103거래일"
+     },
+     {
+      "name": "베이스 횟수(근사)",
+      "status": "주의",
+      "value": "3번째"
+     },
+     {
+      "name": "베이스 전 상승 30%",
+      "status": "통과",
+      "value": "62.8%"
+     },
+     {
+      "name": "업종 순위",
+      "status": "통과",
+      "value": "32위"
+     },
+     {
+      "name": "패턴 3c",
+      "status": "통과",
+      "value": "앞선 상승 +63%, 조정 28%, 컵 위치 0.40, 최근 폭 8.0%"
+     },
+     {
+      "name": "마지막 수축 거래량",
+      "status": "통과",
+      "value": "50일 평균의 0.98배"
+     },
+     {
+      "name": "피봇 위치(+5% 이내)",
+      "status": "통과",
+      "value": "-3.3%"
+     },
+     {
+      "name": "RS 라인 신고가",
+      "status": "주의",
+      "value": "RS 94.0"
+     },
+     {
+      "name": "기관 10곳 이상",
+      "status": "통과",
+      "value": "59곳, 2026-12-01 58곳에서 +1"
+     },
+     {
+      "name": "분기 EPS +25%",
+      "status": "통과",
+      "value": "167.8%"
+     },
+     {
+      "name": "매출 +25% 또는 가속",
+      "status": "탈락",
+      "value": "-20.4%"
+     },
+     {
+      "name": "ROE 17%",
+      "status": "탈락",
+      "value": "13.3%"
+     },
+     {
+      "name": "세전이익률 18%",
+      "status": "탈락",
+      "value": "7.7%"
+     },
+     {
+      "name": "연 EPS 3년 성장",
+      "status": "확인불가",
+      "value": "[]"
+     },
+     {
+      "name": "Code 33",
+      "status": "확인불가",
+      "value": "분기 5개"
+     }
+    ],
+    "tally": {
+     "통과": 8,
+     "주의": 2,
+     "탈락": 4,
+     "확인불가": 2
+    }
+   },
+   {
     "symbol": "000690.SZ",
     "name": "宝新能源",
     "price": 5.78,
@@ -8093,12 +8122,12 @@
     "next_earnings": null,
     "inst_pct": 5.8,
     "shares_change_pct": 0.0,
-    "last_bar": "2026-12-03",
+    "last_bar": "2026-12-04",
     "checks": [
      {
       "name": "트렌드 템플릿(일봉 재계산)",
       "status": "통과",
-      "value": "고점 -10.4%, 저점 +42.4%"
+      "value": "고점 -12.2%, 저점 +39.7%"
      },
      {
       "name": "200일선 상승 기간",
@@ -8128,12 +8157,12 @@
      {
       "name": "변동성 수축",
       "status": "통과",
-      "value": "[30.5, 11.1]"
+      "value": "[30.5, 11.1, 6.4]"
      },
      {
       "name": "마지막 수축 거래량",
       "status": "통과",
-      "value": "50일 평균의 0.94배"
+      "value": "50일 평균의 0.83배"
      },
      {
       "name": "핸들 위치(상단 절반, 15% 이내)",
@@ -8222,17 +8251,17 @@
     "next_earnings": null,
     "inst_pct": 16.7,
     "shares_change_pct": -0.2,
-    "last_bar": "2026-12-03",
+    "last_bar": "2026-12-04",
     "checks": [
      {
       "name": "트렌드 템플릿(일봉 재계산)",
       "status": "통과",
-      "value": "고점 -15.5%, 저점 +60.7%"
+      "value": "고점 -14.1%, 저점 +63.4%"
      },
      {
       "name": "200일선 상승 기간",
       "status": "통과",
-      "value": "108거래일"
+      "value": "109거래일"
      },
      {
       "name": "베이스 횟수(근사)",
@@ -8328,6 +8357,6 @@
     }
    }
   ],
-  "stale_days": 4
+  "stale_days": 6
  }
 ]
