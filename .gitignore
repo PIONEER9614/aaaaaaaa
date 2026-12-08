@@ -26,3 +26,10 @@ data/research.db.tmp
 # VIC 열람 내용·세션 (개인 열람용 · 재배포 금지 → 저장소에 올리지 않음)
 data/vic/
 vic_cookies.json
+
+# 개인 정보·재배포 금지 자료 (공개 저장소라 올리지 않음, 2026-12-08)
+발표자료/
+data/investment_club_reports/
+docs/vic_*_digest.md
+data/naver_research/_meta/logs/
+*.bak

@@ -27,7 +27,7 @@ load_dotenv(Path.home() / ".claude-code-secrets" / ".env")
 CORE_KEY      = os.getenv("CORE_API_KEY", "DtGby7HTXo1LdxzenWusjfFJg9N2mrVk")
 BOT_TOKEN     = (os.getenv("TELEGRAM_BOT_TOKEN") or "").strip()
 CHAT_ID       = (os.getenv("TELEGRAM_CHAT_ID") or "").strip()
-UNPAYWALL_EMAIL = "ninzago9614@gmail.com"
+UNPAYWALL_EMAIL = os.getenv("UNPAYWALL_EMAIL", "")  # 공개 저장소라 값은 .env·Secrets에만
 
 DOWNLOAD_DIR = Path("papers")
 HISTORY_FILE = Path("paper_history.json")
