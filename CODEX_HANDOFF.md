@@ -76,8 +76,8 @@ git stash; git pull --rebase; git stash pop; git push
 GitHub 레포 → Settings → Secrets and variables → Actions → New repository secret
 
 필요한 Secrets (아직 없으면 추가):
-- `NAVER_ID` = `history9614`
-- `NAVER_PW` = `baeksun96141`
+- `NAVER_ID` = (네이버 아이디, 값은 Secrets에만)
+- `NAVER_PW` = (네이버 비밀번호, 값은 Secrets에만)
 
 **주의:** `NAVER_NEIGHBORS` secret은 더 이상 필요 없음 (피드 직접 수집 방식으로 전환)
 
