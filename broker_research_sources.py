@@ -50,7 +50,7 @@ ALIASES = {
 
 def walk_pages(load, since, until, *, use_cutoff=True):
     previous_pages = set()
-    for page in range(1, 501):
+    for page in range(1, 2001):  # 삼성은 한 쪽 7건이라 2년치에 1,500쪽 가까이 필요
         reports, more = load(page)
         fingerprint = tuple((r.url, r.title, r.published) for r in reports)
         if (not reports and more and use_cutoff) or (reports and fingerprint in previous_pages):
@@ -60,7 +60,7 @@ def walk_pages(load, since, until, *, use_cutoff=True):
         dates = [r.published for r in reports]
         if not more or (use_cutoff and dates and dates == sorted(dates, reverse=True) and dates[-1] < since):
             return
-    raise ListingError("목록이 500쪽을 넘어 확인이 끝나지 않음")
+    raise ListingError("목록이 2000쪽을 넘어 확인이 끝나지 않음")
 
 
 def leading(get, page):
