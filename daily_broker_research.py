@@ -30,7 +30,7 @@ DIRECT_STATUS = {
     "LS증권": "공식 기업분석 목록 계좌 고객 로그인 필요",
     "NH투자증권": "기존 NH 수집기·보관 폴더 별도 운영, 신규 수집기에서 직접 수집 미확인",
     "한국투자증권": "기존 한투 수집기·보관 폴더 별도 운영",
-    "삼성증권": "공개 PDF는 확인, 전체 목록 점검 화면으로 직접 수집 미확인",
+    "삼성증권": "공개 목록은 평일 07:30~20:00만 열림",
     "현대차증권": "공식 목록 점검 화면으로 직접 수집 미확인",
     "신영증권": "공식 공개 목록은 2025-06-09부터, 그 전 리포트는 목록에 없음",
     "메리츠증권": "공개 PDF는 확인, 전체 목록 직접 수집 미확인",
@@ -53,7 +53,11 @@ class BrowserlessReader:
         if elapsed < gap:
             time.sleep(gap - elapsed)
         self.last_request[host] = time.monotonic()
-        response = self.session.request(method, url, timeout=(10, 35), **kwargs)
+        try:
+            response = self.session.request(method, url, timeout=(10, 35), **kwargs)
+        except (requests.Timeout, requests.ConnectionError):
+            time.sleep(10)  # 흥국 등 작은 사이트가 가끔 응답을 멈춤, 한 번만 다시
+            response = self.session.request(method, url, timeout=(10, 60), **kwargs)
         response.raise_for_status()
         return response
 
@@ -131,6 +135,8 @@ def file_suffix(data):
         return ".png"
     if data.startswith(b"\xff\xd8\xff") and data.endswith(b"\xff\xd9"):
         return ".jpg"
+    if data.startswith(b"BM") and int.from_bytes(data[2:6], "little") == len(data):
+        return ".bmp"  # 흥국 일부 리포트는 본문 그림(BMP)만 올라옴
     raise ListingError("PDF·이미지 원문이 아닌 응답 또는 불완전한 파일")
 
 

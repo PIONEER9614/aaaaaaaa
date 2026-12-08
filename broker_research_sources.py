@@ -293,6 +293,34 @@ def shinyoung(get, page):
     return reports, page * 100 < data.get("total", 0)
 
 
+SAMSUNG_CODES = {"1010": "투자전략", "1040": "파생", "1050": "경제", "1060": "채권·크레딧",
+                 "2010": "기업분석", "2020": "산업분석", "3010": "해외기업", "3020": "해외전략",
+                 "4010": "투자전략", "4020": "시황", "4030": "시황"}
+
+
+def samsung(get, page):
+    """삼성증권 리서치 통합검색 목록(로그인 불필요, 한 쪽 7건, 최신순, 2026-12-08 확인).
+    평일 07:30~20:00만 열림, 그 밖엔 점검 화면이 와서 목록 오류로 멈춤."""
+    host = "https://www.samsungpop.com"
+    response = get(f"{host}/sscommon/jsp/search/research/research_pop.jsp", method="POST",
+                   data={"startCount": (page - 1) * 7, "range": "A", "startDate": "1970.01.01",
+                         "endDate": date.today().strftime("%Y.%m.%d"), "GUBUN": "today",
+                         "searchField": "AUTHOR_DF", "query": ""})
+    rows = [tr for tr in soup(response).select("table.board tr") if tr.select("td")]
+    if not rows:
+        raise ListingError("삼성 리서치 목록 없음(이용 시간 07:30~20:00 밖이거나 화면 바뀜)")
+    reports = []
+    for tr in rows:
+        link, cells = tr.select_one("a[href*='fileName=']"), tr.select("td")
+        if not link or len(cells) < 3:
+            raise ListingError("삼성 목록 줄 형식 바뀜")
+        title = re.sub(r"\s*PDF 원문보기\(새창열림\)\s*$", "", link.get("title") or text(link))
+        code = link["href"].split("fileName=")[1].split("/")[0]
+        reports.append(Report("삼성증권", SAMSUNG_CODES.get(code, code),
+                              date.fromisoformat(text(cells[2])), title, urljoin(host, link["href"]), True))
+    return reports, len(rows) == 7
+
+
 DIRECT = {
     "toss": ("토스증권", toss, ()),
     "leading": ("리딩투자증권", leading, ()),
@@ -321,6 +349,7 @@ DIRECT = {
     "bookook-indicator": ("부국증권", bookook, ("research_2_5", "시장지표")),
     "bookook-flow": ("부국증권", bookook, ("research_2_6", "투자주체별매매동향")),
     "shinyoung": ("신영증권", shinyoung, ()),
+    "samsung": ("삼성증권", samsung, ()),
     "openreport-issues": ("", openreport, ("index", 4)),
     "openreport-company": ("", openreport, ("research", 5)),
 }
