@@ -163703,11 +163703,11 @@
     "saved": false,
     "skipped_reason": "page_count_lt_10",
     "page_count": 0,
-    "title": "리튬 공정수에서 LFP 리사이클로",
+    "title": "앵커테넌트 유치의 핵심은 ‘가동시점’",
     "firm": "신한투자증권",
-    "date": "2026.12.01",
+    "date": "2026.12.02",
     "pdf_url": "https://www.shinhansec.com/siw/insights/research/list/view-popup.do",
-    "checked_at": "2026-12-08T23:14:25"
+    "checked_at": "2026-12-09T09:49:39"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/64/20261109_industry_770427000.pdf": {
     "saved": false,
@@ -188117,7 +188117,7 @@
     "sector": "화장품",
     "company": "아로마티카",
     "company_code": "0015N0",
-    "checked_at": "2026-12-08T23:09:43"
+    "checked_at": "2026-12-09T09:44:23"
   },
   "company:https://stock.pstatic.net/stock-research/company/16/20261202_company_950127000.pdf": {
     "saved": true,
@@ -188131,7 +188131,7 @@
     "sector": "우주항공과국방",
     "company": "한화에어로스페이스",
     "company_code": "012450",
-    "checked_at": "2026-12-08T23:09:43"
+    "checked_at": "2026-12-09T09:44:23"
   },
   "company:https://stock.pstatic.net/stock-research/company/57/20261202_company_539092000.pdf": {
     "saved": true,
@@ -188145,7 +188145,7 @@
     "sector": "무선통신서비스",
     "company": "SK텔레콤",
     "company_code": "017670",
-    "checked_at": "2026-12-08T23:09:45"
+    "checked_at": "2026-12-09T09:44:24"
   },
   "company:https://stock.pstatic.net/stock-research/company/56/20261202_company_454568000.pdf": {
     "saved": true,
@@ -188159,7 +188159,7 @@
     "sector": "생명과학도구및서비스",
     "company": "토모큐브",
     "company_code": "475960",
-    "checked_at": "2026-12-08T23:09:47"
+    "checked_at": "2026-12-09T09:44:27"
   },
   "company:https://stock.pstatic.net/stock-research/company/15/20261202_company_55205000.pdf": {
     "saved": true,
@@ -188173,7 +188173,7 @@
     "sector": "석유와가스",
     "company": "SK",
     "company_code": "034730",
-    "checked_at": "2026-12-08T23:09:47"
+    "checked_at": "2026-12-09T09:44:27"
   },
   "company:https://stock.pstatic.net/stock-research/company/40/20261202_company_357174000.pdf": {
     "saved": true,
@@ -188187,7 +188187,7 @@
     "sector": "제약",
     "company": "오스코텍",
     "company_code": "039200",
-    "checked_at": "2026-12-08T23:09:49"
+    "checked_at": "2026-12-09T09:44:29"
   },
   "company:https://stock.pstatic.net/stock-research/company/40/20261202_company_581421000.pdf": {
     "saved": true,
@@ -188201,7 +188201,7 @@
     "sector": "디스플레이장비및부품",
     "company": "이녹스첨단소재",
     "company_code": "272290",
-    "checked_at": "2026-12-08T23:09:50"
+    "checked_at": "2026-12-09T09:44:30"
   },
   "company:https://stock.pstatic.net/stock-research/company/40/20261202_company_833788000.pdf": {
     "saved": true,
@@ -188229,7 +188229,7 @@
     "sector": "광고",
     "company": "매드업",
     "company_code": "0039P0",
-    "checked_at": "2026-12-08T23:09:50"
+    "checked_at": "2026-12-09T09:44:32"
   },
   "company:https://stock.pstatic.net/stock-research/company/40/20261202_company_653686000.pdf": {
     "saved": true,
@@ -188243,7 +188243,7 @@
     "sector": "다각화된통신서비스",
     "company": "KT",
     "company_code": "030200",
-    "checked_at": "2026-12-08T23:09:51"
+    "checked_at": "2026-12-09T09:44:33"
   },
   "company:https://stock.pstatic.net/stock-research/company/61/20261202_company_50956000.pdf": {
     "saved": true,
@@ -188257,7 +188257,7 @@
     "sector": "건설",
     "company": "GS건설",
     "company_code": "006360",
-    "checked_at": "2026-12-08T23:09:52"
+    "checked_at": "2026-12-09T09:44:36"
   },
   "company:https://stock.pstatic.net/stock-research/company/39/20261202_company_968829000.pdf": {
     "saved": true,
@@ -188271,7 +188271,7 @@
     "sector": "디스플레이장비및부품",
     "company": "선익시스템",
     "company_code": "171090",
-    "checked_at": "2026-12-08T23:09:53"
+    "checked_at": "2026-12-09T09:44:36"
   },
   "company:https://stock.pstatic.net/stock-research/company/39/20261202_company_924957000.pdf": {
     "saved": true,
@@ -188285,7 +188285,7 @@
     "sector": "기타",
     "company": "라온로보틱스",
     "company_code": "232680",
-    "checked_at": "2026-12-08T23:09:54"
+    "checked_at": "2026-12-09T09:44:36"
   },
   "company:https://stock.pstatic.net/stock-research/company/74/20261202_company_123346000.pdf": {
     "saved": true,
@@ -188299,7 +188299,7 @@
     "sector": "반도체와반도체장비",
     "company": "네오셈",
     "company_code": "253590",
-    "checked_at": "2026-12-08T23:09:55"
+    "checked_at": "2026-12-09T09:44:39"
   },
   "company:https://stock.pstatic.net/stock-research/company/74/20261202_company_285160000.pdf": {
     "saved": true,
@@ -188313,7 +188313,7 @@
     "sector": "기타",
     "company": "LS티라유텍",
     "company_code": "322180",
-    "checked_at": "2026-12-08T23:09:58"
+    "checked_at": "2026-12-09T09:44:40"
   },
   "company:https://stock.pstatic.net/stock-research/company/40/20261202_company_532318000.pdf": {
     "saved": true,
@@ -188327,7 +188327,7 @@
     "sector": "기타",
     "company": "미코",
     "company_code": "059090",
-    "checked_at": "2026-12-08T23:09:58"
+    "checked_at": "2026-12-09T09:44:42"
   },
   "company:https://stock.pstatic.net/stock-research/company/21/20261202_company_169180000.pdf": {
     "saved": true,
@@ -188341,7 +188341,7 @@
     "sector": "건설",
     "company": "GS건설",
     "company_code": "006360",
-    "checked_at": "2026-12-08T23:09:59"
+    "checked_at": "2026-12-09T09:44:45"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/18/20261202_industry_868931000.pdf": {
     "saved": false,
@@ -188351,7 +188351,7 @@
     "firm": "유안타증권",
     "date": "2026.12.02",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/18/20261202_industry_868931000.pdf",
-    "checked_at": "2026-12-08T23:12:36"
+    "checked_at": "2026-12-09T09:49:14"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/15/20261202_industry_946338000.pdf": {
     "saved": true,
@@ -188365,7 +188365,7 @@
     "sector": "지주회사",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:12:38"
+    "checked_at": "2026-12-09T09:49:15"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/16/20261202_industry_997066000.pdf": {
     "saved": false,
@@ -188375,7 +188375,7 @@
     "firm": "한화투자증권",
     "date": "2026.12.02",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/16/20261202_industry_997066000.pdf",
-    "checked_at": "2026-12-08T23:12:41"
+    "checked_at": "2026-12-09T09:49:15"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/15/20261202_industry_894297000.pdf": {
     "saved": true,
@@ -188389,7 +188389,7 @@
     "sector": "기타",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:12:41"
+    "checked_at": "2026-12-09T09:49:18"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/16/20261202_industry_459939000.pdf": {
     "saved": false,
@@ -188399,7 +188399,7 @@
     "firm": "한화투자증권",
     "date": "2026.12.02",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/16/20261202_industry_459939000.pdf",
-    "checked_at": "2026-12-08T23:12:42"
+    "checked_at": "2026-12-09T09:49:18"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/15/20261202_industry_323646000.pdf": {
     "saved": true,
@@ -188413,7 +188413,7 @@
     "sector": "인터넷포탈",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:12:42"
+    "checked_at": "2026-12-09T09:49:19"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/16/20261202_industry_657298000.pdf": {
     "saved": true,
@@ -188427,7 +188427,7 @@
     "sector": "기타",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:12:45"
+    "checked_at": "2026-12-09T09:49:19"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/16/20261202_industry_443215000.pdf": {
     "saved": false,
@@ -188437,7 +188437,7 @@
     "firm": "한화투자증권",
     "date": "2026.12.02",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/16/20261202_industry_443215000.pdf",
-    "checked_at": "2026-12-08T23:12:46"
+    "checked_at": "2026-12-09T09:49:19"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/57/20261202_industry_953873000.pdf": {
     "saved": true,
@@ -188451,7 +188451,7 @@
     "sector": "자동차",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:12:48"
+    "checked_at": "2026-12-09T09:49:22"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/64/20261202_industry_612776000.pdf": {
     "saved": true,
@@ -188465,7 +188465,7 @@
     "sector": "IT",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:12:50"
+    "checked_at": "2026-12-09T09:49:23"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/57/20261202_industry_972230000.pdf": {
     "saved": false,
@@ -188475,7 +188475,7 @@
     "firm": "하나증권",
     "date": "2026.12.02",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/57/20261202_industry_972230000.pdf",
-    "checked_at": "2026-12-08T23:12:52"
+    "checked_at": "2026-12-09T09:49:26"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/57/20261202_industry_381321000.pdf": {
     "saved": true,
@@ -188489,7 +188489,7 @@
     "sector": "자동차",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:12:54"
+    "checked_at": "2026-12-09T09:49:29"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/57/20261202_industry_89682000.pdf": {
     "saved": false,
@@ -188499,7 +188499,7 @@
     "firm": "하나증권",
     "date": "2026.12.02",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/57/20261202_industry_89682000.pdf",
-    "checked_at": "2026-12-08T23:12:57"
+    "checked_at": "2026-12-09T09:49:31"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/57/20261202_industry_18434000.pdf": {
     "saved": false,
@@ -188509,7 +188509,7 @@
     "firm": "하나증권",
     "date": "2026.12.02",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/57/20261202_industry_18434000.pdf",
-    "checked_at": "2026-12-08T23:13:00"
+    "checked_at": "2026-12-09T09:49:34"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/63/20261202_industry_323717000.pdf": {
     "saved": false,
@@ -188519,7 +188519,7 @@
     "firm": "유진투자증권",
     "date": "2026.12.02",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/63/20261202_industry_323717000.pdf",
-    "checked_at": "2026-12-08T23:13:02"
+    "checked_at": "2026-12-09T09:49:34"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/66/20261202_industry_16065000.pdf": {
     "saved": false,
@@ -188529,7 +188529,7 @@
     "firm": "유진투자증권",
     "date": "2026.12.02",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/66/20261202_industry_16065000.pdf",
-    "checked_at": "2026-12-08T23:13:04"
+    "checked_at": "2026-12-09T09:49:34"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/66/20261202_industry_583698000.pdf": {
     "saved": false,
@@ -188539,7 +188539,7 @@
     "firm": "DS투자증권",
     "date": "2026.12.02",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/66/20261202_industry_583698000.pdf",
-    "checked_at": "2026-12-08T23:13:04"
+    "checked_at": "2026-12-09T09:49:35"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/66/20261202_industry_250451000.pdf": {
     "saved": true,
@@ -188553,7 +188553,7 @@
     "sector": "에너지",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:13:05"
+    "checked_at": "2026-12-09T09:49:35"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/63/20261202_industry_429576000.pdf": {
     "saved": true,
@@ -188567,7 +188567,7 @@
     "sector": "제약",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:13:05"
+    "checked_at": "2026-12-09T09:49:35"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/66/20261202_industry_902226000.pdf": {
     "saved": false,
@@ -188577,7 +188577,7 @@
     "firm": "DS투자증권",
     "date": "2026.12.02",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/66/20261202_industry_902226000.pdf",
-    "checked_at": "2026-12-08T23:13:06"
+    "checked_at": "2026-12-09T09:49:35"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/63/20261202_industry_59030000.pdf": {
     "saved": false,
@@ -188587,7 +188587,7 @@
     "firm": "유진투자증권",
     "date": "2026.12.02",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/63/20261202_industry_59030000.pdf",
-    "checked_at": "2026-12-08T23:13:08"
+    "checked_at": "2026-12-09T09:49:36"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/64/20261202_industry_804131000.pdf": {
     "saved": false,
@@ -188597,7 +188597,7 @@
     "firm": "SK증권",
     "date": "2026.12.02",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/64/20261202_industry_804131000.pdf",
-    "checked_at": "2026-12-08T23:13:11"
+    "checked_at": "2026-12-09T09:49:36"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/40/20261202_industry_865958000.pdf": {
     "saved": false,
@@ -188607,7 +188607,7 @@
     "firm": "IBK투자증권",
     "date": "2026.12.02",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/40/20261202_industry_865958000.pdf",
-    "checked_at": "2026-12-08T23:13:14"
+    "checked_at": "2026-12-09T09:49:37"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/64/20261202_industry_994733000.pdf": {
     "saved": true,
@@ -188621,7 +188621,7 @@
     "sector": "화장품",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:13:18"
+    "checked_at": "2026-12-09T09:49:39"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/40/20261202_industry_745803000.pdf": {
     "saved": true,
@@ -188635,7 +188635,7 @@
     "sector": "자동차",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:13:22"
+    "checked_at": "2026-12-09T09:49:39"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/39/20261202_industry_657861000.pdf": {
     "saved": false,
@@ -188645,7 +188645,7 @@
     "firm": "키움증권",
     "date": "2026.12.02",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/39/20261202_industry_657861000.pdf",
-    "checked_at": "2026-12-08T23:13:24"
+    "checked_at": "2026-12-09T09:49:40"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/39/20261202_industry_355771000.pdf": {
     "saved": false,
@@ -188655,7 +188655,7 @@
     "firm": "키움증권",
     "date": "2026.12.02",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/39/20261202_industry_355771000.pdf",
-    "checked_at": "2026-12-08T23:13:26"
+    "checked_at": "2026-12-09T09:49:40"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/15/20261202_invest_244782000.pdf": {
     "saved": true,
@@ -188669,7 +188669,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:15:46"
+    "checked_at": "2026-12-09T09:50:15"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/16/20261202_invest_878132000.pdf": {
     "saved": true,
@@ -188683,7 +188683,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:15:48"
+    "checked_at": "2026-12-09T09:50:18"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/63/20261202_invest_809219000.pdf": {
     "saved": true,
@@ -188697,7 +188697,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:15:51"
+    "checked_at": "2026-12-09T09:50:19"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/63/20261202_invest_864878000.pdf": {
     "saved": true,
@@ -188711,7 +188711,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:15:53"
+    "checked_at": "2026-12-09T09:50:19"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/57/20261202_invest_284757000.pdf": {
     "saved": true,
@@ -188725,7 +188725,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:15:55"
+    "checked_at": "2026-12-09T09:50:22"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/57/20261202_invest_901132000.pdf": {
     "saved": true,
@@ -188739,7 +188739,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:15:57"
+    "checked_at": "2026-12-09T09:50:22"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/40/20261202_invest_399648000.pdf": {
     "saved": true,
@@ -188753,7 +188753,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:15:58"
+    "checked_at": "2026-12-09T09:50:25"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/21/20261202_invest_271911000.pdf": {
     "saved": true,
@@ -188767,7 +188767,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:16:00"
+    "checked_at": "2026-12-09T09:50:28"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/21/20261202_invest_735212000.pdf": {
     "saved": true,
@@ -188781,7 +188781,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:16:03"
+    "checked_at": "2026-12-09T09:50:28"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/21/20261202_invest_403325000.pdf": {
     "saved": true,
@@ -188795,7 +188795,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:16:05"
+    "checked_at": "2026-12-09T09:50:31"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/39/20261202_invest_2887000.pdf": {
     "saved": true,
@@ -188809,7 +188809,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:16:06"
+    "checked_at": "2026-12-09T09:50:32"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/39/20261202_invest_613624000.pdf": {
     "saved": true,
@@ -188823,7 +188823,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:16:09"
+    "checked_at": "2026-12-09T09:50:32"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/39/20261202_invest_267534000.pdf": {
     "saved": true,
@@ -188837,7 +188837,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:16:12"
+    "checked_at": "2026-12-09T09:50:33"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/-/20261202_invest_442803000.pdf": {
     "saved": true,
@@ -188851,7 +188851,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:16:14"
+    "checked_at": "2026-12-09T09:50:33"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/63/20261202_invest_517779000.pdf": {
     "saved": true,
@@ -188865,7 +188865,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:16:16"
+    "checked_at": "2026-12-09T09:50:33"
   },
   "economy:https://stock.pstatic.net/stock-research/economy/15/20261202_economy_99043000.pdf": {
     "saved": true,
@@ -188879,7 +188879,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:06"
+    "checked_at": "2026-12-09T09:50:46"
   },
   "economy:https://stock.pstatic.net/stock-research/economy/16/20261202_economy_361835000.pdf": {
     "saved": true,
@@ -188893,7 +188893,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:08"
+    "checked_at": "2026-12-09T09:50:47"
   },
   "economy:https://stock.pstatic.net/stock-research/economy/21/20261202_economy_270490000.pdf": {
     "saved": true,
@@ -188907,7 +188907,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:08"
+    "checked_at": "2026-12-09T09:50:47"
   },
   "economy:https://stock.pstatic.net/stock-research/economy/39/20261202_economy_634856000.pdf": {
     "saved": true,
@@ -188921,7 +188921,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:09"
+    "checked_at": "2026-12-09T09:50:49"
   },
   "economy:https://stock.pstatic.net/stock-research/economy/61/20261202_economy_828813000.pdf": {
     "saved": true,
@@ -188935,7 +188935,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:10"
+    "checked_at": "2026-12-09T09:50:50"
   },
   "economy:https://stock.pstatic.net/stock-research/economy/63/20261202_economy_132832000.pdf": {
     "saved": true,
@@ -188949,7 +188949,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:13"
+    "checked_at": "2026-12-09T09:50:52"
   },
   "bond:https://stock.pstatic.net/stock-research/debenture/18/20261202_debenture_827267000.pdf": {
     "saved": true,
@@ -188963,7 +188963,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:42"
+    "checked_at": "2026-12-09T09:51:04"
   },
   "bond:https://stock.pstatic.net/stock-research/debenture/63/20261202_debenture_752896000.pdf": {
     "saved": true,
@@ -188977,7 +188977,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:45"
+    "checked_at": "2026-12-09T09:51:04"
   },
   "bond:https://stock.pstatic.net/stock-research/debenture/76/20261202_debenture_515159000.pdf": {
     "saved": true,
@@ -188991,7 +188991,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:47"
+    "checked_at": "2026-12-09T09:51:05"
   },
   "company:https://stock.pstatic.net/stock-research/company/15/20261203_company_704469000.pdf": {
     "saved": true,
@@ -189005,7 +189005,7 @@
     "sector": "기계",
     "company": "하이록코리아",
     "company_code": "013030",
-    "checked_at": "2026-12-08T23:09:33"
+    "checked_at": "2026-12-09T09:44:11"
   },
   "company:https://stock.pstatic.net/stock-research/company/15/20261203_company_371305000.pdf": {
     "saved": true,
@@ -189019,7 +189019,7 @@
     "sector": "생명과학도구및서비스",
     "company": "토모큐브",
     "company_code": "475960",
-    "checked_at": "2026-12-08T23:09:33"
+    "checked_at": "2026-12-09T09:44:12"
   },
   "company:https://stock.pstatic.net/stock-research/company/16/20261203_company_379312000.pdf": {
     "saved": true,
@@ -189033,7 +189033,7 @@
     "sector": "자동차부품",
     "company": "한온시스템",
     "company_code": "018880",
-    "checked_at": "2026-12-08T23:09:33"
+    "checked_at": "2026-12-09T09:44:12"
   },
   "company:https://stock.pstatic.net/stock-research/company/16/20261203_company_348996000.pdf": {
     "saved": true,
@@ -189047,7 +189047,7 @@
     "sector": "건설",
     "company": "한미글로벌",
     "company_code": "053690",
-    "checked_at": "2026-12-08T23:09:35"
+    "checked_at": "2026-12-09T09:44:15"
   },
   "company:https://stock.pstatic.net/stock-research/company/40/20261203_company_631795000.pdf": {
     "saved": true,
@@ -189061,7 +189061,7 @@
     "sector": "IT서비스",
     "company": "코나아이",
     "company_code": "052400",
-    "checked_at": "2026-12-08T23:09:38"
+    "checked_at": "2026-12-09T09:44:17"
   },
   "company:https://stock.pstatic.net/stock-research/company/21/20261203_company_81541000.pdf": {
     "saved": true,
@@ -189075,7 +189075,7 @@
     "sector": "핸드셋",
     "company": "위츠",
     "company_code": "459100",
-    "checked_at": "2026-12-08T23:09:40"
+    "checked_at": "2026-12-09T09:44:17"
   },
   "company:https://stock.pstatic.net/stock-research/company/64/20261203_company_502047000.pdf": {
     "saved": true,
@@ -189089,7 +189089,7 @@
     "sector": "석유와가스",
     "company": "SK",
     "company_code": "034730",
-    "checked_at": "2026-12-08T23:09:40"
+    "checked_at": "2026-12-09T09:44:17"
   },
   "company:https://stock.pstatic.net/stock-research/company/39/20261203_company_935997000.pdf": {
     "saved": true,
@@ -189103,7 +189103,7 @@
     "sector": "백화점과일반상점",
     "company": "현대백화점",
     "company_code": "069960",
-    "checked_at": "2026-12-08T23:09:41"
+    "checked_at": "2026-12-09T09:44:21"
   },
   "company:https://stock.pstatic.net/stock-research/company/40/20261202_company_352326000.pdf": {
     "saved": true,
@@ -189117,7 +189117,7 @@
     "sector": "반도체와반도체장비",
     "company": "피에스케이홀딩스",
     "company_code": "031980",
-    "checked_at": "2026-12-08T23:09:50"
+    "checked_at": "2026-12-09T09:44:32"
   },
   "company:https://stock.pstatic.net/stock-research/company/57/20261202_company_639727000.pdf": {
     "saved": true,
@@ -189141,7 +189141,7 @@
     "firm": "대신증권",
     "date": "2026.12.03",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/15/20261203_industry_791321000.pdf",
-    "checked_at": "2026-12-08T23:12:08"
+    "checked_at": "2026-12-09T09:48:26"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/18/20261203_industry_56578000.pdf": {
     "saved": true,
@@ -189155,7 +189155,7 @@
     "sector": "증권",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:12:11"
+    "checked_at": "2026-12-09T09:48:27"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/16/20261203_industry_182281000.pdf": {
     "saved": false,
@@ -189165,7 +189165,7 @@
     "firm": "한화투자증권",
     "date": "2026.12.03",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/16/20261203_industry_182281000.pdf",
-    "checked_at": "2026-12-08T23:12:14"
+    "checked_at": "2026-12-09T09:48:27"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/57/20261203_industry_37901000.pdf": {
     "saved": false,
@@ -189175,7 +189175,7 @@
     "firm": "하나증권",
     "date": "2026.12.03",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/57/20261203_industry_37901000.pdf",
-    "checked_at": "2026-12-08T23:12:16"
+    "checked_at": "2026-12-09T09:48:29"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/57/20261203_industry_615491000.pdf": {
     "saved": false,
@@ -189185,7 +189185,7 @@
     "firm": "하나증권",
     "date": "2026.12.03",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/57/20261203_industry_615491000.pdf",
-    "checked_at": "2026-12-08T23:12:18"
+    "checked_at": "2026-12-09T09:48:30"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/63/20261203_industry_547539000.pdf": {
     "saved": false,
@@ -189195,7 +189195,7 @@
     "firm": "유진투자증권",
     "date": "2026.12.03",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/63/20261203_industry_547539000.pdf",
-    "checked_at": "2026-12-08T23:12:18"
+    "checked_at": "2026-12-09T09:48:30"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/62/20261203_industry_164923000.pdf": {
     "saved": true,
@@ -189209,7 +189209,7 @@
     "sector": "화장품",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:12:21"
+    "checked_at": "2026-12-09T09:48:32"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/63/20261203_industry_472365000.pdf": {
     "saved": false,
@@ -189219,7 +189219,7 @@
     "firm": "유진투자증권",
     "date": "2026.12.03",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/63/20261203_industry_472365000.pdf",
-    "checked_at": "2026-12-08T23:12:22"
+    "checked_at": "2026-12-09T09:48:32"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/66/20261203_industry_521972000.pdf": {
     "saved": true,
@@ -189233,7 +189233,7 @@
     "sector": "미디어",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:12:23"
+    "checked_at": "2026-12-09T09:48:33"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/63/20261203_industry_952460000.pdf": {
     "saved": false,
@@ -189243,7 +189243,7 @@
     "firm": "유진투자증권",
     "date": "2026.12.03",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/63/20261203_industry_952460000.pdf",
-    "checked_at": "2026-12-08T23:12:25"
+    "checked_at": "2026-12-09T09:48:35"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/64/20261203_industry_326846000.pdf": {
     "saved": false,
@@ -189253,7 +189253,7 @@
     "firm": "SK증권",
     "date": "2026.12.03",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/64/20261203_industry_326846000.pdf",
-    "checked_at": "2026-12-08T23:12:28"
+    "checked_at": "2026-12-09T09:48:36"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/40/20261203_industry_7990000.pdf": {
     "saved": false,
@@ -189263,7 +189263,7 @@
     "firm": "IBK투자증권",
     "date": "2026.12.03",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/40/20261203_industry_7990000.pdf",
-    "checked_at": "2026-12-08T23:12:29"
+    "checked_at": "2026-12-09T09:48:36"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/39/20261203_industry_98425000.pdf": {
     "saved": true,
@@ -189277,7 +189277,7 @@
     "sector": "기타",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:12:33"
+    "checked_at": "2026-12-09T09:48:36"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/15/20261203_invest_570706000.pdf": {
     "saved": true,
@@ -189291,7 +189291,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:15:20"
+    "checked_at": "2026-12-09T09:49:59"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/15/20261203_invest_745597000.pdf": {
     "saved": true,
@@ -189305,7 +189305,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:15:23"
+    "checked_at": "2026-12-09T09:50:02"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/21/20261203_invest_65898000.pdf": {
     "saved": true,
@@ -189319,7 +189319,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:15:25"
+    "checked_at": "2026-12-09T09:50:04"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/21/20261203_invest_997980000.pdf": {
     "saved": true,
@@ -189333,7 +189333,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:15:28"
+    "checked_at": "2026-12-09T09:50:05"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/64/20261203_invest_801987000.pdf": {
     "saved": true,
@@ -189347,7 +189347,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:15:30"
+    "checked_at": "2026-12-09T09:50:05"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/57/20261203_invest_283787000.pdf": {
     "saved": true,
@@ -189361,7 +189361,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:15:33"
+    "checked_at": "2026-12-09T09:50:05"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/61/20261203_invest_749534000.pdf": {
     "saved": true,
@@ -189375,7 +189375,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:15:36"
+    "checked_at": "2026-12-09T09:50:08"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/57/20261203_invest_683687000.pdf": {
     "saved": true,
@@ -189389,7 +189389,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:15:39"
+    "checked_at": "2026-12-09T09:50:09"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/39/20261203_invest_741467000.pdf": {
     "saved": true,
@@ -189403,7 +189403,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:15:41"
+    "checked_at": "2026-12-09T09:50:09"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/39/20261203_invest_261041000.pdf": {
     "saved": true,
@@ -189417,7 +189417,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:15:42"
+    "checked_at": "2026-12-09T09:50:12"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/40/20261203_invest_928166000.pdf": {
     "saved": true,
@@ -189431,7 +189431,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:15:43"
+    "checked_at": "2026-12-09T09:50:12"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/16/20261202_invest_547034000.pdf": {
     "saved": true,
@@ -189445,7 +189445,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:15:44"
+    "checked_at": "2026-12-09T09:50:12"
   },
   "economy:https://stock.pstatic.net/stock-research/economy/39/20261203_economy_508681000.pdf": {
     "saved": true,
@@ -189459,7 +189459,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:04"
+    "checked_at": "2026-12-09T09:50:46"
   },
   "economy:https://stock.pstatic.net/stock-research/economy/61/20261203_economy_897403000.pdf": {
     "saved": true,
@@ -189473,7 +189473,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:05"
+    "checked_at": "2026-12-09T09:50:46"
   },
   "economy:https://stock.pstatic.net/stock-research/economy/21/20261203_economy_444309000.pdf": {
     "saved": true,
@@ -189487,7 +189487,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:05"
+    "checked_at": "2026-12-09T09:50:46"
   },
   "bond:https://stock.pstatic.net/stock-research/debenture/76/20261203_debenture_67532000.pdf": {
     "saved": true,
@@ -189501,7 +189501,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:38"
+    "checked_at": "2026-12-09T09:51:01"
   },
   "bond:https://stock.pstatic.net/stock-research/debenture/16/20261203_debenture_503361000.pdf": {
     "saved": true,
@@ -189515,7 +189515,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:38"
+    "checked_at": "2026-12-09T09:51:02"
   },
   "bond:https://stock.pstatic.net/stock-research/debenture/18/20261203_debenture_297580000.pdf": {
     "saved": true,
@@ -189529,7 +189529,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:39"
+    "checked_at": "2026-12-09T09:51:02"
   },
   "bond:https://stock.pstatic.net/stock-research/debenture/63/20261203_debenture_319692000.pdf": {
     "saved": true,
@@ -189543,7 +189543,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:39"
+    "checked_at": "2026-12-09T09:51:03"
   },
   "bond:https://stock.pstatic.net/stock-research/debenture/61/20261203_debenture_304537000.pdf": {
     "saved": true,
@@ -189557,7 +189557,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:39"
+    "checked_at": "2026-12-09T09:51:03"
   },
   "bond:https://stock.pstatic.net/stock-research/debenture/57/20261202_debenture_369820000.pdf": {
     "saved": true,
@@ -189571,7 +189571,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:40"
+    "checked_at": "2026-12-09T09:51:03"
   },
   "bond:https://stock.pstatic.net/stock-research/debenture/61/20261202_debenture_17493000.pdf": {
     "saved": true,
@@ -189585,7 +189585,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:41"
+    "checked_at": "2026-12-09T09:51:04"
   },
   "company:https://stock.pstatic.net/stock-research/company/56/20261204_company_149847000.pdf": {
     "saved": true,
@@ -189599,7 +189599,7 @@
     "sector": "통신장비",
     "company": "쓰리에이로직스",
     "company_code": "177900",
-    "checked_at": "2026-12-08T23:08:57"
+    "checked_at": "2026-12-09T09:43:23"
   },
   "company:https://stock.pstatic.net/stock-research/company/56/20261204_company_726760000.pdf": {
     "saved": true,
@@ -189613,7 +189613,7 @@
     "sector": "전자장비와기기",
     "company": "액스비스",
     "company_code": "0011A0",
-    "checked_at": "2026-12-08T23:08:57"
+    "checked_at": "2026-12-09T09:43:24"
   },
   "company:https://stock.pstatic.net/stock-research/company/56/20261204_company_743427000.pdf": {
     "saved": true,
@@ -189627,7 +189627,7 @@
     "sector": "가정용기기와용품",
     "company": "오아",
     "company_code": "342870",
-    "checked_at": "2026-12-08T23:08:58"
+    "checked_at": "2026-12-09T09:43:24"
   },
   "company:https://stock.pstatic.net/stock-research/company/16/20261204_company_400105000.pdf": {
     "saved": true,
@@ -189641,7 +189641,7 @@
     "sector": "건설",
     "company": "자이에스앤디",
     "company_code": "317400",
-    "checked_at": "2026-12-08T23:08:58"
+    "checked_at": "2026-12-09T09:43:27"
   },
   "company:https://stock.pstatic.net/stock-research/company/57/20261204_company_82351000.pdf": {
     "saved": true,
@@ -189655,7 +189655,7 @@
     "sector": "운송인프라",
     "company": "한국공항",
     "company_code": "005430",
-    "checked_at": "2026-12-08T23:08:58"
+    "checked_at": "2026-12-09T09:43:29"
   },
   "company:https://stock.pstatic.net/stock-research/company/56/20261204_company_176134000.pdf": {
     "saved": true,
@@ -189669,7 +189669,7 @@
     "sector": "전자장비와기기",
     "company": "에이치엔에스하이텍",
     "company_code": "044990",
-    "checked_at": "2026-12-08T23:08:59"
+    "checked_at": "2026-12-09T09:43:29"
   },
   "company:https://stock.pstatic.net/stock-research/company/40/20261204_company_419540000.pdf": {
     "saved": true,
@@ -189683,7 +189683,7 @@
     "sector": "제약",
     "company": "셀트리온",
     "company_code": "068270",
-    "checked_at": "2026-12-08T23:08:59"
+    "checked_at": "2026-12-09T09:43:29"
   },
   "company:https://stock.pstatic.net/stock-research/company/39/20261204_company_40124000.pdf": {
     "saved": true,
@@ -189697,7 +189697,7 @@
     "sector": "기타",
     "company": "티앤알바이오팹",
     "company_code": "246710",
-    "checked_at": "2026-12-08T23:09:00"
+    "checked_at": "2026-12-09T09:43:30"
   },
   "company:https://stock.pstatic.net/stock-research/company/69/20261204_company_966127000.pdf": {
     "saved": true,
@@ -189711,7 +189711,7 @@
     "sector": "기타",
     "company": "시디즈",
     "company_code": "134790",
-    "checked_at": "2026-12-08T23:09:00"
+    "checked_at": "2026-12-09T09:43:33"
   },
   "company:https://stock.pstatic.net/stock-research/company/75/20261204_company_574241000.pdf": {
     "saved": true,
@@ -189725,7 +189725,7 @@
     "sector": "기타",
     "company": "한익스프레스",
     "company_code": "014130",
-    "checked_at": "2026-12-08T23:09:00"
+    "checked_at": "2026-12-09T09:43:36"
   },
   "company:https://stock.pstatic.net/stock-research/company/75/20261204_company_747414000.pdf": {
     "saved": true,
@@ -189739,7 +189739,7 @@
     "sector": "기타",
     "company": "태림포장",
     "company_code": "011280",
-    "checked_at": "2026-12-08T23:09:02"
+    "checked_at": "2026-12-09T09:43:39"
   },
   "company:https://stock.pstatic.net/stock-research/company/69/20261204_company_43837000.pdf": {
     "saved": true,
@@ -189753,7 +189753,7 @@
     "sector": "디스플레이장비및부품",
     "company": "에스켐",
     "company_code": "475660",
-    "checked_at": "2026-12-08T23:09:06"
+    "checked_at": "2026-12-09T09:43:43"
   },
   "company:https://stock.pstatic.net/stock-research/company/69/20261204_company_913995000.pdf": {
     "saved": true,
@@ -189767,7 +189767,7 @@
     "sector": "기타",
     "company": "동방선기",
     "company_code": "099410",
-    "checked_at": "2026-12-08T23:09:09"
+    "checked_at": "2026-12-09T09:43:46"
   },
   "company:https://stock.pstatic.net/stock-research/company/69/20261204_company_988315000.pdf": {
     "saved": true,
@@ -189781,7 +189781,7 @@
     "sector": "기타",
     "company": "민테크",
     "company_code": "452200",
-    "checked_at": "2026-12-08T23:09:09"
+    "checked_at": "2026-12-09T09:43:49"
   },
   "company:https://stock.pstatic.net/stock-research/company/69/20261204_company_704227000.pdf": {
     "saved": true,
@@ -189795,7 +189795,7 @@
     "sector": "기타",
     "company": "휴니드",
     "company_code": "005870",
-    "checked_at": "2026-12-08T23:09:12"
+    "checked_at": "2026-12-09T09:43:52"
   },
   "company:https://stock.pstatic.net/stock-research/company/69/20261204_company_536670000.pdf": {
     "saved": true,
@@ -189809,7 +189809,7 @@
     "sector": "기타",
     "company": "화인베스틸",
     "company_code": "133820",
-    "checked_at": "2026-12-08T23:09:15"
+    "checked_at": "2026-12-09T09:43:55"
   },
   "company:https://stock.pstatic.net/stock-research/company/74/20261204_company_71108000.pdf": {
     "saved": true,
@@ -189823,7 +189823,7 @@
     "sector": "음료",
     "company": "흥국에프엔비",
     "company_code": "189980",
-    "checked_at": "2026-12-08T23:09:16"
+    "checked_at": "2026-12-09T09:43:58"
   },
   "company:https://stock.pstatic.net/stock-research/company/69/20261204_company_114247000.pdf": {
     "saved": true,
@@ -189837,7 +189837,7 @@
     "sector": "기타",
     "company": "프로젠",
     "company_code": "296160",
-    "checked_at": "2026-12-08T23:09:17"
+    "checked_at": "2026-12-09T09:44:01"
   },
   "company:https://stock.pstatic.net/stock-research/company/75/20261204_company_946523000.pdf": {
     "saved": true,
@@ -189851,7 +189851,7 @@
     "sector": "기타",
     "company": "오션스바이오",
     "company_code": "332190",
-    "checked_at": "2026-12-08T23:09:17"
+    "checked_at": "2026-12-09T09:44:01"
   },
   "company:https://stock.pstatic.net/stock-research/company/69/20261204_company_645590000.pdf": {
     "saved": true,
@@ -189865,7 +189865,7 @@
     "sector": "기타",
     "company": "머니무브",
     "company_code": "179720",
-    "checked_at": "2026-12-08T23:09:20"
+    "checked_at": "2026-12-09T09:44:02"
   },
   "company:https://stock.pstatic.net/stock-research/company/69/20261204_company_525705000.pdf": {
     "saved": true,
@@ -189879,7 +189879,7 @@
     "sector": "기타",
     "company": "유엑스엔",
     "company_code": "337840",
-    "checked_at": "2026-12-08T23:09:22"
+    "checked_at": "2026-12-09T09:44:02"
   },
   "company:https://stock.pstatic.net/stock-research/company/69/20261204_company_922617000.pdf": {
     "saved": true,
@@ -189893,7 +189893,7 @@
     "sector": "기타",
     "company": "현대비앤지스틸",
     "company_code": "004560",
-    "checked_at": "2026-12-08T23:09:24"
+    "checked_at": "2026-12-09T09:44:02"
   },
   "company:https://stock.pstatic.net/stock-research/company/75/20261204_company_606369000.pdf": {
     "saved": true,
@@ -189907,7 +189907,7 @@
     "sector": "기타",
     "company": "원림",
     "company_code": "005820",
-    "checked_at": "2026-12-08T23:09:27"
+    "checked_at": "2026-12-09T09:44:05"
   },
   "company:https://stock.pstatic.net/stock-research/company/75/20261204_company_438327000.pdf": {
     "saved": true,
@@ -189921,7 +189921,7 @@
     "sector": "기타",
     "company": "팜젠사이언스",
     "company_code": "004720",
-    "checked_at": "2026-12-08T23:09:27"
+    "checked_at": "2026-12-09T09:44:08"
   },
   "company:https://stock.pstatic.net/stock-research/company/75/20261204_company_97986000.pdf": {
     "saved": true,
@@ -189935,7 +189935,7 @@
     "sector": "기타",
     "company": "삼성제약",
     "company_code": "001360",
-    "checked_at": "2026-12-08T23:09:29"
+    "checked_at": "2026-12-09T09:44:08"
   },
   "company:https://stock.pstatic.net/stock-research/company/21/20261204_company_102542000.pdf": {
     "saved": true,
@@ -189949,7 +189949,7 @@
     "sector": "IT서비스",
     "company": "코나아이",
     "company_code": "052400",
-    "checked_at": "2026-12-08T23:09:30"
+    "checked_at": "2026-12-09T09:44:09"
   },
   "company:https://stock.pstatic.net/stock-research/company/16/20261203_company_110392000.pdf": {
     "saved": true,
@@ -189963,7 +189963,7 @@
     "sector": "제약",
     "company": "셀로맥스사이언스",
     "company_code": "471820",
-    "checked_at": "2026-12-08T23:09:31"
+    "checked_at": "2026-12-09T09:44:11"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/57/20261204_industry_787342000.pdf": {
     "saved": false,
@@ -189973,7 +189973,7 @@
     "firm": "하나증권",
     "date": "2026.12.04",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/57/20261204_industry_787342000.pdf",
-    "checked_at": "2026-12-08T23:11:31"
+    "checked_at": "2026-12-09T09:45:44"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/16/20261204_industry_784948000.pdf": {
     "saved": false,
@@ -189983,7 +189983,7 @@
     "firm": "한화투자증권",
     "date": "2026.12.04",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/16/20261204_industry_784948000.pdf",
-    "checked_at": "2026-12-08T23:11:32"
+    "checked_at": "2026-12-09T09:45:46"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/57/20261204_industry_792183000.pdf": {
     "saved": true,
@@ -189997,7 +189997,7 @@
     "sector": "통신",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:11:34"
+    "checked_at": "2026-12-09T09:45:50"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/16/20261204_industry_394393000.pdf": {
     "saved": false,
@@ -190007,7 +190007,7 @@
     "firm": "한화투자증권",
     "date": "2026.12.04",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/16/20261204_industry_394393000.pdf",
-    "checked_at": "2026-12-08T23:11:37"
+    "checked_at": "2026-12-09T09:45:50"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/57/20261204_industry_570981000.pdf": {
     "saved": false,
@@ -190017,7 +190017,7 @@
     "firm": "하나증권",
     "date": "2026.12.04",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/57/20261204_industry_570981000.pdf",
-    "checked_at": "2026-12-08T23:11:40"
+    "checked_at": "2026-12-09T09:45:50"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/18/20261204_industry_404449000.pdf": {
     "saved": false,
@@ -190027,7 +190027,7 @@
     "firm": "유안타증권",
     "date": "2026.12.04",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/18/20261204_industry_404449000.pdf",
-    "checked_at": "2026-12-08T23:11:44"
+    "checked_at": "2026-12-09T09:45:50"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/57/20261204_industry_394710000.pdf": {
     "saved": true,
@@ -190041,7 +190041,7 @@
     "sector": "바이오",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:11:44"
+    "checked_at": "2026-12-09T09:45:51"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/57/20261204_industry_489137000.pdf": {
     "saved": false,
@@ -190051,7 +190051,7 @@
     "firm": "하나증권",
     "date": "2026.12.04",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/57/20261204_industry_489137000.pdf",
-    "checked_at": "2026-12-08T23:11:45"
+    "checked_at": "2026-12-09T09:45:53"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/57/20261204_industry_238880000.pdf": {
     "saved": false,
@@ -190061,7 +190061,7 @@
     "firm": "하나증권",
     "date": "2026.12.04",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/57/20261204_industry_238880000.pdf",
-    "checked_at": "2026-12-08T23:11:48"
+    "checked_at": "2026-12-09T09:45:56"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/57/20261204_industry_162176000.pdf": {
     "saved": false,
@@ -190071,7 +190071,7 @@
     "firm": "하나증권",
     "date": "2026.12.04",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/57/20261204_industry_162176000.pdf",
-    "checked_at": "2026-12-08T23:11:50"
+    "checked_at": "2026-12-09T09:45:56"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/15/20261204_industry_969874000.pdf": {
     "saved": false,
@@ -190081,7 +190081,7 @@
     "firm": "대신증권",
     "date": "2026.12.04",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/15/20261204_industry_969874000.pdf",
-    "checked_at": "2026-12-08T23:11:51"
+    "checked_at": "2026-12-09T09:45:56"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/15/20261204_industry_13085000.pdf": {
     "saved": false,
@@ -190091,7 +190091,7 @@
     "firm": "대신증권",
     "date": "2026.12.04",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/15/20261204_industry_13085000.pdf",
-    "checked_at": "2026-12-08T23:11:53"
+    "checked_at": "2026-12-09T09:45:59"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/57/20261204_industry_123550000.pdf": {
     "saved": false,
@@ -190101,7 +190101,7 @@
     "firm": "하나증권",
     "date": "2026.12.04",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/57/20261204_industry_123550000.pdf",
-    "checked_at": "2026-12-08T23:11:54"
+    "checked_at": "2026-12-09T09:45:59"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/63/20261204_industry_975315000.pdf": {
     "saved": false,
@@ -190111,7 +190111,7 @@
     "firm": "유진투자증권",
     "date": "2026.12.04",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/63/20261204_industry_975315000.pdf",
-    "checked_at": "2026-12-08T23:11:56"
+    "checked_at": "2026-12-09T09:46:01"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/63/20261204_industry_15451000.pdf": {
     "saved": false,
@@ -190121,7 +190121,7 @@
     "firm": "유진투자증권",
     "date": "2026.12.04",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/63/20261204_industry_15451000.pdf",
-    "checked_at": "2026-12-08T23:12:00"
+    "checked_at": "2026-12-09T09:48:23"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/40/20261204_industry_690679000.pdf": {
     "saved": false,
@@ -190131,7 +190131,7 @@
     "firm": "IBK투자증권",
     "date": "2026.12.04",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/40/20261204_industry_690679000.pdf",
-    "checked_at": "2026-12-08T23:12:02"
+    "checked_at": "2026-12-09T09:48:26"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/63/20261203_industry_47572000.pdf": {
     "saved": false,
@@ -190141,7 +190141,7 @@
     "firm": "유진투자증권",
     "date": "2026.12.03",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/63/20261203_industry_47572000.pdf",
-    "checked_at": "2026-12-08T23:12:05"
+    "checked_at": "2026-12-09T09:48:26"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/18/20261204_invest_723385000.pdf": {
     "saved": true,
@@ -190155,7 +190155,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:54"
+    "checked_at": "2026-12-09T09:49:54"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/15/20261204_invest_233914000.pdf": {
     "saved": true,
@@ -190169,7 +190169,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:58"
+    "checked_at": "2026-12-09T09:49:54"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/15/20261204_invest_114212000.pdf": {
     "saved": true,
@@ -190183,7 +190183,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:15:00"
+    "checked_at": "2026-12-09T09:49:54"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/15/20261204_invest_302298000.pdf": {
     "saved": true,
@@ -190197,7 +190197,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:15:03"
+    "checked_at": "2026-12-09T09:49:55"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/66/20261204_invest_174247000.pdf": {
     "saved": true,
@@ -190211,7 +190211,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:15:05"
+    "checked_at": "2026-12-09T09:49:55"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/21/20261204_invest_128203000.pdf": {
     "saved": true,
@@ -190225,7 +190225,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:15:05"
+    "checked_at": "2026-12-09T09:49:56"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/39/20261204_invest_21538000.pdf": {
     "saved": true,
@@ -190239,7 +190239,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:15:07"
+    "checked_at": "2026-12-09T09:49:56"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/21/20261204_invest_39556000.pdf": {
     "saved": true,
@@ -190253,7 +190253,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:15:08"
+    "checked_at": "2026-12-09T09:49:56"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/40/20261204_invest_266123000.pdf": {
     "saved": true,
@@ -190267,7 +190267,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:15:09"
+    "checked_at": "2026-12-09T09:49:56"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/40/20261204_invest_342726000.pdf": {
     "saved": true,
@@ -190281,7 +190281,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:15:11"
+    "checked_at": "2026-12-09T09:49:58"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/39/20261204_invest_792297000.pdf": {
     "saved": true,
@@ -190295,7 +190295,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:15:14"
+    "checked_at": "2026-12-09T09:49:58"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/64/20261204_invest_970088000.pdf": {
     "saved": true,
@@ -190309,7 +190309,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:15:15"
+    "checked_at": "2026-12-09T09:49:59"
   },
   "economy:https://stock.pstatic.net/stock-research/economy/39/20261204_economy_858153000.pdf": {
     "saved": true,
@@ -190323,7 +190323,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:01"
+    "checked_at": "2026-12-09T09:50:43"
   },
   "economy:https://stock.pstatic.net/stock-research/economy/76/20261204_economy_863709000.pdf": {
     "saved": true,
@@ -190337,7 +190337,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:03"
+    "checked_at": "2026-12-09T09:50:44"
   },
   "economy:https://stock.pstatic.net/stock-research/economy/61/20261204_economy_695540000.pdf": {
     "saved": true,
@@ -190351,7 +190351,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:03"
+    "checked_at": "2026-12-09T09:50:45"
   },
   "economy:https://stock.pstatic.net/stock-research/economy/40/20261204_economy_171707000.pdf": {
     "saved": true,
@@ -190365,7 +190365,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:04"
+    "checked_at": "2026-12-09T09:50:45"
   },
   "bond:https://stock.pstatic.net/stock-research/debenture/16/20261204_debenture_460009000.pdf": {
     "saved": true,
@@ -190379,7 +190379,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:36"
+    "checked_at": "2026-12-09T09:51:00"
   },
   "bond:https://stock.pstatic.net/stock-research/debenture/57/20261204_debenture_167571000.pdf": {
     "saved": true,
@@ -190393,7 +190393,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:36"
+    "checked_at": "2026-12-09T09:51:00"
   },
   "bond:https://stock.pstatic.net/stock-research/debenture/18/20261204_debenture_809583000.pdf": {
     "saved": true,
@@ -190407,7 +190407,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:37"
+    "checked_at": "2026-12-09T09:51:00"
   },
   "bond:https://stock.pstatic.net/stock-research/debenture/63/20261204_debenture_260406000.pdf": {
     "saved": true,
@@ -190421,7 +190421,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:37"
+    "checked_at": "2026-12-09T09:51:00"
   },
   "bond:https://stock.pstatic.net/stock-research/debenture/76/20261204_debenture_247577000.pdf": {
     "saved": true,
@@ -190435,7 +190435,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:37"
+    "checked_at": "2026-12-09T09:51:01"
   },
   "bond:https://stock.pstatic.net/stock-research/debenture/21/20261204_debenture_72688000.pdf": {
     "saved": true,
@@ -190449,7 +190449,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:37"
+    "checked_at": "2026-12-09T09:51:01"
   },
   "bond:https://stock.pstatic.net/stock-research/debenture/40/20261203_debenture_558185000.pdf": {
     "saved": true,
@@ -190463,7 +190463,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:38"
+    "checked_at": "2026-12-09T09:51:01"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/21/20261204_invest_897947000.pdf": {
     "saved": true,
@@ -190477,7 +190477,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:53"
+    "checked_at": "2026-12-09T09:49:54"
   },
   "company:https://stock.pstatic.net/stock-research/company/16/20261207_company_980147000.pdf": {
     "saved": true,
@@ -190491,7 +190491,7 @@
     "sector": "건설",
     "company": "GS건설",
     "company_code": "006360",
-    "checked_at": "2026-12-08T23:08:48"
+    "checked_at": "2026-12-09T09:43:17"
   },
   "company:https://stock.pstatic.net/stock-research/company/18/20261207_company_75041000.pdf": {
     "saved": true,
@@ -190505,7 +190505,7 @@
     "sector": "기타",
     "company": "에프에스티",
     "company_code": "036810",
-    "checked_at": "2026-12-08T23:08:48"
+    "checked_at": "2026-12-09T09:43:18"
   },
   "company:https://stock.pstatic.net/stock-research/company/15/20261207_company_874049000.pdf": {
     "saved": true,
@@ -190519,7 +190519,7 @@
     "sector": "반도체와반도체장비",
     "company": "티엘비",
     "company_code": "356860",
-    "checked_at": "2026-12-08T23:08:50"
+    "checked_at": "2026-12-09T09:43:18"
   },
   "company:https://stock.pstatic.net/stock-research/company/61/20261207_company_330146000.pdf": {
     "saved": true,
@@ -190533,7 +190533,7 @@
     "sector": "전기장비",
     "company": "LS",
     "company_code": "006260",
-    "checked_at": "2026-12-08T23:08:50"
+    "checked_at": "2026-12-09T09:43:18"
   },
   "company:https://stock.pstatic.net/stock-research/company/39/20261207_company_8322000.pdf": {
     "saved": true,
@@ -190547,7 +190547,7 @@
     "sector": "백화점과일반상점",
     "company": "롯데쇼핑",
     "company_code": "023530",
-    "checked_at": "2026-12-08T23:08:52"
+    "checked_at": "2026-12-09T09:43:22"
   },
   "company:https://stock.pstatic.net/stock-research/company/39/20261207_company_171125000.pdf": {
     "saved": true,
@@ -190561,7 +190561,7 @@
     "sector": "디스플레이장비및부품",
     "company": "아이엘",
     "company_code": "307180",
-    "checked_at": "2026-12-08T23:08:52"
+    "checked_at": "2026-12-09T09:43:22"
   },
   "company:https://stock.pstatic.net/stock-research/company/74/20261207_company_601216000.pdf": {
     "saved": true,
@@ -190575,7 +190575,7 @@
     "sector": "기타",
     "company": "나인테크",
     "company_code": "267320",
-    "checked_at": "2026-12-08T23:08:52"
+    "checked_at": "2026-12-09T09:43:22"
   },
   "company:https://stock.pstatic.net/stock-research/company/74/20261207_company_728160000.pdf": {
     "saved": true,
@@ -190589,7 +190589,7 @@
     "sector": "화장품",
     "company": "셀바이오휴먼텍",
     "company_code": "318160",
-    "checked_at": "2026-12-08T23:08:55"
+    "checked_at": "2026-12-09T09:43:23"
   },
   "company:https://stock.pstatic.net/stock-research/company/40/20261207_company_626097000.pdf": {
     "saved": true,
@@ -190603,7 +190603,7 @@
     "sector": "화장품",
     "company": "에이피알",
     "company_code": "278470",
-    "checked_at": "2026-12-08T23:08:56"
+    "checked_at": "2026-12-09T09:43:23"
   },
   "company:https://stock.pstatic.net/stock-research/company/56/20261207_company_476935000.pdf": {
     "saved": true,
@@ -190617,7 +190617,7 @@
     "sector": "IT서비스",
     "company": "뱅크웨어글로벌",
     "company_code": "199480",
-    "checked_at": "2026-12-08T23:08:57"
+    "checked_at": "2026-12-09T09:43:23"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/39/20261207_industry_29421000.pdf": {
     "saved": true,
@@ -190631,7 +190631,7 @@
     "sector": "기타",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:11:20"
+    "checked_at": "2026-12-09T09:45:33"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/61/20261207_industry_534261000.pdf": {
     "saved": true,
@@ -190645,7 +190645,7 @@
     "sector": "자동차",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:11:22"
+    "checked_at": "2026-12-09T09:45:33"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/39/20261207_industry_681027000.pdf": {
     "saved": true,
@@ -190659,7 +190659,7 @@
     "sector": "제약",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:11:22"
+    "checked_at": "2026-12-09T09:45:34"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/40/20261207_industry_142376000.pdf": {
     "saved": false,
@@ -190669,7 +190669,7 @@
     "firm": "IBK투자증권",
     "date": "2026.12.07",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/40/20261207_industry_142376000.pdf",
-    "checked_at": "2026-12-08T23:11:24"
+    "checked_at": "2026-12-09T09:45:36"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/64/20261207_industry_782566000.pdf": {
     "saved": false,
@@ -190679,7 +190679,7 @@
     "firm": "SK증권",
     "date": "2026.12.07",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/64/20261207_industry_782566000.pdf",
-    "checked_at": "2026-12-08T23:11:25"
+    "checked_at": "2026-12-09T09:45:39"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/64/20261207_industry_121359000.pdf": {
     "saved": true,
@@ -190693,7 +190693,7 @@
     "sector": "조선",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:11:29"
+    "checked_at": "2026-12-09T09:45:41"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/61/20261207_industry_261812000.pdf": {
     "saved": true,
@@ -190721,7 +190721,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:50"
+    "checked_at": "2026-12-09T09:49:52"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/39/20261207_invest_955800000.pdf": {
     "saved": true,
@@ -190735,7 +190735,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:51"
+    "checked_at": "2026-12-09T09:49:53"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/39/20261207_invest_598969000.pdf": {
     "saved": true,
@@ -190749,7 +190749,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:51"
+    "checked_at": "2026-12-09T09:49:53"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/21/20261207_invest_190488000.pdf": {
     "saved": true,
@@ -190763,7 +190763,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:51"
+    "checked_at": "2026-12-09T09:49:53"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/21/20261207_invest_842127000.pdf": {
     "saved": true,
@@ -190777,7 +190777,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:52"
+    "checked_at": "2026-12-09T09:49:53"
   },
   "economy:https://stock.pstatic.net/stock-research/economy/39/20261207_economy_737190000.pdf": {
     "saved": true,
@@ -190791,7 +190791,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:16:59"
+    "checked_at": "2026-12-09T09:50:41"
   },
   "economy:https://stock.pstatic.net/stock-research/economy/39/20261207_economy_919339000.pdf": {
     "saved": true,
@@ -190805,7 +190805,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:16:59"
+    "checked_at": "2026-12-09T09:50:41"
   },
   "economy:https://stock.pstatic.net/stock-research/economy/61/20261207_economy_831679000.pdf": {
     "saved": true,
@@ -190819,7 +190819,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:00"
+    "checked_at": "2026-12-09T09:50:41"
   },
   "economy:https://stock.pstatic.net/stock-research/economy/61/20261207_economy_89117000.pdf": {
     "saved": true,
@@ -190833,7 +190833,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:00"
+    "checked_at": "2026-12-09T09:50:42"
   },
   "economy:https://stock.pstatic.net/stock-research/economy/21/20261207_economy_538425000.pdf": {
     "saved": true,
@@ -190847,7 +190847,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:00"
+    "checked_at": "2026-12-09T09:50:42"
   },
   "economy:https://stock.pstatic.net/stock-research/economy/21/20261207_economy_449899000.pdf": {
     "saved": true,
@@ -190861,7 +190861,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:01"
+    "checked_at": "2026-12-09T09:50:42"
   },
   "bond:https://stock.pstatic.net/stock-research/debenture/16/20261207_debenture_823037000.pdf": {
     "saved": true,
@@ -190875,7 +190875,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:29"
+    "checked_at": "2026-12-09T09:50:57"
   },
   "bond:https://stock.pstatic.net/stock-research/debenture/57/20261207_debenture_576679000.pdf": {
     "saved": true,
@@ -190889,7 +190889,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:30"
+    "checked_at": "2026-12-09T09:50:57"
   },
   "bond:https://stock.pstatic.net/stock-research/debenture/57/20261207_debenture_404192000.pdf": {
     "saved": true,
@@ -190903,7 +190903,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:30"
+    "checked_at": "2026-12-09T09:50:58"
   },
   "bond:https://stock.pstatic.net/stock-research/debenture/18/20261207_debenture_767930000.pdf": {
     "saved": true,
@@ -190917,7 +190917,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:30"
+    "checked_at": "2026-12-09T09:50:58"
   },
   "bond:https://stock.pstatic.net/stock-research/debenture/76/20261207_debenture_206327000.pdf": {
     "saved": true,
@@ -190931,7 +190931,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:32"
+    "checked_at": "2026-12-09T09:50:58"
   },
   "bond:https://stock.pstatic.net/stock-research/debenture/61/20261207_debenture_933587000.pdf": {
     "saved": true,
@@ -190945,7 +190945,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:34"
+    "checked_at": "2026-12-09T09:50:58"
   },
   "bond:https://stock.pstatic.net/stock-research/debenture/63/20261207_debenture_457750000.pdf": {
     "saved": true,
@@ -190959,7 +190959,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:34"
+    "checked_at": "2026-12-09T09:50:59"
   },
   "bond:https://stock.pstatic.net/stock-research/debenture/61/20261207_debenture_442170000.pdf": {
     "saved": true,
@@ -190973,7 +190973,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:34"
+    "checked_at": "2026-12-09T09:50:59"
   },
   "bond:https://stock.pstatic.net/stock-research/debenture/63/20261207_debenture_225420000.pdf": {
     "saved": true,
@@ -190987,7 +190987,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:35"
+    "checked_at": "2026-12-09T09:50:59"
   },
   "bond:https://stock.pstatic.net/stock-research/debenture/39/20261207_debenture_316382000.pdf": {
     "saved": true,
@@ -191001,7 +191001,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:35"
+    "checked_at": "2026-12-09T09:50:59"
   },
   "bond:https://stock.pstatic.net/stock-research/debenture/39/20261207_debenture_358201000.pdf": {
     "saved": true,
@@ -191015,7 +191015,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:36"
+    "checked_at": "2026-12-09T09:50:59"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/18/20261207_industry_695865000.pdf": {
     "saved": false,
@@ -191025,7 +191025,7 @@
     "firm": "유안타증권",
     "date": "2026.12.07",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/18/20261207_industry_695865000.pdf",
-    "checked_at": "2026-12-08T23:10:41"
+    "checked_at": "2026-12-09T09:45:05"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/16/20261207_industry_938920000.pdf": {
     "saved": false,
@@ -191035,7 +191035,7 @@
     "firm": "한화투자증권",
     "date": "2026.12.07",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/16/20261207_industry_938920000.pdf",
-    "checked_at": "2026-12-08T23:10:42"
+    "checked_at": "2026-12-09T09:45:06"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/16/20261207_industry_428857000.pdf": {
     "saved": false,
@@ -191045,7 +191045,7 @@
     "firm": "한화투자증권",
     "date": "2026.12.07",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/16/20261207_industry_428857000.pdf",
-    "checked_at": "2026-12-08T23:10:42"
+    "checked_at": "2026-12-09T09:45:08"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/16/20261207_industry_440604000.pdf": {
     "saved": true,
@@ -191059,7 +191059,7 @@
     "sector": "기타",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:10:44"
+    "checked_at": "2026-12-09T09:45:11"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/16/20261207_industry_926008000.pdf": {
     "saved": false,
@@ -191069,7 +191069,7 @@
     "firm": "한화투자증권",
     "date": "2026.12.07",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/16/20261207_industry_926008000.pdf",
-    "checked_at": "2026-12-08T23:10:46"
+    "checked_at": "2026-12-09T09:45:11"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/15/20261207_industry_369351000.pdf": {
     "saved": false,
@@ -191079,7 +191079,7 @@
     "firm": "대신증권",
     "date": "2026.12.07",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/15/20261207_industry_369351000.pdf",
-    "checked_at": "2026-12-08T23:10:47"
+    "checked_at": "2026-12-09T09:45:11"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/57/20261207_industry_784180000.pdf": {
     "saved": false,
@@ -191089,7 +191089,7 @@
     "firm": "하나증권",
     "date": "2026.12.07",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/57/20261207_industry_784180000.pdf",
-    "checked_at": "2026-12-08T23:10:49"
+    "checked_at": "2026-12-09T09:45:12"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/57/20261207_industry_737718000.pdf": {
     "saved": false,
@@ -191099,7 +191099,7 @@
     "firm": "하나증권",
     "date": "2026.12.07",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/57/20261207_industry_737718000.pdf",
-    "checked_at": "2026-12-08T23:10:50"
+    "checked_at": "2026-12-09T09:45:14"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/57/20261207_industry_205505000.pdf": {
     "saved": true,
@@ -191113,7 +191113,7 @@
     "sector": "화장품",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:10:53"
+    "checked_at": "2026-12-09T09:45:14"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/57/20261207_industry_903554000.pdf": {
     "saved": true,
@@ -191127,7 +191127,7 @@
     "sector": "에너지",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:10:54"
+    "checked_at": "2026-12-09T09:45:15"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/57/20261207_industry_553783000.pdf": {
     "saved": true,
@@ -191141,7 +191141,7 @@
     "sector": "반도체",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:10:54"
+    "checked_at": "2026-12-09T09:45:15"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/57/20261207_industry_765153000.pdf": {
     "saved": true,
@@ -191155,7 +191155,7 @@
     "sector": "철강금속",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:10:56"
+    "checked_at": "2026-12-09T09:45:17"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/57/20261207_industry_490019000.pdf": {
     "saved": true,
@@ -191169,7 +191169,7 @@
     "sector": "기타",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:10:56"
+    "checked_at": "2026-12-09T09:45:17"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/57/20261207_industry_297006000.pdf": {
     "saved": false,
@@ -191179,7 +191179,7 @@
     "firm": "하나증권",
     "date": "2026.12.07",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/57/20261207_industry_297006000.pdf",
-    "checked_at": "2026-12-08T23:10:57"
+    "checked_at": "2026-12-09T09:45:18"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/57/20261207_industry_370813000.pdf": {
     "saved": false,
@@ -191189,7 +191189,7 @@
     "firm": "하나증권",
     "date": "2026.12.07",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/57/20261207_industry_370813000.pdf",
-    "checked_at": "2026-12-08T23:10:57"
+    "checked_at": "2026-12-09T09:45:18"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/63/20261207_industry_995793000.pdf": {
     "saved": true,
@@ -191203,7 +191203,7 @@
     "sector": "제약",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:11:02"
+    "checked_at": "2026-12-09T09:45:22"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/63/20261207_industry_847449000.pdf": {
     "saved": false,
@@ -191213,7 +191213,7 @@
     "firm": "유진투자증권",
     "date": "2026.12.07",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/63/20261207_industry_847449000.pdf",
-    "checked_at": "2026-12-08T23:11:03"
+    "checked_at": "2026-12-09T09:45:23"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/63/20261207_industry_611825000.pdf": {
     "saved": true,
@@ -191227,7 +191227,7 @@
     "sector": "건설",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:11:04"
+    "checked_at": "2026-12-09T09:45:23"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/40/20261207_industry_979021000.pdf": {
     "saved": true,
@@ -191241,7 +191241,7 @@
     "sector": "건설",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:11:04"
+    "checked_at": "2026-12-09T09:45:23"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/39/20261207_industry_433990000.pdf": {
     "saved": true,
@@ -191255,7 +191255,7 @@
     "sector": "기타",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:11:06"
+    "checked_at": "2026-12-09T09:45:23"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/39/20261207_industry_722939000.pdf": {
     "saved": false,
@@ -191265,7 +191265,7 @@
     "firm": "키움증권",
     "date": "2026.12.07",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/39/20261207_industry_722939000.pdf",
-    "checked_at": "2026-12-08T23:11:09"
+    "checked_at": "2026-12-09T09:45:24"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/62/20261207_industry_248576000.pdf": {
     "saved": false,
@@ -191275,7 +191275,7 @@
     "firm": "교보증권",
     "date": "2026.12.07",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/62/20261207_industry_248576000.pdf",
-    "checked_at": "2026-12-08T23:11:09"
+    "checked_at": "2026-12-09T09:45:25"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/66/20261207_industry_973994000.pdf": {
     "saved": false,
@@ -191285,7 +191285,7 @@
     "firm": "DS투자증권",
     "date": "2026.12.07",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/66/20261207_industry_973994000.pdf",
-    "checked_at": "2026-12-08T23:11:10"
+    "checked_at": "2026-12-09T09:45:25"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/66/20261207_industry_876808000.pdf": {
     "saved": true,
@@ -191299,7 +191299,7 @@
     "sector": "기타",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:11:11"
+    "checked_at": "2026-12-09T09:45:25"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/66/20261207_industry_917606000.pdf": {
     "saved": true,
@@ -191313,7 +191313,7 @@
     "sector": "에너지",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:11:12"
+    "checked_at": "2026-12-09T09:45:25"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/63/20261207_industry_792950000.pdf": {
     "saved": false,
@@ -191323,7 +191323,7 @@
     "firm": "유진투자증권",
     "date": "2026.12.07",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/63/20261207_industry_792950000.pdf",
-    "checked_at": "2026-12-08T23:11:15"
+    "checked_at": "2026-12-09T09:45:28"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/39/20261207_invest_562781000.pdf": {
     "saved": true,
@@ -191337,7 +191337,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:32"
+    "checked_at": "2026-12-09T09:49:47"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/-/20261207_invest_367021000.pdf": {
     "saved": true,
@@ -191351,7 +191351,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:33"
+    "checked_at": "2026-12-09T09:49:47"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/16/20261207_invest_981588000.pdf": {
     "saved": true,
@@ -191365,7 +191365,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:34"
+    "checked_at": "2026-12-09T09:49:48"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/15/20261207_invest_51618000.pdf": {
     "saved": true,
@@ -191379,7 +191379,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:34"
+    "checked_at": "2026-12-09T09:49:48"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/16/20261207_invest_596581000.pdf": {
     "saved": true,
@@ -191393,7 +191393,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:34"
+    "checked_at": "2026-12-09T09:49:49"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/15/20261207_invest_109327000.pdf": {
     "saved": true,
@@ -191407,7 +191407,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:35"
+    "checked_at": "2026-12-09T09:49:49"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/15/20261207_invest_842008000.pdf": {
     "saved": true,
@@ -191421,7 +191421,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:35"
+    "checked_at": "2026-12-09T09:49:49"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/57/20261207_invest_519609000.pdf": {
     "saved": true,
@@ -191435,7 +191435,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:37"
+    "checked_at": "2026-12-09T09:49:49"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/57/20261207_invest_792292000.pdf": {
     "saved": true,
@@ -191449,7 +191449,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:38"
+    "checked_at": "2026-12-09T09:49:50"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/57/20261207_invest_542438000.pdf": {
     "saved": true,
@@ -191463,7 +191463,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:39"
+    "checked_at": "2026-12-09T09:49:50"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/57/20261207_invest_620965000.pdf": {
     "saved": true,
@@ -191477,7 +191477,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:39"
+    "checked_at": "2026-12-09T09:49:50"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/57/20261207_invest_288585000.pdf": {
     "saved": true,
@@ -191491,7 +191491,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:40"
+    "checked_at": "2026-12-09T09:49:50"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/57/20261207_invest_659708000.pdf": {
     "saved": true,
@@ -191505,7 +191505,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:41"
+    "checked_at": "2026-12-09T09:49:51"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/57/20261207_invest_892576000.pdf": {
     "saved": true,
@@ -191519,7 +191519,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:42"
+    "checked_at": "2026-12-09T09:49:51"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/61/20261207_invest_359401000.pdf": {
     "saved": true,
@@ -191533,7 +191533,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:43"
+    "checked_at": "2026-12-09T09:49:51"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/57/20261207_invest_805001000.pdf": {
     "saved": true,
@@ -191547,7 +191547,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:46"
+    "checked_at": "2026-12-09T09:49:51"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/63/20261207_invest_887898000.pdf": {
     "saved": true,
@@ -191561,7 +191561,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:48"
+    "checked_at": "2026-12-09T09:49:52"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/39/20261207_invest_728958000.pdf": {
     "saved": true,
@@ -191575,7 +191575,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:48"
+    "checked_at": "2026-12-09T09:49:52"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/40/20261207_invest_487401000.pdf": {
     "saved": true,
@@ -191589,7 +191589,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:49"
+    "checked_at": "2026-12-09T09:49:52"
   },
   "economy:https://stock.pstatic.net/stock-research/economy/16/20261207_economy_979104000.pdf": {
     "saved": true,
@@ -191603,7 +191603,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:16:54"
+    "checked_at": "2026-12-09T09:50:36"
   },
   "economy:https://stock.pstatic.net/stock-research/economy/16/20261207_economy_154592000.pdf": {
     "saved": true,
@@ -191617,7 +191617,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:16:54"
+    "checked_at": "2026-12-09T09:50:37"
   },
   "economy:https://stock.pstatic.net/stock-research/economy/18/20261207_economy_671900000.pdf": {
     "saved": true,
@@ -191631,7 +191631,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:16:54"
+    "checked_at": "2026-12-09T09:50:37"
   },
   "economy:https://stock.pstatic.net/stock-research/economy/15/20261207_economy_775062000.pdf": {
     "saved": true,
@@ -191645,7 +191645,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:16:54"
+    "checked_at": "2026-12-09T09:50:38"
   },
   "economy:https://stock.pstatic.net/stock-research/economy/64/20261207_economy_974871000.pdf": {
     "saved": true,
@@ -191659,7 +191659,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:16:55"
+    "checked_at": "2026-12-09T09:50:39"
   },
   "economy:https://stock.pstatic.net/stock-research/economy/21/20261207_economy_569600000.pdf": {
     "saved": true,
@@ -191673,7 +191673,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:16:55"
+    "checked_at": "2026-12-09T09:50:40"
   },
   "economy:https://stock.pstatic.net/stock-research/economy/39/20261207_economy_728905000.pdf": {
     "saved": true,
@@ -191687,7 +191687,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:16:55"
+    "checked_at": "2026-12-09T09:50:40"
   },
   "economy:https://stock.pstatic.net/stock-research/economy/63/20261207_economy_466731000.pdf": {
     "saved": true,
@@ -191701,7 +191701,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:16:57"
+    "checked_at": "2026-12-09T09:50:40"
   },
   "bond:https://stock.pstatic.net/stock-research/debenture/63/20261207_debenture_998169000.pdf": {
     "saved": true,
@@ -191715,7 +191715,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:29"
+    "checked_at": "2026-12-09T09:50:56"
   },
   "company:https://stock.pstatic.net/stock-research/company/16/20261208_company_308784000.pdf": {
     "saved": true,
@@ -191729,7 +191729,7 @@
     "sector": "섬유,의류,신발,호화품",
     "company": "F&F",
     "company_code": "383220",
-    "checked_at": "2026-12-08T23:08:45"
+    "checked_at": "2026-12-09T09:43:15"
   },
   "company:https://stock.pstatic.net/stock-research/company/57/20261208_company_462613000.pdf": {
     "saved": true,
@@ -191743,7 +191743,7 @@
     "sector": "가스유틸리티",
     "company": "E1",
     "company_code": "017940",
-    "checked_at": "2026-12-08T23:08:45"
+    "checked_at": "2026-12-09T09:43:15"
   },
   "company:https://stock.pstatic.net/stock-research/company/57/20261208_company_116715000.pdf": {
     "saved": true,
@@ -191757,7 +191757,7 @@
     "sector": "무선통신서비스",
     "company": "SK텔레콤",
     "company_code": "017670",
-    "checked_at": "2026-12-08T23:08:45"
+    "checked_at": "2026-12-09T09:43:15"
   },
   "company:https://stock.pstatic.net/stock-research/company/18/20261208_company_712621000.pdf": {
     "saved": true,
@@ -191771,7 +191771,7 @@
     "sector": "무역회사와판매업체",
     "company": "포스코인터내셔널",
     "company_code": "047050",
-    "checked_at": "2026-12-08T23:08:46"
+    "checked_at": "2026-12-09T09:43:16"
   },
   "company:https://stock.pstatic.net/stock-research/company/39/20261208_company_731274000.pdf": {
     "saved": true,
@@ -191785,7 +191785,7 @@
     "sector": "IT서비스",
     "company": "NHN",
     "company_code": "181710",
-    "checked_at": "2026-12-08T23:08:46"
+    "checked_at": "2026-12-09T09:43:16"
   },
   "company:https://stock.pstatic.net/stock-research/company/39/20261208_company_61383000.pdf": {
     "saved": true,
@@ -191799,7 +191799,7 @@
     "sector": "건강관리장비와용품",
     "company": "제이피아이헬스케어",
     "company_code": "0010V0",
-    "checked_at": "2026-12-08T23:08:46"
+    "checked_at": "2026-12-09T09:43:16"
   },
   "company:https://stock.pstatic.net/stock-research/company/39/20261208_company_674104000.pdf": {
     "saved": true,
@@ -191813,7 +191813,7 @@
     "sector": "기계",
     "company": "아스플로",
     "company_code": "159010",
-    "checked_at": "2026-12-08T23:08:46"
+    "checked_at": "2026-12-09T09:43:16"
   },
   "company:https://stock.pstatic.net/stock-research/company/39/20261208_company_726281000.pdf": {
     "saved": true,
@@ -191827,7 +191827,7 @@
     "sector": "백화점과일반상점",
     "company": "신세계",
     "company_code": "004170",
-    "checked_at": "2026-12-08T23:08:47"
+    "checked_at": "2026-12-09T09:43:17"
   },
   "company:https://stock.pstatic.net/stock-research/company/39/20261208_company_83323000.pdf": {
     "saved": true,
@@ -191841,7 +191841,7 @@
     "sector": "IT서비스",
     "company": "NHN KCP",
     "company_code": "060250",
-    "checked_at": "2026-12-08T23:08:47"
+    "checked_at": "2026-12-09T09:43:17"
   },
   "company:https://stock.pstatic.net/stock-research/company/56/20261208_company_159754000.pdf": {
     "saved": true,
@@ -191855,7 +191855,7 @@
     "sector": "인터넷과카탈로그소매",
     "company": "미트박스",
     "company_code": "475460",
-    "checked_at": "2026-12-08T23:08:47"
+    "checked_at": "2026-12-09T09:43:17"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/16/20261208_industry_855385000.pdf": {
     "saved": true,
@@ -191869,7 +191869,7 @@
     "sector": "기타",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:10:29"
+    "checked_at": "2026-12-09T09:44:47"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/17/20261208_industry_575970000.pdf": {
     "saved": true,
@@ -191883,7 +191883,7 @@
     "sector": "금융",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:10:29"
+    "checked_at": "2026-12-09T09:44:48"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/17/20261208_industry_968321000.pdf": {
     "saved": true,
@@ -191897,7 +191897,7 @@
     "sector": "철강금속",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:10:29"
+    "checked_at": "2026-12-09T09:44:48"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/17/20261208_industry_460985000.pdf": {
     "saved": true,
@@ -191911,7 +191911,7 @@
     "sector": "반도체",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:10:30"
+    "checked_at": "2026-12-09T09:44:48"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/17/20261208_industry_180148000.pdf": {
     "saved": true,
@@ -191925,7 +191925,7 @@
     "sector": "IT",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:10:30"
+    "checked_at": "2026-12-09T09:44:48"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/17/20261208_industry_566779000.pdf": {
     "saved": false,
@@ -191935,7 +191935,7 @@
     "firm": "메리츠증권",
     "date": "2026.12.08",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/17/20261208_industry_566779000.pdf",
-    "checked_at": "2026-12-08T23:10:30"
+    "checked_at": "2026-12-09T09:44:49"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/17/20261208_industry_777018000.pdf": {
     "saved": true,
@@ -191949,7 +191949,7 @@
     "sector": "음식료",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:10:30"
+    "checked_at": "2026-12-09T09:44:49"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/17/20261208_industry_561094000.pdf": {
     "saved": true,
@@ -191963,7 +191963,7 @@
     "sector": "전기전자",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:10:31"
+    "checked_at": "2026-12-09T09:44:49"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/17/20261208_industry_369116000.pdf": {
     "saved": true,
@@ -191977,7 +191977,7 @@
     "sector": "조선",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:10:31"
+    "checked_at": "2026-12-09T09:44:49"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/17/20261208_industry_966206000.pdf": {
     "saved": true,
@@ -191991,7 +191991,7 @@
     "sector": "게임",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:10:31"
+    "checked_at": "2026-12-09T09:44:50"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/17/20261208_industry_779070000.pdf": {
     "saved": true,
@@ -192005,7 +192005,7 @@
     "sector": "자동차",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:10:31"
+    "checked_at": "2026-12-09T09:44:50"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/15/20261208_industry_760195000.pdf": {
     "saved": true,
@@ -192019,7 +192019,7 @@
     "sector": "자동차",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:10:32"
+    "checked_at": "2026-12-09T09:44:53"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/15/20261208_industry_741454000.pdf": {
     "saved": true,
@@ -192033,7 +192033,7 @@
     "sector": "기타",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:10:32"
+    "checked_at": "2026-12-09T09:44:53"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/63/20261208_industry_785558000.pdf": {
     "saved": false,
@@ -192043,7 +192043,7 @@
     "firm": "유진투자증권",
     "date": "2026.12.08",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/63/20261208_industry_785558000.pdf",
-    "checked_at": "2026-12-08T23:10:32"
+    "checked_at": "2026-12-09T09:44:53"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/63/20261208_industry_422320000.pdf": {
     "saved": false,
@@ -192053,7 +192053,7 @@
     "firm": "유진투자증권",
     "date": "2026.12.08",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/63/20261208_industry_422320000.pdf",
-    "checked_at": "2026-12-08T23:10:32"
+    "checked_at": "2026-12-09T09:44:56"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/16/20261208_industry_653714000.pdf": {
     "saved": false,
@@ -192063,7 +192063,7 @@
     "firm": "한화투자증권",
     "date": "2026.12.08",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/16/20261208_industry_653714000.pdf",
-    "checked_at": "2026-12-08T23:10:34"
+    "checked_at": "2026-12-09T09:44:57"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/16/20261208_industry_301892000.pdf": {
     "saved": false,
@@ -192073,7 +192073,7 @@
     "firm": "한화투자증권",
     "date": "2026.12.08",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/16/20261208_industry_301892000.pdf",
-    "checked_at": "2026-12-08T23:10:34"
+    "checked_at": "2026-12-09T09:44:58"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/16/20261208_industry_944169000.pdf": {
     "saved": false,
@@ -192083,7 +192083,7 @@
     "firm": "한화투자증권",
     "date": "2026.12.08",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/16/20261208_industry_944169000.pdf",
-    "checked_at": "2026-12-08T23:10:34"
+    "checked_at": "2026-12-09T09:44:58"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/16/20261208_industry_996571000.pdf": {
     "saved": false,
@@ -192093,7 +192093,7 @@
     "firm": "한화투자증권",
     "date": "2026.12.08",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/16/20261208_industry_996571000.pdf",
-    "checked_at": "2026-12-08T23:10:35"
+    "checked_at": "2026-12-09T09:44:58"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/57/20261208_industry_679166000.pdf": {
     "saved": false,
@@ -192103,7 +192103,7 @@
     "firm": "하나증권",
     "date": "2026.12.08",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/57/20261208_industry_679166000.pdf",
-    "checked_at": "2026-12-08T23:10:35"
+    "checked_at": "2026-12-09T09:44:58"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/57/20261208_industry_572008000.pdf": {
     "saved": true,
@@ -192117,7 +192117,7 @@
     "sector": "건설",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:10:35"
+    "checked_at": "2026-12-09T09:44:59"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/63/20261208_industry_326079000.pdf": {
     "saved": false,
@@ -192127,7 +192127,7 @@
     "firm": "유진투자증권",
     "date": "2026.12.08",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/63/20261208_industry_326079000.pdf",
-    "checked_at": "2026-12-08T23:10:35"
+    "checked_at": "2026-12-09T09:44:59"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/57/20261208_industry_629154000.pdf": {
     "saved": true,
@@ -192141,7 +192141,7 @@
     "sector": "자동차",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:10:36"
+    "checked_at": "2026-12-09T09:44:59"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/63/20261208_industry_357317000.pdf": {
     "saved": true,
@@ -192155,7 +192155,7 @@
     "sector": "기타",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:10:36"
+    "checked_at": "2026-12-09T09:45:00"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/40/20261208_industry_979607000.pdf": {
     "saved": false,
@@ -192165,7 +192165,7 @@
     "firm": "IBK투자증권",
     "date": "2026.12.08",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/40/20261208_industry_979607000.pdf",
-    "checked_at": "2026-12-08T23:10:36"
+    "checked_at": "2026-12-09T09:45:02"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/39/20261208_industry_397974000.pdf": {
     "saved": false,
@@ -192175,7 +192175,7 @@
     "firm": "키움증권",
     "date": "2026.12.08",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/39/20261208_industry_397974000.pdf",
-    "checked_at": "2026-12-08T23:10:37"
+    "checked_at": "2026-12-09T09:45:04"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/39/20261208_industry_478115000.pdf": {
     "saved": false,
@@ -192185,7 +192185,7 @@
     "firm": "키움증권",
     "date": "2026.12.08",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/39/20261208_industry_478115000.pdf",
-    "checked_at": "2026-12-08T23:10:37"
+    "checked_at": "2026-12-09T09:45:04"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/40/20261208_industry_476349000.pdf": {
     "saved": false,
@@ -192195,7 +192195,7 @@
     "firm": "IBK투자증권",
     "date": "2026.12.08",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/40/20261208_industry_476349000.pdf",
-    "checked_at": "2026-12-08T23:10:37"
+    "checked_at": "2026-12-09T09:45:04"
   },
   "industry:https://stock.pstatic.net/stock-research/industry/40/20261208_industry_166071000.pdf": {
     "saved": false,
@@ -192205,7 +192205,7 @@
     "firm": "IBK투자증권",
     "date": "2026.12.08",
     "pdf_url": "https://stock.pstatic.net/stock-research/industry/40/20261208_industry_166071000.pdf",
-    "checked_at": "2026-12-08T23:10:37"
+    "checked_at": "2026-12-09T09:45:04"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/17/20261208_invest_300494000.pdf": {
     "saved": true,
@@ -192219,7 +192219,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:28"
+    "checked_at": "2026-12-09T09:49:43"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/17/20261208_invest_538187000.pdf": {
     "saved": true,
@@ -192233,7 +192233,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:28"
+    "checked_at": "2026-12-09T09:49:43"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/15/20261208_invest_284558000.pdf": {
     "saved": true,
@@ -192247,7 +192247,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:28"
+    "checked_at": "2026-12-09T09:49:43"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/15/20261208_invest_451987000.pdf": {
     "saved": true,
@@ -192261,7 +192261,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:29"
+    "checked_at": "2026-12-09T09:49:43"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/21/20261208_invest_811224000.pdf": {
     "saved": true,
@@ -192275,7 +192275,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:29"
+    "checked_at": "2026-12-09T09:49:44"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/63/20261208_invest_546431000.pdf": {
     "saved": true,
@@ -192289,7 +192289,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:29"
+    "checked_at": "2026-12-09T09:49:44"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/63/20261208_invest_448750000.pdf": {
     "saved": true,
@@ -192303,7 +192303,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:29"
+    "checked_at": "2026-12-09T09:49:44"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/18/20261208_invest_541157000.pdf": {
     "saved": true,
@@ -192317,7 +192317,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:30"
+    "checked_at": "2026-12-09T09:49:44"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/18/20261208_invest_23419000.pdf": {
     "saved": true,
@@ -192331,7 +192331,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:30"
+    "checked_at": "2026-12-09T09:49:45"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/39/20261208_invest_588351000.pdf": {
     "saved": true,
@@ -192345,7 +192345,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:30"
+    "checked_at": "2026-12-09T09:49:45"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/39/20261208_invest_902579000.pdf": {
     "saved": true,
@@ -192359,7 +192359,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:30"
+    "checked_at": "2026-12-09T09:49:45"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/39/20261208_invest_264900000.pdf": {
     "saved": true,
@@ -192373,7 +192373,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:31"
+    "checked_at": "2026-12-09T09:49:45"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/40/20261208_invest_675540000.pdf": {
     "saved": true,
@@ -192387,7 +192387,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:31"
+    "checked_at": "2026-12-09T09:49:45"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/39/20261208_invest_218291000.pdf": {
     "saved": true,
@@ -192401,7 +192401,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:31"
+    "checked_at": "2026-12-09T09:49:46"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/57/20261208_invest_298855000.pdf": {
     "saved": true,
@@ -192415,7 +192415,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:31"
+    "checked_at": "2026-12-09T09:49:46"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/57/20261208_invest_939826000.pdf": {
     "saved": true,
@@ -192429,7 +192429,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:32"
+    "checked_at": "2026-12-09T09:49:46"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/39/20261208_invest_299905000.pdf": {
     "saved": true,
@@ -192443,7 +192443,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:32"
+    "checked_at": "2026-12-09T09:49:47"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/39/20261208_invest_581780000.pdf": {
     "saved": true,
@@ -192457,7 +192457,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:32"
+    "checked_at": "2026-12-09T09:49:47"
   },
   "economy:https://stock.pstatic.net/stock-research/economy/61/20261208_economy_786605000.pdf": {
     "saved": true,
@@ -192471,7 +192471,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:16:53"
+    "checked_at": "2026-12-09T09:50:34"
   },
   "economy:https://stock.pstatic.net/stock-research/economy/39/20261208_economy_472260000.pdf": {
     "saved": true,
@@ -192485,7 +192485,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:16:53"
+    "checked_at": "2026-12-09T09:50:34"
   },
   "economy:https://stock.pstatic.net/stock-research/economy/39/20261208_economy_29300000.pdf": {
     "saved": true,
@@ -192499,7 +192499,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:16:53"
+    "checked_at": "2026-12-09T09:50:34"
   },
   "economy:https://stock.pstatic.net/stock-research/economy/21/20261208_economy_689071000.pdf": {
     "saved": true,
@@ -192513,7 +192513,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:16:53"
+    "checked_at": "2026-12-09T09:50:35"
   },
   "bond:https://stock.pstatic.net/stock-research/debenture/57/20261208_debenture_362460000.pdf": {
     "saved": true,
@@ -192527,7 +192527,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:28"
+    "checked_at": "2026-12-09T09:50:55"
   },
   "bond:https://stock.pstatic.net/stock-research/debenture/18/20261208_debenture_488993000.pdf": {
     "saved": true,
@@ -192541,7 +192541,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:28"
+    "checked_at": "2026-12-09T09:50:55"
   },
   "bond:https://stock.pstatic.net/stock-research/debenture/63/20261208_debenture_652527000.pdf": {
     "saved": true,
@@ -192555,7 +192555,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:29"
+    "checked_at": "2026-12-09T09:50:55"
   },
   "bond:https://stock.pstatic.net/stock-research/debenture/21/20261208_debenture_510615000.pdf": {
     "saved": true,
@@ -192569,7 +192569,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:29"
+    "checked_at": "2026-12-09T09:50:56"
   },
   "company:https://stock.pstatic.net/stock-research/company/56/20261209_company_958730000.pdf": {
     "saved": true,
@@ -192583,7 +192583,7 @@
     "sector": "전기장비",
     "company": "LS",
     "company_code": "006260",
-    "checked_at": "2026-12-08T23:08:43"
+    "checked_at": "2026-12-09T09:43:14"
   },
   "company:https://stock.pstatic.net/stock-research/company/56/20261209_company_855858000.pdf": {
     "saved": true,
@@ -192597,7 +192597,7 @@
     "sector": "기타",
     "company": "현대힘스",
     "company_code": "460930",
-    "checked_at": "2026-12-08T23:08:45"
+    "checked_at": "2026-12-09T09:43:15"
   },
   "invest:https://stock.pstatic.net/stock-research/invest/63/20261209_invest_357606000.pdf": {
     "saved": true,
@@ -192611,7 +192611,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:14:28"
+    "checked_at": "2026-12-09T09:49:42"
   },
   "economy:https://stock.pstatic.net/stock-research/economy/21/20261209_economy_968917000.pdf": {
     "saved": true,
@@ -192625,7 +192625,7 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:16:52"
+    "checked_at": "2026-12-09T09:50:34"
   },
   "bond:https://stock.pstatic.net/stock-research/debenture/21/20261209_debenture_410244000.pdf": {
     "saved": true,
@@ -192639,6 +192639,506 @@
     "sector": "",
     "company": "",
     "company_code": "",
-    "checked_at": "2026-12-08T23:17:28"
+    "checked_at": "2026-12-09T09:50:55"
+  },
+  "company:https://stock.pstatic.net/stock-research/company/16/20261209_company_689011000.pdf": {
+    "saved": true,
+    "path": "data/naver_research/company/IT서비스/LG씨엔에스_2027년 성장 동력의 다변화_한화투자증권_26.12.09.pdf",
+    "page_count": 4,
+    "title": "2027년 성장 동력의 다변화",
+    "firm": "한화투자증권",
+    "date": "2026.12.09",
+    "pdf_url": "https://stock.pstatic.net/stock-research/company/16/20261209_company_689011000.pdf",
+    "detail_url": "https://stock.naver.com/research/company/98692",
+    "sector": "IT서비스",
+    "company": "LG씨엔에스",
+    "company_code": "064400",
+    "checked_at": "2026-12-09T09:43:11"
+  },
+  "company:https://stock.pstatic.net/stock-research/company/74/20261209_company_726855000.pdf": {
+    "saved": true,
+    "path": "data/naver_research/company/기타/메디포스트_연골은 재생, 기업가치는 재평가_한국IR협의회_26.12.09.pdf",
+    "page_count": 26,
+    "title": "연골은 재생, 기업가치는 재평가",
+    "firm": "한국IR협의회",
+    "date": "2026.12.09",
+    "pdf_url": "https://stock.pstatic.net/stock-research/company/74/20261209_company_726855000.pdf",
+    "detail_url": "https://stock.naver.com/research/company/98691",
+    "sector": "기타",
+    "company": "메디포스트",
+    "company_code": "078160",
+    "checked_at": "2026-12-09T09:43:11"
+  },
+  "company:https://stock.pstatic.net/stock-research/company/21/20261209_company_16599000.pdf": {
+    "saved": true,
+    "path": "data/naver_research/company/기타/트리니티항공_운송 견문록 2편; 턴어라운드 기대주_신한투자증권_26.12.09.pdf",
+    "page_count": 7,
+    "title": "운송 견문록 2편; 턴어라운드 기대주",
+    "firm": "신한투자증권",
+    "date": "2026.12.09",
+    "pdf_url": "https://stock.pstatic.net/stock-research/company/21/20261209_company_16599000.pdf",
+    "detail_url": "https://stock.naver.com/research/company/98690",
+    "sector": "기타",
+    "company": "트리니티항공",
+    "company_code": "091810",
+    "checked_at": "2026-12-09T09:43:12"
+  },
+  "company:https://stock.pstatic.net/stock-research/company/63/20261209_company_296171000.pdf": {
+    "saved": true,
+    "path": "data/naver_research/company/기계/전진건설로봇_콥데이 後記_ 국내, 북미 회복 및 호주 성장 기대_유진투자증권_26.12.09.pdf",
+    "page_count": 9,
+    "title": "콥데이 後記: 국내, 북미 회복 및 호주 성장 기대",
+    "firm": "유진투자증권",
+    "date": "2026.12.09",
+    "pdf_url": "https://stock.pstatic.net/stock-research/company/63/20261209_company_296171000.pdf",
+    "detail_url": "https://stock.naver.com/research/company/98689",
+    "sector": "기계",
+    "company": "전진건설로봇",
+    "company_code": "079900",
+    "checked_at": "2026-12-09T09:43:12"
+  },
+  "company:https://stock.pstatic.net/stock-research/company/21/20261209_company_561147000.pdf": {
+    "saved": true,
+    "path": "data/naver_research/company/기계/아스플로_팹에서 장비로, 다시 미국으로_신한투자증권_26.12.09.pdf",
+    "page_count": 5,
+    "title": "팹에서 장비로, 다시 미국으로",
+    "firm": "신한투자증권",
+    "date": "2026.12.09",
+    "pdf_url": "https://stock.pstatic.net/stock-research/company/21/20261209_company_561147000.pdf",
+    "detail_url": "https://stock.naver.com/research/company/98688",
+    "sector": "기계",
+    "company": "아스플로",
+    "company_code": "159010",
+    "checked_at": "2026-12-09T09:43:12"
+  },
+  "company:https://stock.pstatic.net/stock-research/company/21/20261209_company_844453000.pdf": {
+    "saved": true,
+    "path": "data/naver_research/company/전자장비와기기/비에이치_반등 타이밍_신한투자증권_26.12.09.pdf",
+    "page_count": 5,
+    "title": "반등 타이밍",
+    "firm": "신한투자증권",
+    "date": "2026.12.09",
+    "pdf_url": "https://stock.pstatic.net/stock-research/company/21/20261209_company_844453000.pdf",
+    "detail_url": "https://stock.naver.com/research/company/98687",
+    "sector": "전자장비와기기",
+    "company": "비에이치",
+    "company_code": "090460",
+    "checked_at": "2026-12-09T09:43:12"
+  },
+  "company:https://stock.pstatic.net/stock-research/company/40/20261209_company_58123000.pdf": {
+    "saved": true,
+    "path": "data/naver_research/company/전자장비와기기/인터플렉스_전방 산업의 한계_IBK투자증권_26.12.09.pdf",
+    "page_count": 6,
+    "title": "전방 산업의 한계",
+    "firm": "IBK투자증권",
+    "date": "2026.12.09",
+    "pdf_url": "https://stock.pstatic.net/stock-research/company/40/20261209_company_58123000.pdf",
+    "detail_url": "https://stock.naver.com/research/company/98686",
+    "sector": "전자장비와기기",
+    "company": "인터플렉스",
+    "company_code": "051370",
+    "checked_at": "2026-12-09T09:43:13"
+  },
+  "company:https://stock.pstatic.net/stock-research/company/74/20261209_company_512832000.pdf": {
+    "saved": true,
+    "path": "data/naver_research/company/기타/삼보모터스_북미 사업 확대에 주목할 필요_한국IR협의회_26.12.09.pdf",
+    "page_count": 24,
+    "title": "북미 사업 확대에 주목할 필요",
+    "firm": "한국IR협의회",
+    "date": "2026.12.09",
+    "pdf_url": "https://stock.pstatic.net/stock-research/company/74/20261209_company_512832000.pdf",
+    "detail_url": "https://stock.naver.com/research/company/98685",
+    "sector": "기타",
+    "company": "삼보모터스",
+    "company_code": "053700",
+    "checked_at": "2026-12-09T09:43:13"
+  },
+  "company:https://stock.pstatic.net/stock-research/company/74/20261209_company_244264000.pdf": {
+    "saved": true,
+    "path": "data/naver_research/company/화장품/아이패밀리에스씨_‘롬앤’을 보유한 색조화장품 전문 기업_한국IR협의회_26.12.09.pdf",
+    "page_count": 27,
+    "title": "‘롬앤’을 보유한 색조화장품 전문 기업",
+    "firm": "한국IR협의회",
+    "date": "2026.12.09",
+    "pdf_url": "https://stock.pstatic.net/stock-research/company/74/20261209_company_244264000.pdf",
+    "detail_url": "https://stock.naver.com/research/company/98684",
+    "sector": "화장품",
+    "company": "아이패밀리에스씨",
+    "company_code": "114840",
+    "checked_at": "2026-12-09T09:43:13"
+  },
+  "company:https://stock.pstatic.net/stock-research/company/74/20261209_company_600343000.pdf": {
+    "saved": true,
+    "path": "data/naver_research/company/반도체와반도체장비/저스템_수율을 높이는 습도제어 기술의 진화_한국IR협의회_26.12.09.pdf",
+    "page_count": 22,
+    "title": "수율을 높이는 습도제어 기술의 진화",
+    "firm": "한국IR협의회",
+    "date": "2026.12.09",
+    "pdf_url": "https://stock.pstatic.net/stock-research/company/74/20261209_company_600343000.pdf",
+    "detail_url": "https://stock.naver.com/research/company/98683",
+    "sector": "반도체와반도체장비",
+    "company": "저스템",
+    "company_code": "417840",
+    "checked_at": "2026-12-09T09:43:13"
+  },
+  "company:https://stock.pstatic.net/stock-research/company/74/20261209_company_504227000.pdf": {
+    "saved": true,
+    "path": "data/naver_research/company/기타/송우인포텍_지방재정 회복과 AI 관제 전환의 수혜_한국IR협의회_26.12.09.pdf",
+    "page_count": 21,
+    "title": "지방재정 회복과 AI 관제 전환의 수혜",
+    "firm": "한국IR협의회",
+    "date": "2026.12.09",
+    "pdf_url": "https://stock.pstatic.net/stock-research/company/74/20261209_company_504227000.pdf",
+    "detail_url": "https://stock.naver.com/research/company/98682",
+    "sector": "기타",
+    "company": "송우인포텍",
+    "company_code": "0203K0",
+    "checked_at": "2026-12-09T09:43:14"
+  },
+  "company:https://stock.pstatic.net/stock-research/company/74/20261209_company_167972000.pdf": {
+    "saved": true,
+    "path": "data/naver_research/company/기타/세미티에스_반도체 고객과 동반 성장 기대_한국IR협의회_26.12.09.pdf",
+    "page_count": 22,
+    "title": "반도체 고객과 동반 성장 기대",
+    "firm": "한국IR협의회",
+    "date": "2026.12.09",
+    "pdf_url": "https://stock.pstatic.net/stock-research/company/74/20261209_company_167972000.pdf",
+    "detail_url": "https://stock.naver.com/research/company/98681",
+    "sector": "기타",
+    "company": "세미티에스",
+    "company_code": "0017J0",
+    "checked_at": "2026-12-09T09:43:14"
+  },
+  "company:https://stock.pstatic.net/stock-research/company/40/20261209_company_521230000.pdf": {
+    "saved": true,
+    "path": "data/naver_research/company/IT서비스/코나아이_앞으로 2년이 정말 기대됩니다_IBK투자증권_26.12.09.pdf",
+    "page_count": 4,
+    "title": "앞으로 2년이 정말 기대됩니다",
+    "firm": "IBK투자증권",
+    "date": "2026.12.09",
+    "pdf_url": "https://stock.pstatic.net/stock-research/company/40/20261209_company_521230000.pdf",
+    "detail_url": "https://stock.naver.com/research/company/98680",
+    "sector": "IT서비스",
+    "company": "코나아이",
+    "company_code": "052400",
+    "checked_at": "2026-12-09T09:43:14"
+  },
+  "industry:https://stock.pstatic.net/stock-research/industry/18/20261209_industry_287863000.pdf": {
+    "saved": false,
+    "skipped_reason": "page_count_lt_10",
+    "page_count": 4,
+    "title": "디지털 자산Daily",
+    "firm": "유안타증권",
+    "date": "2026.12.09",
+    "pdf_url": "https://stock.pstatic.net/stock-research/industry/18/20261209_industry_287863000.pdf",
+    "checked_at": "2026-12-09T09:44:45"
+  },
+  "industry:https://stock.pstatic.net/stock-research/industry/16/20261209_industry_912116000.pdf": {
+    "saved": false,
+    "skipped_reason": "page_count_lt_10",
+    "page_count": 8,
+    "title": "일본, 중국 그리고 지방 공항",
+    "firm": "한화투자증권",
+    "date": "2026.12.09",
+    "pdf_url": "https://stock.pstatic.net/stock-research/industry/16/20261209_industry_912116000.pdf",
+    "checked_at": "2026-12-09T09:44:45"
+  },
+  "industry:https://stock.pstatic.net/stock-research/industry/18/20261209_industry_447280000.pdf": {
+    "saved": true,
+    "path": "data/naver_research/industry/지주회사/지주회사_주가 누르기 방지법이 시작점_유안타증권_26.12.09.pdf",
+    "page_count": 17,
+    "title": "주가 누르기 방지법이 시작점",
+    "firm": "유안타증권",
+    "date": "2026.12.09",
+    "pdf_url": "https://stock.pstatic.net/stock-research/industry/18/20261209_industry_447280000.pdf",
+    "detail_url": "https://stock.naver.com/research/industry/47480",
+    "sector": "지주회사",
+    "company": "",
+    "company_code": "",
+    "checked_at": "2026-12-09T09:44:46"
+  },
+  "industry:https://stock.pstatic.net/stock-research/industry/16/20261209_industry_683421000.pdf": {
+    "saved": false,
+    "skipped_reason": "page_count_lt_10",
+    "page_count": 8,
+    "title": "[ESG] 12/9 「공정한 가액」 시행, 자회사 주주에게 유리할까",
+    "firm": "한화투자증권",
+    "date": "2026.12.09",
+    "pdf_url": "https://stock.pstatic.net/stock-research/industry/16/20261209_industry_683421000.pdf",
+    "checked_at": "2026-12-09T09:44:46"
+  },
+  "industry:https://stock.pstatic.net/stock-research/industry/18/20261209_industry_669693000.pdf": {
+    "saved": false,
+    "skipped_reason": "page_count_lt_10",
+    "page_count": 8,
+    "title": "통신 Weekly - ‘해’는 ‘저’물지 않는다, KT 해저케이블 사업가치 부각",
+    "firm": "유안타증권",
+    "date": "2026.12.09",
+    "pdf_url": "https://stock.pstatic.net/stock-research/industry/18/20261209_industry_669693000.pdf",
+    "checked_at": "2026-12-09T09:44:46"
+  },
+  "industry:https://stock.pstatic.net/stock-research/industry/63/20261209_industry_729067000.pdf": {
+    "saved": false,
+    "skipped_reason": "page_count_lt_10",
+    "page_count": 1,
+    "title": "안녕하세요 데일리에요 (로봇/방산/조선)",
+    "firm": "유진투자증권",
+    "date": "2026.12.09",
+    "pdf_url": "https://stock.pstatic.net/stock-research/industry/63/20261209_industry_729067000.pdf",
+    "checked_at": "2026-12-09T09:44:46"
+  },
+  "industry:https://stock.pstatic.net/stock-research/industry/40/20261209_industry_986180000.pdf": {
+    "saved": false,
+    "skipped_reason": "page_count_lt_10",
+    "page_count": 1,
+    "title": "[IBKS Daily] 인터넷/게임",
+    "firm": "IBK투자증권",
+    "date": "2026.12.09",
+    "pdf_url": "https://stock.pstatic.net/stock-research/industry/40/20261209_industry_986180000.pdf",
+    "checked_at": "2026-12-09T09:44:47"
+  },
+  "industry:https://stock.pstatic.net/stock-research/industry/61/20261209_industry_692295000.pdf": {
+    "saved": false,
+    "skipped_reason": "page_count_lt_10",
+    "page_count": 3,
+    "title": "해약환급금준비금은 해결될 수 있을까?",
+    "firm": "iM증권",
+    "date": "2026.12.09",
+    "pdf_url": "https://stock.pstatic.net/stock-research/industry/61/20261209_industry_692295000.pdf",
+    "checked_at": "2026-12-09T09:44:47"
+  },
+  "industry:https://stock.pstatic.net/stock-research/industry/40/20261209_industry_409520000.pdf": {
+    "saved": false,
+    "skipped_reason": "page_count_lt_10",
+    "page_count": 4,
+    "title": "환율도 막지 못하는 방한 수요",
+    "firm": "IBK투자증권",
+    "date": "2026.12.09",
+    "pdf_url": "https://stock.pstatic.net/stock-research/industry/40/20261209_industry_409520000.pdf",
+    "checked_at": "2026-12-09T09:44:47"
+  },
+  "invest:https://stock.pstatic.net/stock-research/invest/63/20261209_invest_734631000.pdf": {
+    "saved": true,
+    "path": "data/naver_research/invest/26.12.09_유진투자증권_양자보다 앞선 공포 비트코인, 마지막 담력 테스트.pdf",
+    "page_count": 52,
+    "title": "양자보다 앞선 공포 비트코인, 마지막 담력 테스트",
+    "firm": "유진투자증권",
+    "date": "2026.12.09",
+    "pdf_url": "https://stock.pstatic.net/stock-research/invest/63/20261209_invest_734631000.pdf",
+    "detail_url": "https://stock.naver.com/research/invest/41113",
+    "sector": "",
+    "company": "",
+    "company_code": "",
+    "checked_at": "2026-12-09T09:49:40"
+  },
+  "invest:https://stock.pstatic.net/stock-research/invest/16/20261209_invest_329533000.pdf": {
+    "saved": true,
+    "path": "data/naver_research/invest/26.12.09_한화투자증권_[주황전략] KOSPI PBR 레인지 상향의 근거.pdf",
+    "page_count": 5,
+    "title": "[주황전략] KOSPI PBR 레인지 상향의 근거",
+    "firm": "한화투자증권",
+    "date": "2026.12.09",
+    "pdf_url": "https://stock.pstatic.net/stock-research/invest/16/20261209_invest_329533000.pdf",
+    "detail_url": "https://stock.naver.com/research/invest/41112",
+    "sector": "",
+    "company": "",
+    "company_code": "",
+    "checked_at": "2026-12-09T09:49:40"
+  },
+  "invest:https://stock.pstatic.net/stock-research/invest/57/20261209_invest_545840000.pdf": {
+    "saved": true,
+    "path": "data/naver_research/invest/26.12.09_하나증권_[실전 퀀트] 매출 둔화보다 금리 고점이 중요.pdf",
+    "page_count": 15,
+    "title": "[실전 퀀트] 매출 둔화보다 금리 고점이 중요",
+    "firm": "하나증권",
+    "date": "2026.12.09",
+    "pdf_url": "https://stock.pstatic.net/stock-research/invest/57/20261209_invest_545840000.pdf",
+    "detail_url": "https://stock.naver.com/research/invest/41111",
+    "sector": "",
+    "company": "",
+    "company_code": "",
+    "checked_at": "2026-12-09T09:49:41"
+  },
+  "invest:https://stock.pstatic.net/stock-research/invest/21/20261209_invest_201333000.pdf": {
+    "saved": true,
+    "path": "data/naver_research/invest/26.12.09_신한투자증권_신한 Earnings Guide_ 정상화의 시차.pdf",
+    "page_count": 15,
+    "title": "신한 Earnings Guide: 정상화의 시차",
+    "firm": "신한투자증권",
+    "date": "2026.12.09",
+    "pdf_url": "https://stock.pstatic.net/stock-research/invest/21/20261209_invest_201333000.pdf",
+    "detail_url": "https://stock.naver.com/research/invest/41110",
+    "sector": "",
+    "company": "",
+    "company_code": "",
+    "checked_at": "2026-12-09T09:49:41"
+  },
+  "invest:https://stock.pstatic.net/stock-research/invest/63/20261209_invest_464929000.pdf": {
+    "saved": true,
+    "path": "data/naver_research/invest/26.12.09_유진투자증권_대만 기업 탐방기 - AI의 내일, 대만에서 묻다.pdf",
+    "page_count": 92,
+    "title": "대만 기업 탐방기 - AI의 내일, 대만에서 묻다",
+    "firm": "유진투자증권",
+    "date": "2026.12.09",
+    "pdf_url": "https://stock.pstatic.net/stock-research/invest/63/20261209_invest_464929000.pdf",
+    "detail_url": "https://stock.naver.com/research/invest/41109",
+    "sector": "",
+    "company": "",
+    "company_code": "",
+    "checked_at": "2026-12-09T09:49:41"
+  },
+  "invest:https://stock.pstatic.net/stock-research/invest/40/20261209_invest_609880000.pdf": {
+    "saved": true,
+    "path": "data/naver_research/invest/26.12.09_IBK투자증권_[IBKS Daily] Start with IBKS(2026.12.09) 비반도체 업종 순환매에 코스피 장중 상승 전환.pdf",
+    "page_count": 1,
+    "title": "[IBKS Daily] Start with IBKS(2026.12.09) 비반도체 업종 순환매에 코스피 장중 상승 전환",
+    "firm": "IBK투자증권",
+    "date": "2026.12.09",
+    "pdf_url": "https://stock.pstatic.net/stock-research/invest/40/20261209_invest_609880000.pdf",
+    "detail_url": "https://stock.naver.com/research/invest/41108",
+    "sector": "",
+    "company": "",
+    "company_code": "",
+    "checked_at": "2026-12-09T09:49:42"
+  },
+  "invest:https://stock.pstatic.net/stock-research/invest/39/20261209_invest_970939000.pdf": {
+    "saved": true,
+    "path": "data/naver_research/invest/26.12.09_키움증권_12_09, 슈퍼위크를 버틸만한 증시 내부 체력.pdf",
+    "page_count": 4,
+    "title": "12/09, 슈퍼위크를 버틸만한 증시 내부 체력",
+    "firm": "키움증권",
+    "date": "2026.12.09",
+    "pdf_url": "https://stock.pstatic.net/stock-research/invest/39/20261209_invest_970939000.pdf",
+    "detail_url": "https://stock.naver.com/research/invest/41107",
+    "sector": "",
+    "company": "",
+    "company_code": "",
+    "checked_at": "2026-12-09T09:49:42"
+  },
+  "invest:https://stock.pstatic.net/stock-research/invest/39/20261209_invest_616115000.pdf": {
+    "saved": true,
+    "path": "data/naver_research/invest/26.12.09_키움증권_12_09 달러, FOMC 경계 속 강보합.pdf",
+    "page_count": 5,
+    "title": "12/09 달러, FOMC 경계 속 강보합",
+    "firm": "키움증권",
+    "date": "2026.12.09",
+    "pdf_url": "https://stock.pstatic.net/stock-research/invest/39/20261209_invest_616115000.pdf",
+    "detail_url": "https://stock.naver.com/research/invest/41106",
+    "sector": "",
+    "company": "",
+    "company_code": "",
+    "checked_at": "2026-12-09T09:49:42"
+  },
+  "economy:https://stock.pstatic.net/stock-research/economy/39/20261209_economy_527825000.pdf": {
+    "saved": true,
+    "path": "data/naver_research/economy/26.12.09_키움증권_12_09, Kiwoom Morning Letter.pdf",
+    "page_count": 2,
+    "title": "12/09, Kiwoom Morning Letter",
+    "firm": "키움증권",
+    "date": "2026.12.09",
+    "pdf_url": "https://stock.pstatic.net/stock-research/economy/39/20261209_economy_527825000.pdf",
+    "detail_url": "https://stock.naver.com/research/economy/14118",
+    "sector": "",
+    "company": "",
+    "company_code": "",
+    "checked_at": "2026-12-09T09:50:33"
+  },
+  "bond:https://stock.pstatic.net/stock-research/debenture/61/20261209_debenture_203599000.pdf": {
+    "saved": true,
+    "path": "data/naver_research/bond/26.12.09_iM증권_27년 국고채 공급 전망 업데이트.pdf",
+    "page_count": 7,
+    "title": "27년 국고채 공급 전망 업데이트",
+    "firm": "iM증권",
+    "date": "2026.12.09",
+    "pdf_url": "https://stock.pstatic.net/stock-research/debenture/61/20261209_debenture_203599000.pdf",
+    "detail_url": "https://stock.naver.com/research/debenture/11680",
+    "sector": "",
+    "company": "",
+    "company_code": "",
+    "checked_at": "2026-12-09T09:50:52"
+  },
+  "bond:https://stock.pstatic.net/stock-research/debenture/16/20261209_debenture_527094000.pdf": {
+    "saved": true,
+    "path": "data/naver_research/bond/26.12.09_한화투자증권_[FOMC 프리뷰] 인상보다 점도표가 중요.pdf",
+    "page_count": 2,
+    "title": "[FOMC 프리뷰] 인상보다 점도표가 중요",
+    "firm": "한화투자증권",
+    "date": "2026.12.09",
+    "pdf_url": "https://stock.pstatic.net/stock-research/debenture/16/20261209_debenture_527094000.pdf",
+    "detail_url": "https://stock.naver.com/research/debenture/11679",
+    "sector": "",
+    "company": "",
+    "company_code": "",
+    "checked_at": "2026-12-09T09:50:53"
+  },
+  "bond:https://stock.pstatic.net/stock-research/debenture/57/20261209_debenture_256080000.pdf": {
+    "saved": true,
+    "path": "data/naver_research/bond/26.12.09_하나증권_KTB 컨퍼런스_ 장기물 발행 비중 30%의 의미.pdf",
+    "page_count": 4,
+    "title": "KTB 컨퍼런스: 장기물 발행 비중 30%의 의미",
+    "firm": "하나증권",
+    "date": "2026.12.09",
+    "pdf_url": "https://stock.pstatic.net/stock-research/debenture/57/20261209_debenture_256080000.pdf",
+    "detail_url": "https://stock.naver.com/research/debenture/11678",
+    "sector": "",
+    "company": "",
+    "company_code": "",
+    "checked_at": "2026-12-09T09:50:53"
+  },
+  "bond:https://stock.pstatic.net/stock-research/debenture/18/20261209_debenture_620284000.pdf": {
+    "saved": true,
+    "path": "data/naver_research/bond/26.12.09_유안타증권_元大金利_ No-Ponzi condition, 국채 리스크 비교.pdf",
+    "page_count": 7,
+    "title": "元大金利: No-Ponzi condition, 국채 리스크 비교",
+    "firm": "유안타증권",
+    "date": "2026.12.09",
+    "pdf_url": "https://stock.pstatic.net/stock-research/debenture/18/20261209_debenture_620284000.pdf",
+    "detail_url": "https://stock.naver.com/research/debenture/11677",
+    "sector": "",
+    "company": "",
+    "company_code": "",
+    "checked_at": "2026-12-09T09:50:53"
+  },
+  "bond:https://stock.pstatic.net/stock-research/debenture/76/20261209_debenture_511452000.pdf": {
+    "saved": true,
+    "path": "data/naver_research/bond/26.12.09_다올투자증권_Daily Bond Morning Brief(2026.12.09).pdf",
+    "page_count": 1,
+    "title": "Daily Bond Morning Brief(2026.12.09)",
+    "firm": "다올투자증권",
+    "date": "2026.12.09",
+    "pdf_url": "https://stock.pstatic.net/stock-research/debenture/76/20261209_debenture_511452000.pdf",
+    "detail_url": "https://stock.naver.com/research/debenture/11676",
+    "sector": "",
+    "company": "",
+    "company_code": "",
+    "checked_at": "2026-12-09T09:50:53"
+  },
+  "bond:https://stock.pstatic.net/stock-research/debenture/76/20261209_debenture_814335000.pdf": {
+    "saved": true,
+    "path": "data/naver_research/bond/26.12.09_다올투자증권_Daily Bond Morning Brief(2026.12.08).pdf",
+    "page_count": 1,
+    "title": "Daily Bond Morning Brief(2026.12.08)",
+    "firm": "다올투자증권",
+    "date": "2026.12.09",
+    "pdf_url": "https://stock.pstatic.net/stock-research/debenture/76/20261209_debenture_814335000.pdf",
+    "detail_url": "https://stock.naver.com/research/debenture/11675",
+    "sector": "",
+    "company": "",
+    "company_code": "",
+    "checked_at": "2026-12-09T09:50:54"
+  },
+  "bond:https://stock.pstatic.net/stock-research/debenture/63/20261209_debenture_629933000.pdf": {
+    "saved": true,
+    "path": "data/naver_research/bond/26.12.09_유진투자증권_Eugenes FICC Update.pdf",
+    "page_count": 2,
+    "title": "Eugenes FICC Update",
+    "firm": "유진투자증권",
+    "date": "2026.12.09",
+    "pdf_url": "https://stock.pstatic.net/stock-research/debenture/63/20261209_debenture_629933000.pdf",
+    "detail_url": "https://stock.naver.com/research/debenture/11674",
+    "sector": "",
+    "company": "",
+    "company_code": "",
+    "checked_at": "2026-12-09T09:50:54"
   }
 }
