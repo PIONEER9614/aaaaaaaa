@@ -1,35 +1,3 @@
-.env
-.claude/
-*.png
-__pycache__/
-*.pyc
-data/naver_cookies.json
-data/naver_research/company/
-data/naver_research/industry/
-data/fb_profile/
-data/fb_tracker_seen.json
-data/fb_tracker_debug.png
-data/fb_tracker.log
 
-# 로그인 쿠키·비밀값 (공개 저장소에 올라가면 안 됨)
-valley_cookie.json
-valley_cookie.txt
-stockeasy_cookies.json
-.env.*
-*.session
-data/earnings/
-
-# 리포트 목록 검색용 사본 (manifest.json에서 언제든 다시 만듦)
-data/research.db
-data/research.db.tmp
-
-# VIC 열람 내용·세션 (개인 열람용 · 재배포 금지 → 저장소에 올리지 않음)
-data/vic/
-vic_cookies.json
-
-# 개인 정보·재배포 금지 자료 (공개 저장소라 올리지 않음, 2026-12-08)
-발표자료/
-data/investment_club_reports/
-docs/vic_*_digest.md
-data/naver_research/_meta/logs/
-*.bak
+# 매매 신호 기록 (개인 자료)
+data/stock_trade_review.sqlite3*
