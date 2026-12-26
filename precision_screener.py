@@ -657,6 +657,37 @@ def market_trend(rows, trend, code, health):
             "group_rank_top": groups, "prev": prev}
 
 
+INDEX = {"KR": ("^KS11", "코스피"), "US": ("^GSPC", "S&P 500"), "JP": ("^N225", "닛케이"), "CN": ("000001.SS", "상하이")}
+
+
+def rally_status(df, drop=0.07, gain=0.015, window=60):
+    """반등 시도 N일차와 팔로스루 데이(4일차 이후 지수 +1.5% 이상, 거래량 전일보다 증가)."""
+    df = df[df["Close"].notna()]
+    c, v = list(df["Close"]), list(df["Volume"])
+    days = [f"{d:%m-%d}" for d in df.index]
+    if len(c) < 80:
+        return "일봉 부족"
+    start = len(c) - window
+    low = min(range(start, len(c)), key=lambda i: c[i])
+    fall = c[low] / max(c[max(0, low - window):low + 1]) - 1
+    if fall > -drop:
+        return f"조정 없음 (최근 {window}일 저점까지 {fall:.1%})"
+    first = next((i for i in range(low + 1, len(c)) if c[i] > c[i - 1]), None)
+    if first is None:
+        return f"반등 시도 전 (저점 {days[low]}, 고점 대비 {fall:.1%})"
+    base = f"저점 {days[low]}, 고점 대비 {fall:.1%}, 반등 시도 {len(c) - first}일차"
+    hit = next((i for i in range(first + 3, len(c)) if c[i] / c[i - 1] - 1 >= gain and v[i] > v[i - 1] > 0), None)
+    return base + (f", FTD {days[hit]} ({hit - first + 1}일차 {c[hit] / c[hit - 1] - 1:+.1%})" if hit else ", FTD 아직 없음")
+
+
+def index_rally(code):
+    symbol, name = INDEX[code]
+    try:
+        return f"{name} {rally_status(yf.Ticker(symbol).history(period='1y'))}"
+    except Exception as e:
+        return f"{name} 확인 불가 ({type(e).__name__})"
+
+
 def run_market(manifest, code, with_fund):
     print(f"  [{MARKET_NAME[code]}] 데이터 받는 중...", flush=True)
     as_of, rows, health = load_market(manifest, code)
@@ -706,6 +737,7 @@ def run_market(manifest, code, with_fund):
     return {"market": code, "as_of": as_of, "stance": health.get("stance"),
             "distribution_days": health.get("distribution_day_count"),
             "follow_through": health.get("follow_through_day"), "exposure": health.get("exposure_score"),
+            "rally": index_rally(code),
             "funnel": {"전체": len(rows), "트렌드": len(trend), "셋업": len(setup), "실적": len(final) - len(extra_hits),
                        "패턴추가": len(extra_hits)},
             "trend_summary": market_trend(rows, trend, code, health), "picks": picks}
@@ -726,6 +758,7 @@ def to_markdown(results):
         lines += [f"## {MARKET_NAME[m['market']]} (기준일 {m['as_of']})", "",
                   *([f"> {stale_note(m)}", ""] if stale_note(m) else []),
                   f"- 시장: {m['stance']}, 분산일 {m['distribution_days']}, 팔로스루 {m['follow_through']}, 노출 점수 {m['exposure']}",
+                  f"- 반등 시도: {m['rally']}",
                   f"- 깔때기: 전체 {f['전체']} → 트렌드 {f['트렌드']} → 셋업 {f['셋업']} → 실적 {f['실적']}, 3C·파워 플레이 추가 {f['패턴추가']}", ""]
         ts = m["trend_summary"]
         prev = f", {ts['prev']['date']} {ts['prev']['trend']}개에서 {f['트렌드'] - ts['prev']['trend']:+d}" if ts["prev"] else ", 비교할 지난 결과 없음"
