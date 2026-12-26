@@ -14,10 +14,10 @@
   투자전략가     ← 위 6개 종합 → 최종 판단
 """
 
-import os, io, re, sys, json, time, requests, zipfile
+import argparse, os, io, re, sys, json, sqlite3, time, requests, zipfile
 import xml.etree.ElementTree as ET
 import yfinance as yf
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from dotenv import load_dotenv
 from bs4 import BeautifulSoup
@@ -30,6 +30,8 @@ from reportlab.lib.units import cm
 from reportlab.lib import colors
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
+
+from stock_trade_review import check_plan, parse_strategy, positive_number, record_signal
 
 load_dotenv(Path.home() / ".claude-code-secrets" / ".env")
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -144,6 +146,13 @@ PROMPTS = {
 3. 손절 라인 (현재가 대비 %)
 4. 진입 타이밍
 5. 각 분석가 견해 인용하며 근거 설명 (재무·리서치·뉴스·밸리·가치투자·업종 모두 언급)
+
+본문 뒤 맨 마지막에 코드 블록 없이 아래 형식의 한 줄을 추가하세요.
+TRADE_PLAN_JSON: {"verdict":"관망","entry_price":null,"stop_price":null,"entry_condition":null}
+verdict는 본문과 동일한 5단계 판정 중 하나를 정확히 사용하세요.
+매수 판정이라면 진입가와 손절가는 현재가와 같은 통화의 절대 가격(숫자)으로,
+entry_condition은 진입 조건을 한 문장으로 쓰세요. 근거가 부족한 값은 null로 두세요.
+현재가 또는 통화가 확인되지 않으면 구체적인 진입가나 손절가를 추정하지 마세요.
 
 한국어로 작성.""",
 }
@@ -752,7 +761,7 @@ def run_agent(agent_name, user_content):
 # ─────────────────────────────────────────────────────────────────────────────
 # 메인 분석 파이프라인
 # ─────────────────────────────────────────────────────────────────────────────
-def analyze(stock_query):
+def analyze(stock_query, *, account_equity=None, risk_pct=None):
     print(f"\n{'='*62}")
     print(f"  7-Agent 주식 분석: {stock_query}")
     print(f"{'='*62}\n")
@@ -831,8 +840,13 @@ def analyze(stock_query):
     r_value   = run_agent("가치투자분석가", val_text)
     r_industry= run_agent("업종리서처",     industry_text)
 
+    current_price = positive_number(yf.get("price"))
+    currency = yf.get("currency")
+    quote_ready = current_price is not None and currency in ("KRW", "USD")
+    quote_check = "현재가·통화 확인" if quote_ready else "현재가 또는 통화 미확인"
     strat_input = f"""종목명: {name}
-현재가: {yf.get('price','N/A')}  PER: {yf.get('per','N/A')}  PBR: {yf.get('pbr','N/A')}
+현재가: {yf.get('price','N/A')} {currency or ''}  PER: {yf.get('per','N/A')}  PBR: {yf.get('pbr','N/A')}
+가격 데이터 사전 점검: {quote_check}
 
 === 재무분석가 ===\n{r_fin}
 === 리서치분석가 ===\n{r_research}
@@ -841,14 +855,21 @@ def analyze(stock_query):
 === 가치투자분석가 ===\n{r_value}
 === 업종리서처 ===\n{r_industry}"""
 
-    r_strat = run_agent("투자전략가", strat_input)
+    r_strat, plan = parse_strategy(run_agent("투자전략가", strat_input))
+    gate_status, gate_details = check_plan(plan, yf, account_equity, risk_pct)
+    published_at = datetime.now(timezone.utc)
 
     return {
         "name": name, "stock": stock, "yf": yf,
         "fin": r_fin, "research": r_research, "news": r_news,
         "valley": r_valley, "value": r_value, "industry": r_industry, "strategy": r_strat,
         "val_data": val_data,
-        "timestamp": datetime.now().strftime("%Y.%m.%d %H:%M"),
+        "timestamp": published_at.astimezone().strftime("%Y.%m.%d %H:%M"),
+        "published_at": published_at.isoformat(),
+        "report_id": f"{stock.get('yf_ticker') or name}|{published_at.isoformat()}",
+        "trade_verdict": plan.get("verdict"),
+        "trade_gate_status": gate_status,
+        "trade_gate_details": gate_details,
     }
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -885,6 +906,13 @@ def build_pdf(result):
         ("🏭 업종리서처",             result["industry"]),
         ("⚡ 투자전략가 (공격적)",    result["strategy"]),
     ]
+    if "trade_gate_status" in result:
+        gate_text = "\n".join([
+            f"모델 판정: {result['trade_verdict'] or '미확인'}",
+            f"점검 결과: {result['trade_gate_status']}",
+            *result["trade_gate_details"],
+        ])
+        sections.append(("진입 계획 점검", gate_text))
     for title, content in sections:
         story.append(Paragraph(title, ST["head"]))
         story.append(HRFlowable(width="100%", thickness=0.5, color=colors.HexColor("#aaa")))
@@ -921,20 +949,40 @@ def send_telegram(pdf_buf, name, ts):
 # 진입점
 # ─────────────────────────────────────────────────────────────────────────────
 def main():
-    if len(sys.argv) < 2:
-        print("사용: python stock_agent_harness.py <종목명 또는 코드>")
-        sys.exit(1)
-    result  = analyze(" ".join(sys.argv[1:]))
+    parser = argparse.ArgumentParser(description="종목을 분석하고 PDF 리포트를 생성합니다.")
+    parser.add_argument("stock", nargs="+", help="종목명 또는 티커")
+    parser.add_argument("--account-equity", type=float, help="종목과 동일 통화의 계좌 평가금액")
+    parser.add_argument("--risk-pct", type=float, help="거래당 계좌 위험 한도(퍼센트)")
+    parser.add_argument("--no-telegram", action="store_true", help="텔레그램 전송 없이 PDF 저장")
+    args = parser.parse_args()
+    equity, risk = args.account_equity, args.risk_pct
+    if equity is not None or risk is not None:
+        if positive_number(equity) is None or positive_number(risk) is None or risk > 100:
+            parser.error("수량 계산에는 0보다 큰 계좌 평가금액과 0 초과 100 이하의 위험 한도가 모두 필요합니다.")
+    result  = analyze(" ".join(args.stock), account_equity=equity, risk_pct=risk)
     print("\n[PDF 생성...]")
     pdf_buf = build_pdf(result)
     out     = Path("analysis")
     out.mkdir(exist_ok=True)
     ts_safe = result["timestamp"].replace(".","").replace(":","").replace(" ","_")
     path    = out / f"{result['name']}_분석_{ts_safe}.pdf"
-    path.write_bytes(pdf_buf.getvalue())
+    try:
+        with path.open("xb") as file:
+            file.write(pdf_buf.getvalue())
+    except FileExistsError:
+        suffix = datetime.fromisoformat(result["published_at"]).strftime("%S%f")
+        path = path.with_stem(f"{path.stem}_{suffix}")
+        with path.open("xb") as file:
+            file.write(pdf_buf.getvalue())
     print(f"  저장: {path}")
-    pdf_buf.seek(0)
-    send_telegram(pdf_buf, result["name"], result["timestamp"])
+    try:
+        if not record_signal(result):
+            print("  [복기] 종목 식별자 또는 모델 판정을 확인할 수 없어 이번 리포트는 기록하지 않았습니다.")
+    except (OSError, sqlite3.Error) as exc:
+        print(f"  [복기] 기록 저장 실패 ({type(exc).__name__})")
+    if not args.no_telegram:
+        pdf_buf.seek(0)
+        send_telegram(pdf_buf, result["name"], result["timestamp"])
 
 if __name__ == "__main__":
     main()
