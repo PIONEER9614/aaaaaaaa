@@ -1,15 +1,15 @@
-# 정밀 스크리너 결과 (2026-12-25)
+# 정밀 스크리너 결과 (2026-12-26)
 
 ## 한국 (기준일 2026-12-24)
 
-- 시장: Correction — In Cash, 분산일 6, 팔로스루 False, 노출 점수 0.0
+- 시장: Correction — In Cash, 분산일 4, 팔로스루 False, 노출 점수 6.5
 - 깔때기: 전체 2732 → 트렌드 40 → 셋업 1 → 실적 0, 3C·파워 플레이 추가 2
 
 ### 시장 트렌드
 
 - 지수 추세 bearish, VIX 없음
 - 2단계 종목 4.9%, 이평선 정배열 3.0%
-- 트렌드 통과 40개, 2026-12-24 40개에서 +0
+- 트렌드 통과 40개, 2026-12-25 40개에서 +0
 - 트렌드 통과 섹터: Technology 16, Industrials 8, 업종 정보 없음 6, Consumer Defensive 3, Healthcare 2, Communication Services 2, Basic Materials 2, Financial Services 1
 - 트렌드 통과 업종: 업종 정보 없음 6, Software - Infrastructure 4, Information Technology Services 4, Household & Personal Products 2, Software - Application 2, Semiconductor Equipment & Materials 2, Electronic Gaming & Multimedia 2, Semiconductors 2, Specialty Business Services 2, Engineering & Construction 1
 - 업종 순위 상위: 1위 Comml Svcs-Leasing, 2위 Transportation-Airline, 3위 Food-Confectionery, 4위 Computer-Tech Services, 5위 Beverages-Non-Alcoholic, 6위 Wholesale-Electronics, 7위 Computer Sftwr-Security, 8위 Wholesale-Food, 9위 Comml Svcs-Outsourcing, 10위 Utility-Gas Distribution
@@ -29,7 +29,7 @@
 - 주의: 마지막 수축 거래량 50일 평균의 1.14배
 - 통과: 피봇 위치(+5% 이내) -2.0%
 - 주의: RS 라인 신고가 RS 92.0
-- 통과: 기관 10곳 이상 10곳, 2026-12-24 10곳에서 +0
+- 통과: 기관 10곳 이상 10곳, 2026-12-25 10곳에서 +0
 - 확인불가: 수급 
 - 탈락: 분기 EPS +25% -284.8%
 - 탈락: 매출 +25% 또는 가속 -2.5%
@@ -50,7 +50,7 @@
 - 통과: 마지막 수축 거래량 50일 평균의 0.66배
 - 통과: 피봇 위치(+5% 이내) -4.0%
 - 주의: RS 라인 신고가 RS 83.0
-- 통과: 기관 10곳 이상 32곳, 2026-12-24 32곳에서 +0
+- 통과: 기관 10곳 이상 32곳, 2026-12-25 32곳에서 +0
 - 확인불가: 수급 
 - 탈락: 분기 EPS +25% -5.8%
 - 탈락: 매출 +25% 또는 가속 5.7%
@@ -63,20 +63,20 @@
 ## 미국 (기준일 2026-12-24)
 
 - 시장: Uptrend Under Pressure, 분산일 6, 팔로스루 True, 노출 점수 50.6
-- 깔때기: 전체 10099 → 트렌드 248 → 셋업 82 → 실적 28, 3C·파워 플레이 추가 10
+- 깔때기: 전체 10099 → 트렌드 250 → 셋업 82 → 실적 28, 3C·파워 플레이 추가 12
 
 ### 시장 트렌드
 
 - 지수 추세 bullish, VIX 14.819999694824219
-- 2단계 종목 6.5%, 이평선 정배열 5.1%
-- 트렌드 통과 248개, 2026-12-24 245개에서 +3
-- 트렌드 통과 섹터: Healthcare 81, Technology 61, Communication Services 26, Industrials 25, Consumer Cyclical 18, Financial 15, Consumer Defensive 8, Real Estate 5
-- 트렌드 통과 업종: Medical-Biomed/Biotech 34, Computer Sftwr-Enterprse 14, Computer Sftwr-Security 11, Media-Diversified 10, Medical-Products 8, Computer-Tech Services 7, Retail-Restaurants 7, Comml Svcs-Outsourcing 7, Medical-Outpnt/Hm Care 5, Computer Sftwr-Database 5
-- 업종 순위 상위: 1위 Wholesale-Electronics, 2위 Leisure-Toys/Games/Hobby, 3위 Comml Svcs-Healthcare, 4위 Soap & Clng Preparatns, 5위 Transportation-Rail, 6위 Telecom Svcs-Integrated, 7위 Oil&Gas-Drilling, 8위 Computer-Networking, 9위 Steel-Producers, 10위 Retail-Major Disc Chains
+- 2단계 종목 6.6%, 이평선 정배열 5.2%
+- 트렌드 통과 250개, 2026-12-25 248개에서 +2
+- 트렌드 통과 섹터: Healthcare 82, Technology 61, Communication Services 26, Industrials 25, Consumer Cyclical 18, Financial 15, Consumer Defensive 8, Real Estate 6
+- 트렌드 통과 업종: Medical-Biomed/Biotech 35, Computer Sftwr-Enterprse 14, Computer Sftwr-Security 11, Media-Diversified 10, Medical-Products 8, Computer-Tech Services 7, Retail-Restaurants 7, Comml Svcs-Outsourcing 7, Finance-Property REIT 6, Medical-Outpnt/Hm Care 5
+- 업종 순위 상위: 1위 Wholesale-Electronics, 2위 Leisure-Toys/Games/Hobby, 3위 Soap & Clng Preparatns, 4위 Comml Svcs-Healthcare, 5위 Transportation-Rail, 6위 Telecom Svcs-Integrated, 7위 Oil&Gas-Drilling, 8위 Computer-Networking, 9위 Retail-Major Disc Chains, 10위 Comml Svcs-Leasing
 - RS 상위: Netskope Inc(NTSK) RS 99.0, Computer Sftwr-Security, Sol-Gel Technologies Ltd(SLGL) RS 99.0, Medical-Biomed/Biotech, SentinelOne Inc(S) RS 99.0, Computer Sftwr-Security, Magnite Inc(MGNI) RS 98.0, Computer Sftwr-Enterprse, Navan Inc(NAVN) RS 98.0, Computer Sftwr-Enterprse, Hinge Health Inc(HNGE) RS 98.0, Computer Sftwr-Medical, Palo Alto Networks Inc(PANW) RS 98.0, Computer Sftwr-Security, A10 Networks Inc(ATEN) RS 98.0, Computer Sftwr-Enterprse, PubMatic Inc(PUBM) RS 98.0, Comml Svcs-Advertising, Lindblad Expeditions Holdings Inc(LIND) RS 98.0, Leisure-Services
 
 - 탈락 0개 종목: Argen X SE ADR, Silence Therapeutics Plc ADR, Braze Inc
-- 3C·파워 플레이로 추가된 종목: Silence Therapeutics Plc ADR, Braze Inc, Airbnb Inc, Amylyx Pharmaceuticals Inc, UFP Technologies Inc, Genmab ADR, Huron Consulting Group Inc, Baxter International Inc, Humana Inc, Biglari Holdings Inc
+- 3C·파워 플레이로 추가된 종목: Silence Therapeutics Plc ADR, Braze Inc, Neurocrine Biosciences Inc, Airbnb Inc, Amylyx Pharmaceuticals Inc, UFP Technologies Inc, Genmab ADR, Huron Consulting Group Inc, Baxter International Inc, Humana Inc, Cousins Properties Inc, Biglari Holdings Inc
 
 ### Argen X SE ADR (ARGX) 탈락 0 / 주의 4 / 확인불가 2 / 통과 14
 피봇 1206.14501953125, 현재가 1157.28, 패턴 cup_with_handle, RS 95.0, 업종 Biotechnology, 일봉 기준일 2026-12-24, 다음 실적 2027-02-25, 기관 45.4%, 주식 수 변화 1.8%
@@ -86,7 +86,7 @@
 - 통과: 베이스 횟수(근사) 0번째
 - 통과: 베이스 전 상승 30% 77.1%
 - 통과: 조정장 방어 시장 조정에도 버팀
-- 주의: 업종 순위 164위
+- 주의: 업종 순위 169위
 - 통과: 베이스 길이 13.0주 (cup_with_handle)
 - 주의: 변동성 수축 [8.2]
 - 통과: 마지막 수축 거래량 50일 평균의 0.97배
@@ -94,7 +94,7 @@
 - 통과: 컵 깊이·길이 26.5691%, 13.0주
 - 통과: 피봇 위치(+5% 이내) -4.1%
 - 주의: RS 라인 신고가 RS 95.0
-- 통과: 기관 10곳 이상 779곳, 2026-12-24 778곳에서 +1
+- 통과: 기관 10곳 이상 779곳, 2026-12-25 779곳에서 +0
 - 통과: 분기 EPS +25% 50.6%
 - 통과: 매출 +25% 또는 가속 52.7%
 - 확인불가: ROE 17% None%
@@ -112,11 +112,11 @@
 - 통과: 200일선 상승 기간 178거래일
 - 통과: 베이스 횟수(근사) 2번째
 - 통과: 베이스 전 상승 30% 381.0%
-- 주의: 업종 순위 164위
+- 주의: 업종 순위 169위
 - 통과: 패턴 power_play 8주 내 +133%, 조정 2%, 21일 횡보, 최근 폭 0.5%
 - 통과: 피봇 위치(+5% 이내) -0.1%
 - 주의: RS 라인 신고가 RS 95.0
-- 통과: 기관 10곳 이상 124곳, 2026-12-24 124곳에서 +0
+- 통과: 기관 10곳 이상 124곳, 2026-12-25 124곳에서 +0
 - 확인불가: 분기 EPS +25% 
 - 주의: 매출 +25% 또는 가속 -100.0%
 - 주의: ROE 17% -35.6%
@@ -134,11 +134,11 @@
 - 주의: 200일선 상승 기간 46거래일
 - 통과: 베이스 횟수(근사) 0번째
 - 통과: 베이스 전 상승 30% 95.8%
-- 주의: 업종 순위 86위
+- 주의: 업종 순위 80위
 - 통과: 패턴 power_play 8주 내 +110%, 조정 1%, 29일 횡보, 최근 폭 1.0%
 - 통과: 피봇 위치(+5% 이내) -0.2%
 - 주의: RS 라인 신고가 RS 94.0
-- 통과: 기관 10곳 이상 389곳, 2026-12-24 389곳에서 +0
+- 통과: 기관 10곳 이상 389곳, 2026-12-25 389곳에서 +0
 - 확인불가: 분기 EPS +25% 
 - 주의: 매출 +25% 또는 가속 24.0%
 - 주의: ROE 17% -16.9%
@@ -156,7 +156,7 @@
 - 주의: 200일선 상승 기간 56거래일
 - 주의: 베이스 횟수(근사) 3번째
 - 통과: 베이스 전 상승 30% 215.4%
-- 통과: 업종 순위 26위
+- 통과: 업종 순위 24위
 - 통과: 베이스 길이 26.0주 (cup_with_handle)
 - 주의: 변동성 수축 [10.4]
 - 통과: 마지막 수축 거래량 50일 평균의 0.8배
@@ -164,7 +164,7 @@
 - 통과: 컵 깊이·길이 29.8884%, 26.0주
 - 통과: 피봇 위치(+5% 이내) -1.2%
 - 주의: RS 라인 신고가 RS 96.0
-- 통과: 기관 10곳 이상 366곳, 2026-12-24 366곳에서 +0
+- 통과: 기관 10곳 이상 366곳, 2026-12-25 366곳에서 +0
 - 통과: 분기 EPS +25% 70.0%
 - 통과: 매출 +25% 또는 가속 25.5%
 - 확인불가: ROE 17% None%
@@ -175,6 +175,29 @@
 - 재료 후보: 뉴스: Bahia Metals Corp. (CSE:BMT) Appoints Jürgen Uhlmann to Board of Directors
 - 재료 후보: 뉴스: Appian Forecasts 20% Revenue Growth as AI Demand Accelerates Cloud Business
 
+### Neurocrine Biosciences Inc (NBIX) 탈락 2 / 주의 3 / 확인불가 0 / 통과 11
+피봇 166.36000061035156, 현재가 164.42, 패턴 3c, RS 80.0, 업종 Drug Manufacturers - Specialty & Generic, 일봉 기준일 2026-12-24, 다음 실적 2027-02-11, 기관 104.4%, 주식 수 변화 0.7%
+매수 상한(피봇 +5%) 174.68, 손절 참고(피봇 -7.5%) 153.88
+- 통과: 트렌드 템플릿(일봉 재계산) 고점 -11.7%, 저점 +34.6%
+- 주의: 200일선 상승 기간 45거래일
+- 통과: 베이스 횟수(근사) 2번째
+- 통과: 베이스 전 상승 30% 121.0%
+- 주의: 업종 순위 169위
+- 통과: 패턴 3c 앞선 상승 +52%, 조정 29%, 컵 위치 0.60, 최근 폭 4.8%
+- 통과: 마지막 수축 거래량 50일 평균의 0.84배
+- 통과: 피봇 위치(+5% 이내) -1.2%
+- 주의: RS 라인 신고가 RS 80.0
+- 통과: 기관 10곳 이상 1143곳, 증감은 다음 실행부터
+- 탈락: 분기 EPS +25% -3.9%
+- 통과: 매출 +25% 또는 가속 41.2%
+- 통과: ROE 17% 20.4%
+- 통과: 세전이익률 18% 24.7%
+- 통과: 연 EPS 3년 성장 [2.47, 3.29, 4.67]
+- 탈락: Code 33 이익 [2405.1, 34.3, -1.4] 매출 [42.2, 39.5, 41.2] 이익률 [24.3, 15.1, 18.4]
+- 재료 후보: 뉴스: NBIX or SDZNY: Which Is the Better Value Stock Right Now?
+- 재료 후보: 뉴스: Eton Raises 2026 Outlook as Hemangeol Sales Lift Profit Potential
+- 재료 후보: 뉴스: Should You Buy ETON as Rare Disease Growth Meets a Premium Price?
+
 ### BeOne Medicines Ltd ADR (ONC) 탈락 2 / 주의 7 / 확인불가 0 / 통과 11
 피봇 451.4200134277344, 현재가 452.53, 패턴 cup_with_handle, RS 95.0, 업종 Biotechnology, 일봉 기준일 2026-12-24, 다음 실적 2027-02-25, 기관 34.9%, 주식 수 변화 4.1%
 매수 상한(피봇 +5%) 473.99, 손절 참고(피봇 -7.5%) 417.56
@@ -182,7 +205,7 @@
 - 주의: 200일선 상승 기간 72거래일
 - 통과: 베이스 횟수(근사) 1번째
 - 통과: 베이스 전 상승 30% 52.9%
-- 주의: 업종 순위 164위
+- 주의: 업종 순위 169위
 - 주의: 베이스 길이 41.0주 (cup_with_handle)
 - 주의: 변동성 수축 [5.5]
 - 주의: 마지막 수축 거래량 50일 평균의 1.24배
@@ -191,7 +214,7 @@
 - 통과: 피봇 위치(+5% 이내) 0.2%
 - 주의: 돌파일 거래량 +50% 0.32배
 - 주의: RS 라인 신고가 RS 95.0
-- 통과: 기관 10곳 이상 445곳, 2026-12-04 438곳에서 +7
+- 통과: 기관 10곳 이상 445곳, 2026-12-25 445곳에서 +0
 - 통과: 분기 EPS +25% 212.5%
 - 통과: 매출 +25% 또는 가속 33.8%
 - 통과: ROE 17% 18.4%
@@ -209,12 +232,12 @@
 - 통과: 200일선 상승 기간 152거래일
 - 주의: 베이스 횟수(근사) 3번째
 - 통과: 베이스 전 상승 30% 98.1%
-- 주의: 업종 순위 64위
+- 주의: 업종 순위 59위
 - 통과: 패턴 3c 앞선 상승 +71%, 조정 16%, 컵 위치 0.58, 최근 폭 5.1%
 - 주의: 마지막 수축 거래량 50일 평균의 1.08배
 - 통과: 피봇 위치(+5% 이내) -1.6%
 - 주의: RS 라인 신고가 RS 92.0
-- 통과: 기관 10곳 이상 2013곳, 2026-12-16 2011곳에서 +2
+- 통과: 기관 10곳 이상 2013곳, 2026-12-25 2013곳에서 +0
 - 통과: 분기 EPS +25% 43.0%
 - 탈락: 매출 +25% 또는 가속 18.9%
 - 통과: ROE 17% 35.8%
@@ -232,7 +255,7 @@
 - 통과: 200일선 상승 기간 297거래일
 - 주의: 베이스 횟수(근사) 3번째
 - 통과: 베이스 전 상승 30% 57.6%
-- 주의: 업종 순위 164위
+- 주의: 업종 순위 169위
 - 통과: 베이스 길이 25.0주 (cup_with_handle)
 - 주의: 변동성 수축 [6.0]
 - 통과: 마지막 수축 거래량 50일 평균의 0.91배
@@ -240,7 +263,7 @@
 - 통과: 컵 깊이·길이 18.0863%, 25.0주
 - 통과: 피봇 위치(+5% 이내) -2.3%
 - 주의: RS 라인 신고가 RS 89.0
-- 통과: 기관 10곳 이상 4184곳, 2026-12-24 4184곳에서 +0
+- 통과: 기관 10곳 이상 4184곳, 2026-12-25 4184곳에서 +0
 - 주의: 분기 EPS +25% 19.4%
 - 탈락: 매출 +25% 또는 가속 8.5%
 - 통과: ROE 17% 78.4%
@@ -252,21 +275,21 @@
 - 재료 후보: 뉴스: How Many Shares of Merck, Gilead Sciences or Amgen Pay $1,000 a Month in Dividends?
 
 ### Healthequity Inc (HQY) 탈락 3 / 주의 5 / 확인불가 0 / 통과 11
-피봇 104.87999725341797, 현재가 103.31, 패턴 cup_with_handle, RS 88.0, 업종 Health Information Services, 일봉 기준일 2026-12-24, 다음 실적 2027-03-16, 기관 111.9%, 주식 수 변화 -1.8%
+피봇 104.87999725341797, 현재가 103.31, 패턴 cup_with_handle, RS 89.0, 업종 Health Information Services, 일봉 기준일 2026-12-24, 다음 실적 2027-03-16, 기관 111.9%, 주식 수 변화 -1.8%
 매수 상한(피봇 +5%) 110.12, 손절 참고(피봇 -7.5%) 97.01
 - 통과: 트렌드 템플릿(일봉 재계산) 고점 -6.3%, 저점 +42.0%
 - 주의: 200일선 상승 기간 47거래일
 - 통과: 베이스 횟수(근사) 1번째
 - 통과: 베이스 전 상승 30% 41.6%
-- 통과: 업종 순위 31위
+- 통과: 업종 순위 30위
 - 주의: 베이스 길이 61.0주 (cup_with_handle)
 - 주의: 변동성 수축 [17.0]
 - 주의: 마지막 수축 거래량 50일 평균의 1.01배
 - 통과: 핸들 위치(상단 절반, 15% 이내) 위치 0.5, 깊이 12.8%
 - 통과: 컵 깊이·길이 26.1844%, 61.0주
 - 통과: 피봇 위치(+5% 이내) -1.5%
-- 주의: RS 라인 신고가 RS 88.0
-- 통과: 기관 10곳 이상 706곳, 2026-11-18 699곳에서 +7
+- 주의: RS 라인 신고가 RS 89.0
+- 통과: 기관 10곳 이상 706곳, 2026-12-25 706곳에서 +0
 - 통과: 분기 EPS +25% 45.8%
 - 탈락: 매출 +25% 또는 가속 8.7%
 - 탈락: ROE 17% 12.5%
@@ -284,7 +307,7 @@
 - 주의: 200일선 상승 기간 41거래일
 - 통과: 베이스 횟수(근사) 0번째
 - 통과: 베이스 전 상승 30% 59.9%
-- 주의: 업종 순위 75위
+- 주의: 업종 순위 136위
 - 통과: 베이스 길이 14.0주 (cup_with_handle)
 - 주의: 변동성 수축 [12.1]
 - 주의: 마지막 수축 거래량 50일 평균의 1.01배
@@ -292,42 +315,42 @@
 - 통과: 컵 깊이·길이 18.3594%, 14.0주
 - 통과: 피봇 위치(+5% 이내) -2.6%
 - 주의: RS 라인 신고가 RS 89.0
-- 통과: 기관 10곳 이상 1890곳, 2026-12-24 1890곳에서 +0
+- 통과: 기관 10곳 이상 1890곳, 2026-12-25 1890곳에서 +0
 - 탈락: 분기 EPS +25% -24.4%
 - 탈락: 매출 +25% 또는 가속 16.3%
 - 통과: ROE 17% 35.8%
 - 탈락: 세전이익률 18% 12.9%
 - 통과: 연 EPS 3년 성장 [-2.73, 5.5, 10.51]
 - 확인불가: Code 33 분기 5개
+- 재료 후보: 뉴스: Spotify and YouTube have a Jan. 1 problem
+- 재료 후보: 뉴스: Spotify Cuts 5% of Staff, Citing the “Biggest Shift Since Piracy.” The Stock Is Up 6.6% in 2026
 - 재료 후보: 뉴스: Spotify (SPOT) Exceeds Market Returns: Some Facts to Consider
-- 재료 후보: 뉴스: What Is Drawing Fresh Attention To Spotify Technology (SPOT)?
-- 재료 후보: 뉴스: Will Italy VAT Bill Change Spotify Stock Narrative
 
 ### Nasdaq Inc (NDAQ) 탈락 3 / 주의 6 / 확인불가 1 / 통과 9
-피봇 115.165, 현재가 115.11, 패턴 cup_with_handle, RS 93.0, 업종 Financial Data & Stock Exchanges, 일봉 기준일 2026-12-24, 다음 실적 2027-01-28, 기관 87.6%, 주식 수 변화 -0.9%
+피봇 115.165, 현재가 115.11, 패턴 cup_with_handle, RS 94.0, 업종 Financial Data & Stock Exchanges, 일봉 기준일 2026-12-24, 다음 실적 2027-01-28, 기관 87.6%, 주식 수 변화 -0.9%
 매수 상한(피봇 +5%) 120.92, 손절 참고(피봇 -7.5%) 106.53
 - 통과: 트렌드 템플릿(일봉 재계산) 고점 -2.4%, 저점 +51.3%
 - 주의: 200일선 상승 기간 44거래일
 - 통과: 베이스 횟수(근사) 0번째
 - 통과: 베이스 전 상승 30% 54.9%
-- 주의: 업종 순위 99위
+- 주의: 업종 순위 94위
 - 주의: 베이스 길이 32.0주 (cup_with_handle)
 - 주의: 변동성 수축 [8.5]
 - 주의: 마지막 수축 거래량 50일 평균의 1.06배
 - 확인불가: 핸들 위치(상단 절반, 15% 이내) 핸들 구간을 못 찾음
 - 통과: 컵 깊이·길이 17.7324%, 32.0주
 - 통과: 피봇 위치(+5% 이내) -0.0%
-- 주의: RS 라인 신고가 RS 93.0
-- 통과: 기관 10곳 이상 1621곳, 2026-12-24 1620곳에서 +1
+- 주의: RS 라인 신고가 RS 94.0
+- 통과: 기관 10곳 이상 1621곳, 2026-12-25 1621곳에서 +0
 - 통과: 분기 EPS +25% 31.5%
 - 탈락: 매출 +25% 또는 가속 20.9%
 - 통과: ROE 17% 17.3%
 - 통과: 세전이익률 18% 26.0%
 - 탈락: 연 EPS 3년 성장 [2.08, 1.93, 3.09]
 - 탈락: Code 33 이익 [31.4, 12.2, 27.7] 매출 [2.0, 20.5, 20.9] 이익률 [24.3, 20.0, 22.6]
+- 재료 후보: 뉴스: 3 Stocks Benefiting From Higher Treasury Yields Through Market Infrastructure
+- 재료 후보: 뉴스: Nasdaq Stock Is Outperforming Its Namesake Index—and Its Dividend Keeps Growing
 - 재료 후보: 뉴스: Intercontinental Exchange Bets $5.9 Billion on the Future of Bond Trading
-- 재료 후보: 뉴스: Anthropic Slides as AI Lab Joins Nasdaq 100, Tigress Evaluates Growth Against Expected Volatility
-- 재료 후보: 뉴스: Put Away the Red Flags, Grab the Red Hats: A Santa Rally Is Suddenly in Sight
 
 ### Amplitude Inc (AMPL) 탈락 3 / 주의 3 / 확인불가 2 / 통과 11
 피봇 19.639999389648438, 현재가 19.17, 패턴 cup_with_handle, RS 97.0, 업종 Software - Application, 일봉 기준일 2026-12-24, 다음 실적 2027-02-17, 기관 84.7%, 주식 수 변화 3.8%
@@ -336,7 +359,7 @@
 - 통과: 200일선 상승 기간 98거래일
 - 통과: 베이스 횟수(근사) 2번째
 - 통과: 베이스 전 상승 30% 242.7%
-- 주의: 업종 순위 86위
+- 주의: 업종 순위 80위
 - 주의: 베이스 길이 40.0주 (cup_with_handle)
 - 통과: 변동성 수축 [13.2, 4.1]
 - 통과: 마지막 수축 거래량 50일 평균의 0.99배
@@ -344,7 +367,7 @@
 - 통과: 컵 깊이·길이 31.5528%, 40.0주
 - 통과: 피봇 위치(+5% 이내) -2.4%
 - 주의: RS 라인 신고가 RS 97.0
-- 통과: 기관 10곳 이상 312곳, 증감은 다음 실행부터
+- 통과: 기관 10곳 이상 312곳, 2026-12-25 312곳에서 +0
 - 확인불가: 분기 EPS +25% 
 - 탈락: 매출 +25% 또는 가속 24.9%
 - 탈락: ROE 17% -51.3%
@@ -362,12 +385,12 @@
 - 통과: 200일선 상승 기간 297거래일
 - 통과: 베이스 횟수(근사) 2번째
 - 통과: 베이스 전 상승 30% 279.9%
-- 주의: 업종 순위 164위
+- 주의: 업종 순위 169위
 - 통과: 패턴 3c 앞선 상승 +280%, 조정 38%, 컵 위치 0.47, 최근 폭 8.8%
 - 주의: 마지막 수축 거래량 50일 평균의 1.0배
 - 통과: 피봇 위치(+5% 이내) -6.4%
 - 주의: RS 라인 신고가 RS 95.0
-- 통과: 기관 10곳 이상 323곳, 2026-12-16 322곳에서 +1
+- 통과: 기관 10곳 이상 323곳, 2026-12-25 323곳에서 +0
 - 확인불가: 분기 EPS +25% 
 - 확인불가: 매출 +25% 또는 가속 
 - 탈락: ROE 17% -30.1%
@@ -385,7 +408,7 @@
 - 통과: 200일선 상승 기간 297거래일
 - 탈락: 베이스 횟수(근사) 9번째
 - 통과: 베이스 전 상승 30% 168.4%
-- 주의: 업종 순위 164위
+- 주의: 업종 순위 169위
 - 통과: 베이스 길이 11.0주 (cup_with_handle)
 - 통과: 변동성 수축 [12.0, 3.8]
 - 통과: 마지막 수축 거래량 50일 평균의 0.65배
@@ -393,16 +416,39 @@
 - 통과: 컵 깊이·길이 22.9992%, 11.0주
 - 통과: 피봇 위치(+5% 이내) -5.3%
 - 주의: RS 라인 신고가 RS 96.0
-- 통과: 기관 10곳 이상 446곳, 증감은 다음 실행부터
+- 통과: 기관 10곳 이상 446곳, 2026-12-25 446곳에서 +0
 - 통과: 분기 EPS +25% 143.5%
 - 통과: 매출 +25% 또는 가속 58.1%
 - 통과: ROE 17% 17.6%
 - 탈락: 세전이익률 18% 13.1%
 - 탈락: 연 EPS 3년 성장 [0.2, -0.6, 0.75]
 - 탈락: Code 33 이익 [164.6, 42.6, 156.8] 매출 [55.5, 55.4, 58.1] 이익률 [10.5, 10.4, 16.6]
+- 재료 후보: 뉴스: Is Kiniksa Pharmaceuticals International (KNSA) Already Overvalued On Earnings?
 - 재료 후보: 뉴스: Kiniksa licenses AC Immune’s NLRP3 inflammasome portfolio in $818m deal
 - 재료 후보: 뉴스: KNSA Stock Declines Despite Pipeline Expansion Deal With AC Immune
-- 재료 후보: 뉴스: AC Immune stock jumps on $818M Kiniksa licensing deal
+
+### UFP Technologies Inc (UFPT) 탈락 4 / 주의 2 / 확인불가 0 / 통과 10
+피봇 334.739990234375, 현재가 322.24, 패턴 3c, RS 90.0, 업종 Medical Devices, 일봉 기준일 2026-12-24, 다음 실적 2027-02-23, 기관 116.9%, 주식 수 변화 0.5%
+매수 상한(피봇 +5%) 351.48, 손절 참고(피봇 -7.5%) 309.63
+- 통과: 트렌드 템플릿(일봉 재계산) 고점 -5.8%, 저점 +85.3%
+- 통과: 200일선 상승 기간 140거래일
+- 탈락: 베이스 횟수(근사) 5번째
+- 통과: 베이스 전 상승 30% 87.1%
+- 주의: 업종 순위 76위
+- 통과: 패턴 3c 앞선 상승 +97%, 조정 16%, 컵 위치 0.64, 최근 폭 6.7%
+- 통과: 마지막 수축 거래량 50일 평균의 0.77배
+- 통과: 피봇 위치(+5% 이내) -3.7%
+- 주의: RS 라인 신고가 RS 90.0
+- 통과: 기관 10곳 이상 435곳, 2026-12-25 435곳에서 +0
+- 통과: 분기 EPS +25% 25.1%
+- 탈락: 매출 +25% 또는 가속 11.6%
+- 통과: ROE 17% 17.2%
+- 탈락: 세전이익률 18% 13.7%
+- 통과: 연 EPS 3년 성장 [5.83, 7.58, 8.75]
+- 탈락: Code 33 이익 [1.8, 21.4, 25.8] 매출 [4.1, 15.1, 11.6] 이익률 [11.3, 12.0, 12.0]
+- 재료 후보: 뉴스: UFP Technologies replaces debt package with $650m credit facility
+- 재료 후보: 뉴스: UFP Technologies (UFPT) Rallies on Strong Quarterly Results, Organic Growth, and Margin Expansion
+- 재료 후보: 뉴스: UFP Technologies (UFPT) Stock May Look Fully Priced On Current Earnings
 
 ### BrightSpring Health Services Inc (BTSG) 탈락 4 / 주의 3 / 확인불가 0 / 통과 12
 피봇 69.80999755859375, 현재가 69.23, 패턴 cup_with_handle, RS 91.0, 업종 Health Information Services, 일봉 기준일 2026-12-24, 다음 실적 2027-02-26, 기관 110.0%, 주식 수 변화 10.3%
@@ -419,7 +465,7 @@
 - 주의: 컵 깊이·길이 11.5935%, 9.0주
 - 통과: 피봇 위치(+5% 이내) -0.8%
 - 주의: RS 라인 신고가 RS 91.0
-- 통과: 기관 10곳 이상 636곳, 2026-12-11 634곳에서 +2
+- 통과: 기관 10곳 이상 636곳, 2026-12-25 636곳에서 +0
 - 통과: 분기 EPS +25% 73.1%
 - 통과: 매출 +25% 또는 가속 26.4%
 - 탈락: ROE 17% 15.5%
@@ -429,30 +475,6 @@
 - 재료 후보: 뉴스: BrightSpring vs. Option Care: Which Home Care Stock Is a Better Buy?
 - 재료 후보: 뉴스: Bull of the Day: BrightSpring Health Services, Inc. (BTSG)
 - 재료 후보: 뉴스: The Zacks Analyst Blog Highlights Assurant, BrightSpring, United Rentals, Nucor and Humana
-
-### UFP Technologies Inc (UFPT) 탈락 4 / 주의 3 / 확인불가 0 / 통과 10
-피봇 334.739990234375, 현재가 322.24, 패턴 3c, RS 90.0, 업종 Medical Devices, 일봉 기준일 2026-12-24, 다음 실적 2027-02-23, 기관 116.9%, 주식 수 변화 0.5%
-매수 상한(피봇 +5%) 351.48, 손절 참고(피봇 -7.5%) 309.63
-- 통과: 트렌드 템플릿(일봉 재계산) 고점 -5.8%, 저점 +85.3%
-- 통과: 200일선 상승 기간 140거래일
-- 탈락: 베이스 횟수(근사) 5번째
-- 통과: 베이스 전 상승 30% 87.1%
-- 주의: 업종 순위 78위
-- 통과: 패턴 3c 앞선 상승 +97%, 조정 16%, 컵 위치 0.64, 최근 폭 6.7%
-- 통과: 마지막 수축 거래량 50일 평균의 0.77배
-- 통과: 피봇 위치(+5% 이내) -3.7%
-- 주의: RS 라인 신고가 RS 90.0
-- 통과: 기관 10곳 이상 435곳, 2026-12-16 436곳에서 -1
-- 주의: 기관 수 증가 -1곳
-- 통과: 분기 EPS +25% 25.1%
-- 탈락: 매출 +25% 또는 가속 11.6%
-- 통과: ROE 17% 17.2%
-- 탈락: 세전이익률 18% 13.7%
-- 통과: 연 EPS 3년 성장 [5.83, 7.58, 8.75]
-- 탈락: Code 33 이익 [1.8, 21.4, 25.8] 매출 [4.1, 15.1, 11.6] 이익률 [11.3, 12.0, 12.0]
-- 재료 후보: 뉴스: UFP Technologies replaces debt package with $650m credit facility
-- 재료 후보: 뉴스: UFP Technologies (UFPT) Rallies on Strong Quarterly Results, Organic Growth, and Margin Expansion
-- 재료 후보: 뉴스: UFP Technologies (UFPT) Stock May Look Fully Priced On Current Earnings
 
 ### Concentra Group Holdings Parent Inc (CON) 탈락 4 / 주의 4 / 확인불가 0 / 통과 12
 피봇 43.79999923706055, 현재가 45.61, 패턴 cup_with_handle, RS 96.0, 업종 Medical Care Facilities, 일봉 기준일 2026-12-24, 다음 실적 2027-02-25, 기관 92.5%, 주식 수 변화 0.4%
@@ -470,7 +492,7 @@
 - 통과: 피봇 위치(+5% 이내) 4.1%
 - 주의: 돌파일 거래량 +50% 0.2배
 - 주의: RS 라인 신고가 RS 96.0
-- 통과: 기관 10곳 이상 470곳, 2026-12-24 470곳에서 +0
+- 통과: 기관 10곳 이상 470곳, 2026-12-25 470곳에서 +0
 - 통과: 분기 EPS +25% 36.8%
 - 탈락: 매출 +25% 또는 가속 8.6%
 - 통과: ROE 17% 47.2%
@@ -481,32 +503,6 @@
 - 재료 후보: 뉴스: Concentra Group Holdings Parent, Inc. (CON) Hits Fresh High: Is There Still Room to Run?
 - 재료 후보: 뉴스: Did New Idaho Clinic Just Shift Concentra Group Holdings Parent's (CON) Investment Narrative?
 
-### US Foods Holding Corp (USFD) 탈락 4 / 주의 4 / 확인불가 0 / 통과 11
-피봇 115.53500366210938, 현재가 110.09, 패턴 cup_with_handle, RS 86.0, 업종 Food Distribution, 일봉 기준일 2026-12-24, 다음 실적 2027-02-11, 기관 113.2%, 주식 수 변화 -4.3%
-매수 상한(피봇 +5%) 121.31, 손절 참고(피봇 -7.5%) 106.87
-- 통과: 트렌드 템플릿(일봉 재계산) 고점 -5.0%, 저점 +48.5%
-- 통과: 200일선 상승 기간 147거래일
-- 통과: 베이스 횟수(근사) 2번째
-- 통과: 베이스 전 상승 30% 65.8%
-- 통과: 업종 순위 32위
-- 주의: 베이스 길이 47.0주 (cup_with_handle)
-- 주의: 변동성 수축 [8.4]
-- 통과: 마지막 수축 거래량 50일 평균의 0.87배
-- 통과: 핸들 위치(상단 절반, 15% 이내) 위치 0.75, 깊이 8.2%
-- 주의: 컵 깊이·길이 12.9988%, 47.0주
-- 통과: 피봇 위치(+5% 이내) -4.7%
-- 주의: RS 라인 신고가 RS 86.0
-- 통과: 기관 10곳 이상 927곳, 2026-12-24 927곳에서 +0
-- 통과: 분기 EPS +25% 49.3%
-- 탈락: 매출 +25% 또는 가속 2.1%
-- 통과: ROE 17% 18.0%
-- 탈락: 세전이익률 18% 2.3%
-- 탈락: 연 EPS 3년 성장 [2.02, 2.02, 2.94]
-- 탈락: Code 33 이익 [0.9, 22.8, 42.5] 매출 [2.8, 4.5, 2.1] 이익률 [1.2, 2.6, 2.1]
-- 재료 후보: 뉴스: Can PFGC's Jersey Mike's Rollout Revive Second-Half Chain Growth?
-- 재료 후보: 뉴스: Should You Buy PFGC as Margin Gains Meet a Richer Sales Valuation?
-- 재료 후보: 뉴스: PFGC Gains 23% in 3 Months: Can Improving Margins Extend the Rally?
-
 ### Aercap Holdings NV (AER) 탈락 4 / 주의 5 / 확인불가 0 / 통과 11
 피봇 175.91000366210938, 현재가 176.88, 패턴 cup_with_handle, RS 90.0, 업종 Rental & Leasing Services, 일봉 기준일 2026-12-24, 다음 실적 2027-02-05, 기관 97.6%, 주식 수 변화 -12.9%
 매수 상한(피봇 +5%) 184.71, 손절 참고(피봇 -7.5%) 162.72
@@ -514,7 +510,7 @@
 - 통과: 200일선 상승 기간 297거래일
 - 통과: 베이스 횟수(근사) 1번째
 - 통과: 베이스 전 상승 30% 42.6%
-- 통과: 업종 순위 11위
+- 통과: 업종 순위 10위
 - 주의: 베이스 길이 30.0주 (cup_with_handle)
 - 통과: 변동성 수축 [11.0, 7.9]
 - 주의: 마지막 수축 거래량 50일 평균의 1.5배
@@ -523,7 +519,7 @@
 - 통과: 피봇 위치(+5% 이내) 0.6%
 - 주의: 돌파일 거래량 +50% 0.25배
 - 주의: RS 라인 신고가 RS 90.0
-- 통과: 기관 10곳 이상 1048곳, 2026-12-24 1048곳에서 +0
+- 통과: 기관 10곳 이상 1048곳, 2026-12-25 1048곳에서 +0
 - 탈락: 분기 EPS +25% -11.6%
 - 탈락: 매출 +25% 또는 가속 3.8%
 - 통과: ROE 17% 17.0%
@@ -534,19 +530,45 @@
 - 재료 후보: 뉴스: Is Aercap (AER) Stock Outpacing Its Transportation Peers This Year?
 - 재료 후보: 뉴스: Canadian Pacific Holiday Train Raises Nearly $2M Across Canada and U.S.
 
+### US Foods Holding Corp (USFD) 탈락 4 / 주의 5 / 확인불가 0 / 통과 10
+피봇 115.53500366210938, 현재가 110.09, 패턴 cup_with_handle, RS 86.0, 업종 Food Distribution, 일봉 기준일 2026-12-24, 다음 실적 2027-02-11, 기관 113.2%, 주식 수 변화 -4.3%
+매수 상한(피봇 +5%) 121.31, 손절 참고(피봇 -7.5%) 106.87
+- 통과: 트렌드 템플릿(일봉 재계산) 고점 -5.0%, 저점 +48.5%
+- 통과: 200일선 상승 기간 147거래일
+- 통과: 베이스 횟수(근사) 2번째
+- 통과: 베이스 전 상승 30% 65.8%
+- 주의: 업종 순위 45위
+- 주의: 베이스 길이 47.0주 (cup_with_handle)
+- 주의: 변동성 수축 [8.4]
+- 통과: 마지막 수축 거래량 50일 평균의 0.87배
+- 통과: 핸들 위치(상단 절반, 15% 이내) 위치 0.75, 깊이 8.2%
+- 주의: 컵 깊이·길이 12.9988%, 47.0주
+- 통과: 피봇 위치(+5% 이내) -4.7%
+- 주의: RS 라인 신고가 RS 86.0
+- 통과: 기관 10곳 이상 927곳, 2026-12-25 927곳에서 +0
+- 통과: 분기 EPS +25% 49.3%
+- 탈락: 매출 +25% 또는 가속 2.1%
+- 통과: ROE 17% 18.0%
+- 탈락: 세전이익률 18% 2.3%
+- 탈락: 연 EPS 3년 성장 [2.02, 2.02, 2.94]
+- 탈락: Code 33 이익 [0.9, 22.8, 42.5] 매출 [2.8, 4.5, 2.1] 이익률 [1.2, 2.6, 2.1]
+- 재료 후보: 뉴스: Can PFGC's Jersey Mike's Rollout Revive Second-Half Chain Growth?
+- 재료 후보: 뉴스: Should You Buy PFGC as Margin Gains Meet a Richer Sales Valuation?
+- 재료 후보: 뉴스: PFGC Gains 23% in 3 Months: Can Improving Margins Extend the Rally?
+
 ### Genmab ADR (GMAB) 탈락 4 / 주의 2 / 확인불가 1 / 통과 9
-피봇 53.334999084472656, 현재가 53.05, 패턴 3c, RS 91.0, 업종 Biotechnology, 일봉 기준일 2026-12-24, 다음 실적 2027-02-10, 기관 22.5%, 주식 수 변화 -3.1%
+피봇 53.334999084472656, 현재가 53.05, 패턴 3c, RS 92.0, 업종 Biotechnology, 일봉 기준일 2026-12-24, 다음 실적 2027-02-10, 기관 22.5%, 주식 수 변화 -3.1%
 매수 상한(피봇 +5%) 56.0, 손절 참고(피봇 -7.5%) 49.33
 - 통과: 트렌드 템플릿(일봉 재계산) 고점 -13.2%, 저점 +124.6%
 - 통과: 200일선 상승 기간 95거래일
 - 통과: 베이스 횟수(근사) 2번째
 - 통과: 베이스 전 상승 30% 145.0%
-- 주의: 업종 순위 164위
+- 주의: 업종 순위 169위
 - 통과: 패턴 3c 앞선 상승 +159%, 조정 17%, 컵 위치 0.22, 최근 폭 3.5%
 - 통과: 마지막 수축 거래량 50일 평균의 0.61배
 - 통과: 피봇 위치(+5% 이내) -0.5%
-- 주의: RS 라인 신고가 RS 91.0
-- 통과: 기관 10곳 이상 441곳, 증감은 다음 실행부터
+- 주의: RS 라인 신고가 RS 92.0
+- 통과: 기관 10곳 이상 441곳, 2026-12-25 441곳에서 +0
 - 탈락: 분기 EPS +25% -14.7%
 - 탈락: 매출 +25% 또는 가속 16.1%
 - 탈락: ROE 17% 12.1%
@@ -564,7 +586,7 @@
 - 통과: 200일선 상승 기간 112거래일
 - 통과: 베이스 횟수(근사) 2번째
 - 통과: 베이스 전 상승 30% 132.6%
-- 주의: 업종 순위 86위
+- 주의: 업종 순위 80위
 - 통과: 베이스 길이 8.0주 (cup_with_handle)
 - 통과: 변동성 수축 [11.5, 6.3]
 - 주의: 마지막 수축 거래량 50일 평균의 1.14배
@@ -572,7 +594,7 @@
 - 통과: 컵 깊이·길이 31.4123%, 8.0주
 - 통과: 피봇 위치(+5% 이내) -2.6%
 - 주의: RS 라인 신고가 RS 94.0
-- 통과: 기관 10곳 이상 508곳, 증감은 다음 실행부터
+- 통과: 기관 10곳 이상 508곳, 2026-12-25 508곳에서 +0
 - 확인불가: 분기 EPS +25% 
 - 통과: 매출 +25% 또는 가속 32.1%
 - 탈락: ROE 17% 5.4%
@@ -590,7 +612,7 @@
 - 통과: 200일선 상승 기간 194거래일
 - 탈락: 베이스 횟수(근사) 5번째
 - 통과: 베이스 전 상승 30% 409.2%
-- 주의: 업종 순위 164위
+- 주의: 업종 순위 169위
 - 주의: 베이스 길이 37.0주 (cup_with_handle)
 - 주의: 변동성 수축 [18.4]
 - 주의: 마지막 수축 거래량 50일 평균의 2.29배
@@ -599,7 +621,7 @@
 - 통과: 피봇 위치(+5% 이내) 3.8%
 - 주의: 돌파일 거래량 +50% 0.41배
 - 주의: RS 라인 신고가 RS 95.0
-- 통과: 기관 10곳 이상 289곳, 2026-12-24 289곳에서 +0
+- 통과: 기관 10곳 이상 289곳, 2026-12-25 289곳에서 +0
 - 확인불가: 분기 EPS +25% 
 - 통과: 매출 +25% 또는 가속 157.9%
 - 통과: ROE 17% 90.6%
@@ -617,7 +639,7 @@
 - 통과: 200일선 상승 기간 297거래일
 - 탈락: 베이스 횟수(근사) 4번째
 - 통과: 베이스 전 상승 30% 103.9%
-- 주의: 업종 순위 45위
+- 주의: 업종 순위 41위
 - 통과: 베이스 길이 26.0주 (cup_with_handle)
 - 통과: 변동성 수축 [15.2, 3.8]
 - 통과: 마지막 수축 거래량 50일 평균의 0.58배
@@ -625,7 +647,7 @@
 - 통과: 컵 깊이·길이 21.9333%, 26.0주
 - 통과: 피봇 위치(+5% 이내) -4.2%
 - 주의: RS 라인 신고가 RS 93.0
-- 통과: 기관 10곳 이상 467곳, 2026-11-06 448곳에서 +19
+- 통과: 기관 10곳 이상 467곳, 2026-12-25 467곳에서 +0
 - 탈락: 분기 EPS +25% -700.0%
 - 탈락: 매출 +25% 또는 가속 10.0%
 - 통과: ROE 17% 70.0%
@@ -643,7 +665,7 @@
 - 통과: 200일선 상승 기간 297거래일
 - 탈락: 베이스 횟수(근사) 5번째
 - 통과: 베이스 전 상승 30% 87.0%
-- 통과: 업종 순위 9위
+- 통과: 업종 순위 20위
 - 통과: 베이스 길이 18.0주 (cup_with_handle)
 - 통과: 변동성 수축 [17.7, 13.0]
 - 통과: 마지막 수축 거래량 50일 평균의 0.88배
@@ -652,7 +674,7 @@
 - 통과: 피봇 위치(+5% 이내) 4.3%
 - 주의: 돌파일 거래량 +50% 0.34배
 - 주의: RS 라인 신고가 RS 93.0
-- 통과: 기관 10곳 이상 2083곳, 2026-12-24 2083곳에서 +0
+- 통과: 기관 10곳 이상 2083곳, 2026-12-25 2083곳에서 +0
 - 통과: 분기 EPS +25% 120.5%
 - 통과: 매출 +25% 또는 가속 32.0%
 - 통과: ROE 17% 17.6%
@@ -670,7 +692,7 @@
 - 주의: 200일선 상승 기간 35거래일
 - 통과: 베이스 횟수(근사) 1번째
 - 통과: 베이스 전 상승 30% 82.8%
-- 통과: 업종 순위 34위
+- 통과: 업종 순위 32위
 - 통과: 베이스 길이 13.0주 (cup_with_handle)
 - 통과: 변동성 수축 [10.5, 4.7]
 - 주의: 마지막 수축 거래량 50일 평균의 1.16배
@@ -678,7 +700,7 @@
 - 통과: 컵 깊이·길이 18.9319%, 13.0주
 - 통과: 피봇 위치(+5% 이내) -3.9%
 - 주의: RS 라인 신고가 RS 85.0
-- 통과: 기관 10곳 이상 1298곳, 2026-12-24 1298곳에서 +0
+- 통과: 기관 10곳 이상 1298곳, 2026-12-25 1298곳에서 +0
 - 탈락: 분기 EPS +25% 3.3%
 - 탈락: 매출 +25% 또는 가속 6.9%
 - 통과: ROE 17% 46.3%
@@ -688,32 +710,6 @@
 - 재료 후보: 뉴스: Dollar Tree CEO reveals the $4 warning sign he watches
 - 재료 후보: 뉴스: Dollar Tree Stock Rises 30% in 3 Months: What's Next for Investors?
 - 재료 후보: 뉴스: Some retailers cut costs to avoid holiday price hikes that might turn off US shoppers
-
-### Performance Food Group Company (PFGC) 탈락 5 / 주의 3 / 확인불가 0 / 통과 11
-피봇 114.5999984741211, 현재가 111.33, 패턴 cup_with_handle, RS 85.0, 업종 Food Distribution, 일봉 기준일 2026-12-24, 다음 실적 2027-02-03, 기관 102.6%, 주식 수 변화 0.8%
-매수 상한(피봇 +5%) 120.33, 손절 참고(피봇 -7.5%) 106.0
-- 통과: 트렌드 템플릿(일봉 재계산) 고점 -5.2%, 저점 +37.8%
-- 주의: 200일선 상승 기간 55거래일
-- 통과: 베이스 횟수(근사) 0번째
-- 통과: 베이스 전 상승 30% 71.8%
-- 통과: 업종 순위 32위
-- 주의: 베이스 길이 64.0주 (cup_with_handle)
-- 통과: 변동성 수축 [24.3, 5.0]
-- 통과: 마지막 수축 거래량 50일 평균의 0.92배
-- 통과: 핸들 위치(상단 절반, 15% 이내) 위치 0.8, 깊이 3.8%
-- 통과: 컵 깊이·길이 25.8872%, 64.0주
-- 통과: 피봇 위치(+5% 이내) -2.9%
-- 주의: RS 라인 신고가 RS 85.0
-- 통과: 기관 10곳 이상 725곳, 2026-12-24 725곳에서 +0
-- 통과: 분기 EPS +25% 36.7%
-- 탈락: 매출 +25% 또는 가속 5.5%
-- 탈락: ROE 17% 8.2%
-- 탈락: 세전이익률 18% 0.7%
-- 탈락: 연 EPS 3년 성장 [2.79, 2.18, 2.29]
-- 탈락: Code 33 이익 [-28.5, 23.4, 38.4] 매출 [4.0, 7.1, 7.8] 이익률 [0.6, 0.9, 0.7]
-- 재료 후보: 뉴스: Can PFGC's Jersey Mike's Rollout Revive Second-Half Chain Growth?
-- 재료 후보: 뉴스: Should You Buy PFGC as Margin Gains Meet a Richer Sales Valuation?
-- 재료 후보: 뉴스: PFGC Gains 23% in 3 Months: Can Improving Margins Extend the Rally?
 
 ### Huron Consulting Group Inc (HURN) 탈락 5 / 주의 4 / 확인불가 0 / 통과 7
 피봇 185.1199951171875, 현재가 180.03, 패턴 3c, RS 88.0, 업종 Consulting Services, 일봉 기준일 2026-12-24, 다음 실적 2027-03-01, 기관 105.9%, 주식 수 변화 -2.9%
@@ -727,7 +723,7 @@
 - 통과: 마지막 수축 거래량 50일 평균의 0.31배
 - 통과: 피봇 위치(+5% 이내) -2.7%
 - 주의: RS 라인 신고가 RS 88.0
-- 통과: 기관 10곳 이상 407곳, 2026-12-22 407곳에서 +0
+- 통과: 기관 10곳 이상 407곳, 2026-12-25 407곳에서 +0
 - 탈락: 분기 EPS +25% 2.3%
 - 탈락: 매출 +25% 또는 가속 11.4%
 - 통과: ROE 17% 25.5%
@@ -738,14 +734,40 @@
 - 재료 후보: 뉴스: Huron Consulting Group (HURN) Stock Looks Reasonable At Current Earnings Levels
 - 재료 후보: 뉴스: Huron Consulting: the case for outperformance in an underwatched compounder
 
+### Performance Food Group Company (PFGC) 탈락 5 / 주의 4 / 확인불가 0 / 통과 10
+피봇 114.5999984741211, 현재가 111.33, 패턴 cup_with_handle, RS 85.0, 업종 Food Distribution, 일봉 기준일 2026-12-24, 다음 실적 2027-02-03, 기관 102.6%, 주식 수 변화 0.8%
+매수 상한(피봇 +5%) 120.33, 손절 참고(피봇 -7.5%) 106.0
+- 통과: 트렌드 템플릿(일봉 재계산) 고점 -5.2%, 저점 +37.8%
+- 주의: 200일선 상승 기간 55거래일
+- 통과: 베이스 횟수(근사) 0번째
+- 통과: 베이스 전 상승 30% 71.8%
+- 주의: 업종 순위 45위
+- 주의: 베이스 길이 64.0주 (cup_with_handle)
+- 통과: 변동성 수축 [24.3, 5.0]
+- 통과: 마지막 수축 거래량 50일 평균의 0.92배
+- 통과: 핸들 위치(상단 절반, 15% 이내) 위치 0.8, 깊이 3.8%
+- 통과: 컵 깊이·길이 25.8872%, 64.0주
+- 통과: 피봇 위치(+5% 이내) -2.9%
+- 주의: RS 라인 신고가 RS 85.0
+- 통과: 기관 10곳 이상 725곳, 2026-12-25 725곳에서 +0
+- 통과: 분기 EPS +25% 36.7%
+- 탈락: 매출 +25% 또는 가속 5.5%
+- 탈락: ROE 17% 8.2%
+- 탈락: 세전이익률 18% 0.7%
+- 탈락: 연 EPS 3년 성장 [2.79, 2.18, 2.29]
+- 탈락: Code 33 이익 [-28.5, 23.4, 38.4] 매출 [4.0, 7.1, 7.8] 이익률 [0.6, 0.9, 0.7]
+- 재료 후보: 뉴스: Can PFGC's Jersey Mike's Rollout Revive Second-Half Chain Growth?
+- 재료 후보: 뉴스: Should You Buy PFGC as Margin Gains Meet a Richer Sales Valuation?
+- 재료 후보: 뉴스: PFGC Gains 23% in 3 Months: Can Improving Margins Extend the Rally?
+
 ### Tutor Perini Corp (TPC) 탈락 5 / 주의 6 / 확인불가 0 / 통과 9
-피봇 102.25080108642578, 현재가 102.36, 패턴 cup_with_handle, RS 94.0, 업종 Engineering & Construction, 일봉 기준일 2026-12-24, 다음 실적 2027-02-24, 기관 91.8%, 주식 수 변화 0.6%
+피봇 102.25080108642578, 현재가 102.36, 패턴 cup_with_handle, RS 95.0, 업종 Engineering & Construction, 일봉 기준일 2026-12-24, 다음 실적 2027-02-24, 기관 91.8%, 주식 수 변화 0.6%
 매수 상한(피봇 +5%) 107.36, 손절 참고(피봇 -7.5%) 94.58
 - 통과: 트렌드 템플릿(일봉 재계산) 고점 -1.9%, 저점 +53.8%
 - 통과: 200일선 상승 기간 297거래일
 - 통과: 베이스 횟수(근사) 1번째
 - 통과: 베이스 전 상승 30% 126.0%
-- 주의: 업종 순위 117위
+- 주의: 업종 순위 100위
 - 주의: 베이스 길이 45.0주 (cup_with_handle)
 - 주의: 변동성 수축 [4.6]
 - 통과: 마지막 수축 거래량 50일 평균의 0.95배
@@ -753,17 +775,17 @@
 - 주의: 컵 깊이·길이 14.9655%, 45.0주
 - 통과: 피봇 위치(+5% 이내) 0.1%
 - 주의: 돌파일 거래량 +50% 0.32배
-- 주의: RS 라인 신고가 RS 94.0
-- 통과: 기관 10곳 이상 494곳, 2026-12-24 494곳에서 +0
+- 주의: RS 라인 신고가 RS 95.0
+- 통과: 기관 10곳 이상 494곳, 2026-12-25 494곳에서 +0
 - 통과: 분기 EPS +25% 457.1%
 - 탈락: 매출 +25% 또는 가속 21.5%
 - 탈락: ROE 17% 14.9%
 - 탈락: 세전이익률 18% 3.7%
 - 통과: 연 EPS 3년 성장 [-3.3, -3.13, 1.51]
 - 탈락: Code 33 이익 [-8.2, 229.1, 470.1] 매출 [11.5, 19.2, 21.5] 이익률 [1.8, 4.0, 1.2]
-- 재료 후보: 뉴스: Starlink’s Next-Gen Phone Satellites Promise “100x the Data Density.” That’s a Big Problem for AST SpaceMobile
-- 재료 후보: 뉴스: Starlink Mobile V2 Promises SoftBank Users “Native Calls, High-Speed Apps, Streaming.” Will Verizon and AT&T Have to Sign Up Too?
-- 재료 후보: 뉴스: Is T-Mobile Stock's 10% Cash Yield A Value Signal Or A Warning?
+- 재료 후보: 뉴스: AT&T (T) Is Retiring Copper Lines And Resetting The POTS Replacement Market
+- 재료 후보: 뉴스: AST SpaceMobile Is Up 18% in a Month. Is AT&T, T-Mobile and Verizon’s Satellite Pick Really That Good?
+- 재료 후보: 뉴스: AT&T (T) Stock Looks Like A Bargain On Earnings
 
 ### ePlus Inc (PLUS) 탈락 5 / 주의 6 / 확인불가 0 / 통과 7
 피봇 106.0, 현재가 105.45, 패턴 cup_with_handle, RS 93.0, 업종 Software - Application, 일봉 기준일 2026-12-24, 다음 실적 2027-02-09, 기관 98.8%, 주식 수 변화 -0.9%
@@ -772,14 +794,14 @@
 - 주의: 200일선 상승 기간 78거래일
 - 통과: 베이스 횟수(근사) 1번째
 - 통과: 베이스 전 상승 30% 52.5%
-- 주의: 업종 순위 95위
+- 주의: 업종 순위 90위
 - 주의: 베이스 길이 34.0주 (cup_with_handle)
 - 주의: 변동성 수축 []
 - 통과: 핸들 위치(상단 절반, 15% 이내) 위치 0.6, 깊이 11.0%
 - 통과: 컵 깊이·길이 22.2281%, 34.0주
 - 통과: 피봇 위치(+5% 이내) -0.5%
 - 주의: RS 라인 신고가 RS 93.0
-- 통과: 기관 10곳 이상 415곳, 2026-12-24 415곳에서 +0
+- 통과: 기관 10곳 이상 415곳, 2026-12-25 415곳에서 +0
 - 주의: 분기 EPS +25% 18.2%
 - 탈락: 매출 +25% 또는 가속 9.7%
 - 탈락: ROE 17% 11.6%
@@ -790,20 +812,19 @@
 - 재료 후보: 뉴스: ePlus (PLUS) Stock Still Looks Cheap Following Its 88% Run
 - 재료 후보: 뉴스: Why ePlus (PLUS) Is Up 11.7% And What's Next
 
-### Baxter International Inc (BAX) 탈락 5 / 주의 3 / 확인불가 1 / 통과 8
+### Baxter International Inc (BAX) 탈락 5 / 주의 2 / 확인불가 1 / 통과 8
 피봇 26.709999084472656, 현재가 26.43, 패턴 3c, RS 86.0, 업종 Medical Instruments & Supplies, 일봉 기준일 2026-12-24, 다음 실적 2027-02-11, 기관 103.7%, 주식 수 변화 0.7%
 매수 상한(피봇 +5%) 28.05, 손절 참고(피봇 -7.5%) 24.71
 - 통과: 트렌드 템플릿(일봉 재계산) 고점 -11.8%, 저점 +68.2%
 - 통과: 200일선 상승 기간 105거래일
 - 통과: 베이스 횟수(근사) 2번째
 - 통과: 베이스 전 상승 30% 41.9%
-- 주의: 업종 순위 87위
+- 주의: 업종 순위 83위
 - 통과: 패턴 3c 앞선 상승 +91%, 조정 25%, 컵 위치 0.53, 최근 폭 5.6%
 - 통과: 마지막 수축 거래량 50일 평균의 0.93배
 - 통과: 피봇 위치(+5% 이내) -1.0%
 - 주의: RS 라인 신고가 RS 86.0
-- 통과: 기관 10곳 이상 1023곳, 2026-12-24 1024곳에서 -1
-- 주의: 기관 수 증가 -1곳
+- 통과: 기관 10곳 이상 1023곳, 2026-12-25 1023곳에서 +0
 - 확인불가: 분기 EPS +25% 
 - 탈락: 매출 +25% 또는 가속 5.0%
 - 탈락: ROE 17% -9.0%
@@ -830,16 +851,16 @@
 - 통과: 컵 깊이·길이 16.5955%, 15.0주
 - 통과: 피봇 위치(+5% 이내) -3.2%
 - 주의: RS 라인 신고가 RS 97.0
-- 통과: 기관 10곳 이상 1289곳, 2026-12-24 1289곳에서 +0
+- 통과: 기관 10곳 이상 1289곳, 2026-12-25 1289곳에서 +0
 - 확인불가: 분기 EPS +25% 
 - 탈락: 매출 +25% 또는 가속 20.5%
 - 탈락: ROE 17% -3.3%
 - 탈락: 세전이익률 18% -0.5%
 - 탈락: 연 EPS 3년 성장 [-0.39, -0.27, -0.39]
 - 확인불가: Code 33 분기 5개
+- 재료 후보: 뉴스: Zscaler Is Up 31% in 2026. CrowdStrike’s 129% Gain Now Decides the Rest
+- 재료 후보: 뉴스: “Like Y2K Every Single Day”: Cloudflare Gained 38% in a Month to a New High. Take Profits, or Buy More?
 - 재료 후보: 뉴스: What Zscaler (ZS) Holders Bought Into
-- 재료 후보: 뉴스: Any Investor Could Have Made Money on Palo Alto’s Earnings, If They Looked
-- 재료 후보: 뉴스: Zscaler (ZS) Up 22.1% Since Last Earnings Report: Can It Continue?
 
 ### Humana Inc (HUM) 탈락 6 / 주의 1 / 확인불가 0 / 통과 9
 피봇 442.16807816176004, 현재가 435.11, 패턴 3c, RS 92.0, 업종 Healthcare Plans, 일봉 기준일 2026-12-24, 다음 실적 2027-02-10, 기관 99.7%, 주식 수 변화 -0.0%
@@ -853,7 +874,7 @@
 - 통과: 마지막 수축 거래량 50일 평균의 0.58배
 - 통과: 피봇 위치(+5% 이내) -1.6%
 - 주의: RS 라인 신고가 RS 92.0
-- 통과: 기관 10곳 이상 1406곳, 2026-12-24 1406곳에서 +0
+- 통과: 기관 10곳 이상 1406곳, 2026-12-25 1406곳에서 +0
 - 탈락: 분기 EPS +25% -16.7%
 - 통과: 매출 +25% 또는 가속 26.1%
 - 탈락: ROE 17% 6.7%
@@ -871,7 +892,7 @@
 - 통과: 200일선 상승 기간 159거래일
 - 탈락: 베이스 횟수(근사) 4번째
 - 통과: 베이스 전 상승 30% 162.1%
-- 주의: 업종 순위 43위
+- 주의: 업종 순위 47위
 - 주의: 베이스 길이 50.0주 (cup_with_handle)
 - 통과: 변동성 수축 [27.3, 10.0]
 - 통과: 마지막 수축 거래량 50일 평균의 0.76배
@@ -879,7 +900,7 @@
 - 통과: 컵 깊이·길이 20.9666%, 50.0주
 - 통과: 피봇 위치(+5% 이내) -1.3%
 - 주의: RS 라인 신고가 RS 92.0
-- 통과: 기관 10곳 이상 309곳, 2026-12-24 309곳에서 +0
+- 통과: 기관 10곳 이상 309곳, 2026-12-25 309곳에서 +0
 - 통과: 분기 EPS +25% 1100.0%
 - 탈락: 매출 +25% 또는 가속 8.6%
 - 탈락: ROE 17% 11.9%
@@ -890,6 +911,29 @@
 - 재료 후보: 뉴스: Can Cracker Barrel Offset 3% Commodity Inflation With Better Mix?
 - 재료 후보: 뉴스: BJ's Restaurants (BJRI) Stock Looks Above Fair Value Despite Its 92% Run
 
+### Cousins Properties Inc (CUZ) 탈락 6 / 주의 3 / 확인불가 0 / 통과 7
+피봇 30.09000015258789, 현재가 30.05, 패턴 3c, RS 81.0, 업종 REIT - Office, 일봉 기준일 2026-12-24, 다음 실적 2027-02-04, 기관 112.1%, 주식 수 변화 0.2%
+매수 상한(피봇 +5%) 31.59, 손절 참고(피봇 -7.5%) 27.83
+- 통과: 트렌드 템플릿(일봉 재계산) 고점 -7.7%, 저점 +48.2%
+- 통과: 200일선 상승 기간 153거래일
+- 통과: 베이스 횟수(근사) 1번째
+- 탈락: 베이스 전 상승 30% 29.7%
+- 주의: 업종 순위 52위
+- 통과: 패턴 3c 앞선 상승 +61%, 조정 18%, 컵 위치 0.57, 최근 폭 5.0%
+- 주의: 마지막 수축 거래량 50일 평균의 1.1배
+- 통과: 피봇 위치(+5% 이내) -0.1%
+- 주의: RS 라인 신고가 RS 81.0
+- 통과: 기관 10곳 이상 601곳, 증감은 다음 실행부터
+- 통과: 분기 EPS +25% 100.0%
+- 탈락: 매출 +25% 또는 가속 4.5%
+- 탈락: ROE 17% 0.3%
+- 탈락: 세전이익률 18% 4.2%
+- 탈락: 연 EPS 3년 성장 [0.55, 0.3, 0.24]
+- 탈락: Code 33 이익 [-218.9, 80.6, 97.9] 매출 [5.1, 11.8, 4.5] 이익률 [-9.4, 9.7, 6.6]
+- 재료 후보: 뉴스: 3 Office REITs to Watch for Leasing Progress and Debt Risks in 2027
+- 재료 후보: 뉴스: Cousins Properties: 3 Key Takeaways for Long-Term Investors
+- 재료 후보: 뉴스: Your Cubicle Pays Rent to These Landlords: $90,000 Across These 3 Office REITs Pays More Than $4,300 a Year
+
 ### Bumble Inc (BMBL) 탈락 6 / 주의 4 / 확인불가 0 / 통과 6
 피봇 6.039999961853027, 현재가 6.03, 패턴 three_weeks_tight, RS 95.0, 업종 Internet Content & Information, 일봉 기준일 2026-12-24, 다음 실적 2027-02-17, 기관 78.3%, 주식 수 변화 21.0%
 매수 상한(피봇 +5%) 6.34, 손절 참고(피봇 -7.5%) 5.59
@@ -897,12 +941,12 @@
 - 주의: 200일선 상승 기간 51거래일
 - 통과: 베이스 횟수(근사) 0번째
 - 통과: 베이스 전 상승 30% 147.5%
-- 주의: 업종 순위 113위
+- 주의: 업종 순위 119위
 - 통과: 베이스 길이 8.0주 (three_weeks_tight)
 - 주의: 변동성 수축 []
 - 통과: 피봇 위치(+5% 이내) -0.2%
 - 주의: RS 라인 신고가 RS 95.0
-- 통과: 기관 10곳 이상 262곳, 2026-12-24 262곳에서 +0
+- 통과: 기관 10곳 이상 262곳, 2026-12-25 262곳에서 +0
 - 탈락: 분기 EPS +25% -39.4%
 - 탈락: 매출 +25% 또는 가속 -15.9%
 - 탈락: ROE 17% -75.8%
@@ -920,11 +964,11 @@
 - 탈락: 200일선 상승 기간 13거래일
 - 통과: 베이스 횟수(근사) 0번째
 - 통과: 베이스 전 상승 30% 83.0%
-- 주의: 업종 순위 43위
+- 주의: 업종 순위 47위
 - 통과: 패턴 3c 앞선 상승 +96%, 조정 30%, 컵 위치 0.74, 최근 폭 8.8%
 - 통과: 피봇 위치(+5% 이내) -1.2%
 - 주의: RS 라인 신고가 RS 92.0
-- 통과: 기관 10곳 이상 157곳, 증감은 다음 실행부터
+- 통과: 기관 10곳 이상 157곳, 2026-12-25 157곳에서 +0
 - 확인불가: 분기 EPS +25% 
 - 탈락: 매출 +25% 또는 가속 12.4%
 - 탈락: ROE 17% -4.0%
@@ -936,30 +980,30 @@
 - 재료 후보: 뉴스: Biglari: Q3 Earnings Snapshot
 
 ### Honda Motor ADR (HMC) 탈락 6 / 주의 3 / 확인불가 1 / 통과 9
-피봇 36.029998779296875, 현재가 35.36, 패턴 cup_with_handle, RS 88.0, 업종 Auto Manufacturers, 일봉 기준일 2026-12-24, 다음 실적 2027-02-10, 기관 3.7%, 주식 수 변화 -10.4%
+피봇 36.029998779296875, 현재가 35.36, 패턴 cup_with_handle, RS 89.0, 업종 Auto Manufacturers, 일봉 기준일 2026-12-24, 다음 실적 2027-02-10, 기관 3.7%, 주식 수 변화 -10.4%
 매수 상한(피봇 +5%) 37.83, 손절 참고(피봇 -7.5%) 33.33
 - 통과: 트렌드 템플릿(일봉 재계산) 고점 -4.1%, 저점 +52.1%
 - 통과: 200일선 상승 기간 90거래일
 - 통과: 베이스 횟수(근사) 1번째
 - 탈락: 베이스 전 상승 30% 29.8%
-- 주의: 업종 순위 176위
+- 주의: 업종 순위 175위
 - 주의: 베이스 길이 46.0주 (cup_with_handle)
 - 통과: 변동성 수축 [11.9, 4.1]
 - 통과: 마지막 수축 거래량 50일 평균의 0.88배
 - 통과: 핸들 위치(상단 절반, 15% 이내) 위치 0.68, 깊이 9.8%
 - 통과: 컵 깊이·길이 25.6714%, 46.0주
 - 통과: 피봇 위치(+5% 이내) -1.9%
-- 주의: RS 라인 신고가 RS 88.0
-- 통과: 기관 10곳 이상 466곳, 2026-12-24 466곳에서 +0
+- 주의: RS 라인 신고가 RS 89.0
+- 통과: 기관 10곳 이상 466곳, 2026-12-25 466곳에서 +0
 - 탈락: 분기 EPS +25% -42.7%
 - 탈락: 매출 +25% 또는 가속 12.9%
 - 탈락: ROE 17% -1.2%
 - 탈락: 세전이익률 18% -1.9%
 - 탈락: 연 EPS 3년 성장 [677.64, 536.79, -318.18]
 - 확인불가: Code 33 분기 5개
+- 재료 후보: 뉴스: 3 ETFs For General Motors As Honda Split Reshapes The Choice
+- 재료 후보: 뉴스: SoundHound Went From $24 to $2.65 in Two Years. Is There Anything Left to Buy?
 - 재료 후보: 뉴스: Missed Honda Motor (TSE:7267)'s Rally? Here Is What Holders Saw
-- 재료 후보: 뉴스: Top Stock Reports for NextEra Energy, Union Pacific & Lockheed Martin
-- 재료 후보: 뉴스: XPLR Infrastructure Soars, SK Hynix Down | Stock Movers
 
 ### Globalstar Inc (GSAT) 탈락 6 / 주의 4 / 확인불가 1 / 통과 8
 피봇 87.25, 현재가 87.77, 패턴 cup_with_handle, RS 84.0, 업종 Telecom Services, 일봉 기준일 2026-12-24, 다음 실적 2027-02-26, 기관 30.5%, 주식 수 변화 1.3%
@@ -968,7 +1012,7 @@
 - 통과: 200일선 상승 기간 297거래일
 - 탈락: 베이스 횟수(근사) 7번째
 - 통과: 베이스 전 상승 30% 115.6%
-- 통과: 업종 순위 35위
+- 통과: 업종 순위 34위
 - 주의: 베이스 길이 34.0주 (cup_with_handle)
 - 주의: 변동성 수축 []
 - 통과: 핸들 위치(상단 절반, 15% 이내) 위치 0.9, 깊이 1.6%
@@ -976,7 +1020,7 @@
 - 통과: 피봇 위치(+5% 이내) 0.6%
 - 주의: 돌파일 거래량 +50% 0.25배
 - 주의: RS 라인 신고가 RS 84.0
-- 통과: 기관 10곳 이상 425곳, 2026-12-24 425곳에서 +0
+- 통과: 기관 10곳 이상 425곳, 2026-12-25 425곳에서 +0
 - 확인불가: 분기 EPS +25% 
 - 탈락: 매출 +25% 또는 가속 -4.0%
 - 탈락: ROE 17% -21.4%
@@ -995,7 +1039,7 @@
 - 탈락: 베이스 횟수(근사) 5번째
 - 통과: 베이스 전 상승 30% 99.7%
 - 통과: 조정장 방어 시장 조정에도 버팀
-- 주의: 업종 순위 75위
+- 주의: 업종 순위 136위
 - 통과: 베이스 길이 15.0주 (cup_with_handle)
 - 통과: 변동성 수축 [19.2, 10.9]
 - 통과: 마지막 수축 거래량 50일 평균의 0.78배
@@ -1004,7 +1048,7 @@
 - 통과: 피봇 위치(+5% 이내) 1.3%
 - 주의: 돌파일 거래량 +50% 0.22배
 - 주의: RS 라인 신고가 RS 92.0
-- 통과: 기관 10곳 이상 652곳, 2026-12-24 652곳에서 +0
+- 통과: 기관 10곳 이상 652곳, 2026-12-25 652곳에서 +0
 - 탈락: 분기 EPS +25% -90.9%
 - 탈락: 매출 +25% 또는 가속 13.7%
 - 탈락: ROE 17% 10.4%
@@ -1022,7 +1066,7 @@
 - 통과: 200일선 상승 기간 211거래일
 - 탈락: 베이스 횟수(근사) 11번째
 - 통과: 베이스 전 상승 30% 247.2%
-- 통과: 업종 순위 31위
+- 통과: 업종 순위 30위
 - 주의: 베이스 길이 31.0주 (cup_with_handle)
 - 주의: 변동성 수축 [4.7]
 - 주의: 마지막 수축 거래량 50일 평균의 2.22배
@@ -1031,7 +1075,7 @@
 - 통과: 피봇 위치(+5% 이내) 0.2%
 - 주의: 돌파일 거래량 +50% 0.39배
 - 주의: RS 라인 신고가 RS 96.0
-- 통과: 기관 10곳 이상 399곳, 2026-12-24 399곳에서 +0
+- 통과: 기관 10곳 이상 399곳, 2026-12-25 399곳에서 +0
 - 확인불가: 분기 EPS +25% 
 - 탈락: 매출 +25% 또는 가속 -7.0%
 - 탈락: ROE 17% 2.6%
@@ -1042,58 +1086,36 @@
 - 재료 후보: 뉴스: Screening for Top Value Stocks to Buy in 2027
 - 재료 후보: 뉴스: Vestis Corporation (VSTS) Hits Fresh High: Is There Still Room to Run?
 
-## 일본 (기준일 2026-12-24)
+## 일본 (기준일 2026-12-25)
 
-- 시장: Correction — In Cash, 분산일 5, 팔로스루 True, 노출 점수 26.8
-- 깔때기: 전체 3689 → 트렌드 81 → 셋업 15 → 실적 0, 3C·파워 플레이 추가 3
+- 시장: Correction — In Cash, 분산일 5, 팔로스루 True, 노출 점수 24.3
+- 깔때기: 전체 3689 → 트렌드 86 → 셋업 18 → 실적 0, 3C·파워 플레이 추가 3
 
 ### 시장 트렌드
 
 - 지수 추세 bearish, VIX 없음
-- 2단계 종목 9.3%, 이평선 정배열 10.5%
-- 트렌드 통과 81개, 2026-12-24 81개에서 +0
-- 트렌드 통과 섹터: IT & SERVICES, OTHERS 21, Consumer Cyclical 13, Technology 10, Industrials 5, ELECTRIC APPLIANCES & PRECISION INSTRUMENTS 5, RAW MATERIALS & CHEMICALS 5, Consumer Defensive 5, Healthcare 4
-- 트렌드 통과 업종: Information & Communication 16, Restaurants 5, Services 4, Information Technology Services 4, Chemicals 4, Electric Appliances 3, Leisure 3, Packaged Foods 3, Software - Application 3, Machinery 2
-- 업종 순위 상위: 1위 Air Transportation, 2위 Metal Products, 3위 Iron and Steel, 4위 Other Financing Business, 5위 Chemicals, 6위 Wholesale Trade, 7위 Land Transportation, 8위 Marine Transportation, 9위 Electric Power and Gas, 10위 Warehousing and Harbor Transportation
-- RS 상위: ＮＩＴＴＯＫＵ(6145.T) RS 99.0, Machinery, ＨＥＮＮＧＥ(4475.T) RS 99.0, Information & Communication, ソリトンシステムズ(3040.T) RS 99.0, Information & Communication, ノースサンド(446A.T) RS 99.0, Services, 網屋(4258.T) RS 99.0, Information & Communication, サイバートラスト(4498.T) RS 99.0, Information & Communication, ユビキタスＡＩ(3858.T) RS 99.0, 업종 정보 없음, 松屋(8237.T) RS 99.0, 업종 정보 없음, カウリス(153A.T) RS 99.0, Information & Communication, ブロードバンドセキュリティ(4398.T) RS 99.0, Information & Communication
+- 2단계 종목 9.5%, 이평선 정배열 10.8%
+- 트렌드 통과 86개, 2026-12-25 81개에서 +5
+- 트렌드 통과 섹터: IT & SERVICES, OTHERS 25, Consumer Cyclical 11, Technology 11, ELECTRIC APPLIANCES & PRECISION INSTRUMENTS 5, Consumer Defensive 5, Industrials 5, RAW MATERIALS & CHEMICALS 5, Healthcare 4
+- 트렌드 통과 업종: Information & Communication 20, Information Technology Services 5, Restaurants 5, Services 4, Chemicals 4, Electric Appliances 3, Packaged Foods 3, Software - Application 3, Machinery 2, Leisure 2
+- 업종 순위 상위: 1위 Air Transportation, 2위 Iron and Steel, 3위 Other Financing Business, 4위 Electric Power and Gas, 5위 Metal Products, 6위 Land Transportation, 7위 Marine Transportation, 8위 Warehousing and Harbor Transportation, 9위 Insurance, 10위 Wholesale Trade
+- RS 상위: ＮＩＴＴＯＫＵ(6145.T) RS 99.0, Machinery, ＨＥＮＮＧＥ(4475.T) RS 99.0, Information & Communication, ソリトンシステムズ(3040.T) RS 99.0, Information & Communication, 網屋(4258.T) RS 99.0, Information & Communication, ノースサンド(446A.T) RS 99.0, Services, サイバートラスト(4498.T) RS 99.0, Information & Communication, ユビキタスＡＩ(3858.T) RS 99.0, 업종 정보 없음, カウリス(153A.T) RS 99.0, Information & Communication, ブロードバンドセキュリティ(4398.T) RS 99.0, Information & Communication, ベイカレント(6532.T) RS 98.0, 업종 정보 없음
 
 - 탈락 0개 종목: 없음
-- 3C·파워 플레이로 추가된 종목: ハピネット, 大塚商会, ＪＢＣＣホールディングス
-
-### ハピネット (7552.T) 탈락 1 / 주의 1 / 확인불가 1 / 통과 12
-피봇 7200.0, 현재가 6850.0, 패턴 3c, RS 94.0, 업종 Specialty Retail, 일봉 기준일 2026-12-25, 다음 실적 2027-02-11, 기관 27.2%, 주식 수 변화 -1.3%
-매수 상한(피봇 +5%) 7560.0, 손절 참고(피봇 -7.5%) 6660.0
-- 통과: 트렌드 템플릿(일봉 재계산) 고점 -10.4%, 저점 +164.9%
-- 통과: 200일선 상승 기간 94거래일
-- 통과: 베이스 횟수(근사) 1번째
-- 통과: 베이스 전 상승 30% 195.6%
-- 통과: 패턴 3c 앞선 상승 +196%, 조정 16%, 컵 위치 0.37, 최근 폭 9.2%
-- 통과: 마지막 수축 거래량 50일 평균의 0.76배
-- 통과: 피봇 위치(+5% 이내) -8.9%
-- 주의: RS 라인 신고가 RS 94.0
-- 통과: 기관 10곳 이상 75곳, 2026-12-22 75곳에서 +0
-- 통과: 분기 EPS +25% 83.9%
-- 탈락: 매출 +25% 또는 가속 22.8%
-- 통과: ROE 17% 19.2%
-- 통과: 세전이익률 18% 3.6%
-- 통과: 연 EPS 3년 성장 [145.28, 151.0, 227.26]
-- 확인불가: Code 33 분기 5개
-- 재료 후보: 뉴스: Happinet (TSE:7552) Stock Looks Cheap Based On Cash Flow
-- 재료 후보: 뉴스: Happinet Heads These 3 Top Japanese Growth Stocks To Watch
-- 재료 후보: 뉴스: Happinet (TSE:7552) Stock Could Trade At A Discount To Fair Value
+- 3C·파워 플레이로 추가된 종목: 大塚商会, ＪＢＣＣホールディングス, ＬＩＮＥヤフー
 
 ### 大塚商会 (4768.T) 탈락 3 / 주의 1 / 확인불가 1 / 통과 10
-피봇 4318.0, 현재가 4200.0, 패턴 3c, RS 93.0, 업종 Information Technology Services, 일봉 기준일 2026-12-25, 다음 실적 2027-02-02, 기관 34.9%, 주식 수 변화 0.0%
+피봇 4318.0, 현재가 4264.0, 패턴 3c, RS 94.0, 업종 Information Technology Services, 일봉 기준일 2026-12-25, 다음 실적 2027-02-02, 기관 34.9%, 주식 수 변화 0.0%
 매수 상한(피봇 +5%) 4533.9, 손절 참고(피봇 -7.5%) 3994.15
-- 통과: 트렌드 템플릿(일봉 재계산) 고점 -5.7%, 저점 +61.2%
+- 통과: 트렌드 템플릿(일봉 재계산) 고점 -5.6%, 저점 +61.3%
 - 통과: 200일선 상승 기간 103거래일
 - 통과: 베이스 횟수(근사) 2번째
-- 통과: 베이스 전 상승 30% 70.9%
+- 통과: 베이스 전 상승 30% 60.1%
 - 통과: 패턴 3c 앞선 상승 +71%, 조정 21%, 컵 위치 0.73, 최근 폭 6.5%
-- 통과: 마지막 수축 거래량 50일 평균의 0.59배
+- 통과: 마지막 수축 거래량 50일 평균의 0.58배
 - 통과: 피봇 위치(+5% 이내) -1.3%
-- 주의: RS 라인 신고가 RS 93.0
-- 통과: 기관 10곳 이상 295곳, 2026-12-24 295곳에서 +0
+- 주의: RS 라인 신고가 RS 94.0
+- 통과: 기관 10곳 이상 295곳, 2026-12-25 295곳에서 +0
 - 탈락: 분기 EPS +25% 3.1%
 - 탈락: 매출 +25% 또는 가속 8.4%
 - 통과: ROE 17% 17.4%
@@ -1103,18 +1125,18 @@
 - 재료 후보: 뉴스: CrowdStrike Expands JAPAC MSSP Partnerships To Broaden Falcon SMB Reach
 
 ### ＪＢＣＣホールディングス (9889.T) 탈락 3 / 주의 2 / 확인불가 1 / 통과 10
-피봇 2293.0, 현재가 2188.0, 패턴 3c, RS 93.0, 업종 Information Technology Services, 일봉 기준일 2026-12-25, 다음 실적 None, 기관 31.4%, 주식 수 변화 -2.4%
+피봇 2293.0, 현재가 2232.0, 패턴 3c, RS 91.0, 업종 Information Technology Services, 일봉 기준일 2026-12-25, 다음 실적 None, 기관 31.4%, 주식 수 변화 -2.4%
 매수 상한(피봇 +5%) 2407.65, 손절 참고(피봇 -7.5%) 2121.03
-- 통과: 트렌드 템플릿(일봉 재계산) 고점 -6.7%, 저점 +98.0%
+- 통과: 트렌드 템플릿(일봉 재계산) 고점 -6.5%, 저점 +98.4%
 - 통과: 200일선 상승 기간 116거래일
 - 주의: 베이스 횟수(근사) 3번째
 - 통과: 베이스 전 상승 30% 112.2%
-- 통과: 업종 순위 17위
-- 통과: 패턴 3c 앞선 상승 +112%, 조정 21%, 컵 위치 0.68, 최근 폭 7.5%
+- 통과: 업종 순위 16위
+- 통과: 패턴 3c 앞선 상승 +112%, 조정 21%, 컵 위치 0.69, 최근 폭 7.5%
 - 통과: 마지막 수축 거래량 50일 평균의 0.7배
-- 통과: 피봇 위치(+5% 이내) -2.9%
-- 주의: RS 라인 신고가 RS 93.0
-- 통과: 기관 10곳 이상 49곳, 2026-12-24 48곳에서 +1
+- 통과: 피봇 위치(+5% 이내) -2.7%
+- 주의: RS 라인 신고가 RS 91.0
+- 통과: 기관 10곳 이상 49곳, 2026-12-25 49곳에서 +0
 - 탈락: 분기 EPS +25% 12.2%
 - 탈락: 매출 +25% 또는 가속 6.4%
 - 통과: ROE 17% 22.0%
@@ -1123,60 +1145,81 @@
 - 확인불가: Code 33 분기 5개
 - 재료 후보: 없음
 
-## 중국 (기준일 2026-12-24)
+### ＬＩＮＥヤフー (4689.T) 탈락 3 / 주의 2 / 확인불가 1 / 통과 10
+피봇 538.2999877929688, 현재가 533.7, 패턴 3c, RS 85.0, 업종 Internet Retail, 일봉 기준일 2026-12-25, 다음 실적 2027-02-04, 기관 16.3%, 주식 수 변화 -3.7%
+매수 상한(피봇 +5%) 565.21, 손절 참고(피봇 -7.5%) 497.93
+- 통과: 트렌드 템플릿(일봉 재계산) 고점 -6.5%, 저점 +49.0%
+- 통과: 200일선 상승 기간 94거래일
+- 통과: 베이스 횟수(근사) 2번째
+- 통과: 베이스 전 상승 30% 39.9%
+- 통과: 업종 순위 16위
+- 통과: 패턴 3c 앞선 상승 +59%, 조정 15%, 컵 위치 0.57, 최근 폭 6.1%
+- 주의: 마지막 수축 거래량 50일 평균의 1.05배
+- 통과: 피봇 위치(+5% 이내) -0.9%
+- 주의: RS 라인 신고가 RS 85.0
+- 통과: 기관 10곳 이상 310곳, 증감은 다음 실행부터
+- 탈락: 분기 EPS +25% -60.7%
+- 탈락: 매출 +25% 또는 가속 11.5%
+- 탈락: ROE 17% 5.7%
+- 통과: 세전이익률 18% 14.4%
+- 통과: 연 EPS 3년 성장 [15.04, 20.92, 27.85]
+- 확인불가: Code 33 분기 5개
+- 재료 후보: 뉴스: LY Corp (YAHOF) (Q2 2027) Earnings Call Highlights: Guidance Raised Across the Board as AI ...
+- 재료 후보: 뉴스: Should Value Investors Buy LY CORPORATION (YAHOY) Stock?
+- 재료 후보: 뉴스: Are Investors Undervaluing JD.com (JD) Right Now?
 
-- 시장: Correction — In Cash, 분산일 4, 팔로스루 False, 노출 점수 3.0
-- 깔때기: 전체 5930 → 트렌드 77 → 셋업 7 → 실적 7, 3C·파워 플레이 추가 2
+## 중국 (기준일 2026-12-25)
+
+- 시장: Correction — In Cash, 분산일 3, 팔로스루 False, 노출 점수 0.0
+- 깔때기: 전체 5930 → 트렌드 75 → 셋업 13 → 실적 13, 3C·파워 플레이 추가 1
 
 ### 시장 트렌드
 
 - 지수 추세 bearish, VIX 없음
-- 2단계 종목 2.6%, 이평선 정배열 1.9%
-- 트렌드 통과 77개, 2026-12-24 70개에서 +7
-- 트렌드 통과 섹터: Other 50, Industrials 9, Consumer Cyclical 9, Technology 4, Consumer Defensive 2, Basic Materials 1, Healthcare 1, Financial Services 1
-- 트렌드 통과 업종: Marine Shipping 5, Machinery-Gen Industrial 5, Banks - Regional 5, Apparel-Clothing Mfg 4, Drug Manufacturers - Specialty & Generic 3, Integrated Freight & Logistics 3, Auto/Truck-Original Eqp 3, Specialty Chemicals 2, Packaged Foods 2, Thermal Coal 2
-- 업종 순위 상위: 1위 Leisure-Travel Booking, 2위 Medical-Research Eqp/Svc, 3위 Beverages-Alcoholic, 4위 Utility-Water Supply, 5위 Comml Svcs-Outsourcing, 6위 Retail/Whlsle-Jewelry, 7위 Computer Sftwr-Security, 8위 Transportation-Rail, 9위 Medical-Outpnt/Hm Care, 10위 Consumer Prod-Electronic
-- RS 상위: 地铁设计(003013.SZ) RS 99.0, Bldg-Heavy Construction, 飞亚达(000026.SZ) RS 99.0, Retail/Whlsle-Jewelry, 鹿山新材(603051.SS) RS 99.0, 업종 정보 없음, 福赛科技(301529.SZ) RS 99.0, 업종 정보 없음, 维宏股份(300508.SZ) RS 99.0, Machinery-Gen Industrial, 绿盟科技(300369.SZ) RS 99.0, Computer Sftwr-Security, 东方海洋(002086.SZ) RS 99.0, Food-Packaged, 德尔股份(300473.SZ) RS 99.0, Auto/Truck-Original Eqp, 模塑科技(000700.SZ) RS 99.0, Auto/Truck-Original Eqp, 海正生材(688203.SS) RS 99.0, 업종 정보 없음
+- 2단계 종목 2.6%, 이평선 정배열 1.7%
+- 트렌드 통과 75개, 2026-12-25 77개에서 -2
+- 트렌드 통과 섹터: Other 48, Consumer Cyclical 11, Industrials 7, Technology 2, Healthcare 2, Consumer Defensive 2, Basic Materials 1, 업종 정보 없음 1
+- 트렌드 통과 업종: Marine Shipping 6, Auto/Truck-Original Eqp 5, Banks - Regional 5, Apparel-Clothing Mfg 4, Machinery-Gen Industrial 4, Drug Manufacturers - Specialty & Generic 3, Integrated Freight & Logistics 3, Pharmaceutical Retailers 2, Medical Devices 2, Packaged Foods 2
+- 업종 순위 상위: 1위 Beverages-Alcoholic, 2위 Medical-Research Eqp/Svc, 3위 Utility-Water Supply, 4위 Leisure-Travel Booking, 5위 Computer Sftwr-Security, 6위 Transportation-Rail, 7위 Medical-Outpnt/Hm Care, 8위 Comml Svcs-Outsourcing, 9위 Retail/Whlsle-Jewelry, 10위 Food-Packaged
+- RS 상위: 地铁设计(003013.SZ) RS 99.0, Bldg-Heavy Construction, 飞亚达(000026.SZ) RS 99.0, Retail/Whlsle-Jewelry, 鹿山新材(603051.SS) RS 99.0, 업종 정보 없음, 绿盟科技(300369.SZ) RS 99.0, Computer Sftwr-Security, 光洋股份(002708.SZ) RS 99.0, Auto/Truck-Original Eqp, 福赛科技(301529.SZ) RS 99.0, 업종 정보 없음, 北特科技(603009.SS) RS 99.0, 업종 정보 없음, 维宏股份(300508.SZ) RS 99.0, Machinery-Gen Industrial, 东方海洋(002086.SZ) RS 99.0, Food-Packaged, 模塑科技(000700.SZ) RS 99.0, Auto/Truck-Original Eqp
 
 - 탈락 0개 종목: 青岛银行
-- 3C·파워 플레이로 추가된 종목: 迎驾贡酒, 赛维时代
+- 3C·파워 플레이로 추가된 종목: 迎驾贡酒
 
-### 青岛银行 (002948.SZ) 탈락 0 / 주의 6 / 확인불가 1 / 통과 7
-피봇 6.38, 현재가 6.66, 패턴 cup_with_handle, RS 92.0, 업종 Banks - Regional, 일봉 기준일 2026-12-25, 다음 실적 None, 기관 9.5%, 주식 수 변화 0.0%
-매수 상한(피봇 +5%) 6.7, 손절 참고(피봇 -7.5%) 5.9
-- 통과: 트렌드 템플릿(일봉 재계산) 고점 -2.8%, 저점 +64.1%
+### 青岛银行 (002948.SZ) 탈락 0 / 주의 4 / 확인불가 1 / 통과 8
+피봇 6.84, 현재가 6.62, 패턴 cup_with_handle, RS 91.0, 업종 Banks - Regional, 일봉 기준일 2026-12-25, 다음 실적 None, 기관 9.5%, 주식 수 변화 0.0%
+매수 상한(피봇 +5%) 7.18, 손절 참고(피봇 -7.5%) 6.33
+- 통과: 트렌드 템플릿(일봉 재계산) 고점 -3.4%, 저점 +63.2%
 - 통과: 200일선 상승 기간 282거래일
 - 주의: 베이스 횟수(근사) 3번째
-- 통과: 베이스 전 상승 30% 79.5%
-- 주의: 베이스 길이 56.0주 (cup_with_handle)
-- 주의: 변동성 수축 [12.9]
-- 주의: 마지막 수축 거래량 50일 평균의 1.01배
-- 통과: 핸들 위치(상단 절반, 15% 이내) 위치 0.65, 깊이 12.4%
-- 통과: 컵 깊이·길이 23.6794%, 56.0주
-- 통과: 피봇 위치(+5% 이내) 4.4%
-- 주의: 돌파일 거래량 +50% 0.72배
-- 주의: RS 라인 신고가 RS 92.0
-- 통과: 기관 10곳 이상 95곳, 2026-12-23 95곳에서 +0
+- 통과: 베이스 전 상승 30% 91.6%
+- 주의: 베이스 길이 65.0주 (cup_with_handle)
+- 주의: 변동성 수축 [5.7]
+- 통과: 마지막 수축 거래량 50일 평균의 0.79배
+- 통과: 핸들 위치(상단 절반, 15% 이내) 위치 0.86, 깊이 5.6%
+- 통과: 컵 깊이·길이 23.6794%, 65.0주
+- 통과: 피봇 위치(+5% 이내) -3.2%
+- 주의: RS 라인 신고가 RS 91.0
+- 통과: 기관 10곳 이상 95곳, 2026-12-25 95곳에서 +0
 - 확인불가: 재무 데이터 없음
 - 재료 후보: 뉴스: Is Bank Of Qingdao (SEHK:3866) Trading At A Discount To Book?
 - 재료 후보: 뉴스: Bank of Qingdao (SEHK:3866) Q3 Earnings Face Profit Pressure Despite Revenue Growth
 
-### 中谷物流 (603565.SS) 탈락 1 / 주의 4 / 확인불가 1 / 통과 13
-피봇 12.75, 현재가 12.79, 패턴 cup_with_handle, RS 93.0, 업종 Integrated Freight & Logistics, 일봉 기준일 2026-12-25, 다음 실적 None, 기관 11.0%, 주식 수 변화 0.0%
-매수 상한(피봇 +5%) 13.39, 손절 참고(피봇 -7.5%) 11.79
-- 통과: 트렌드 템플릿(일봉 재계산) 고점 -6.4%, 저점 +40.8%
+### 中谷物流 (603565.SS) 탈락 1 / 주의 2 / 확인불가 1 / 통과 14
+피봇 13.2, 현재가 12.96, 패턴 cup_with_handle, RS 95.0, 업종 Integrated Freight & Logistics, 일봉 기준일 2026-12-25, 다음 실적 None, 기관 11.0%, 주식 수 변화 0.0%
+매수 상한(피봇 +5%) 13.86, 손절 참고(피봇 -7.5%) 12.21
+- 통과: 트렌드 템플릿(일봉 재계산) 고점 -5.4%, 저점 +42.3%
 - 통과: 200일선 상승 기간 87거래일
 - 주의: 베이스 횟수(근사) 3번째
 - 통과: 베이스 전 상승 30% 42.5%
-- 주의: 베이스 길이 35.0주 (cup_with_handle)
-- 통과: 변동성 수축 [18.9, 7.2, 4.5]
-- 통과: 마지막 수축 거래량 50일 평균의 0.88배
-- 통과: 핸들 위치(상단 절반, 15% 이내) 위치 0.55, 깊이 8.8%
-- 통과: 컵 깊이·길이 20.0877%, 35.0주
-- 통과: 피봇 위치(+5% 이내) 0.3%
-- 주의: 돌파일 거래량 +50% 0.79배
-- 주의: RS 라인 신고가 RS 93.0
-- 통과: 기관 10곳 이상 114곳, 2026-12-24 114곳에서 +0
+- 주의: 베이스 길이 40.0주 (cup_with_handle)
+- 통과: 변동성 수축 [18.9, 7.2, 4.9, 4.5]
+- 통과: 마지막 수축 거래량 50일 평균의 0.82배
+- 통과: 핸들 위치(상단 절반, 15% 이내) 위치 0.75, 깊이 4.9%
+- 통과: 컵 깊이·길이 20.0877%, 40.0주
+- 통과: 피봇 위치(+5% 이내) -1.8%
+- 통과: RS 라인 신고가 RS 95.0
+- 통과: 기관 10곳 이상 114곳, 2026-12-25 114곳에서 +0
 - 통과: 분기 EPS +25% 150.0%
 - 탈락: 매출 +25% 또는 가속 13.9%
 - 통과: ROE 17% 23.2%
@@ -1185,46 +1228,45 @@
 - 확인불가: Code 33 분기 5개
 - 재료 후보: 없음
 
-### 春风动力 (603129.SS) 탈락 1 / 주의 5 / 확인불가 1 / 통과 12
-피봇 323.8, 현재가 336.59, 패턴 cup_with_handle, RS 95.0, 업종 Recreational Vehicles, 일봉 기준일 2026-12-25, 다음 실적 None, 기관 19.4%, 주식 수 변화 0.8%
-매수 상한(피봇 +5%) 339.99, 손절 참고(피봇 -7.5%) 299.52
-- 통과: 트렌드 템플릿(일봉 재계산) 고점 -2.6%, 저점 +57.0%
-- 주의: 200일선 상승 기간 45거래일
-- 통과: 베이스 횟수(근사) 2번째
-- 통과: 베이스 전 상승 30% 54.4%
-- 통과: 베이스 길이 21.0주 (cup_with_handle)
-- 주의: 변동성 수축 [8.9]
-- 주의: 마지막 수축 거래량 50일 평균의 1.16배
-- 통과: 핸들 위치(상단 절반, 15% 이내) 위치 0.51, 깊이 9.8%
-- 통과: 컵 깊이·길이 24.9825%, 21.0주
-- 통과: 피봇 위치(+5% 이내) 3.9%
-- 주의: 돌파일 거래량 +50% 0.46배
-- 주의: RS 라인 신고가 RS 95.0
-- 통과: 기관 10곳 이상 146곳, 2026-12-24 146곳에서 +0
-- 통과: 분기 EPS +25% 134.5%
-- 통과: 매출 +25% 또는 가속 49.9%
-- 통과: ROE 17% 28.3%
-- 탈락: 세전이익률 18% 9.5%
-- 통과: 연 EPS 3년 성장 [6.69, 9.67, 10.88]
+### 瑞芯微 (603893.SS) 탈락 1 / 주의 5 / 확인불가 1 / 통과 11
+피봇 221.5, 현재가 213.21, 패턴 cup_with_handle, RS 96.0, 업종 Semiconductors, 일봉 기준일 2026-12-25, 다음 실적 None, 기관 6.0%, 주식 수 변화 0.5%
+매수 상한(피봇 +5%) 232.58, 손절 참고(피봇 -7.5%) 204.89
+- 통과: 트렌드 템플릿(일봉 재계산) 고점 -15.0%, 저점 +47.4%
+- 주의: 200일선 상승 기간 79거래일
+- 통과: 베이스 횟수(근사) 1번째
+- 통과: 베이스 전 상승 30% 53.2%
+- 주의: 베이스 길이 41.0주 (cup_with_handle)
+- 주의: 변동성 수축 [15.0]
+- 주의: 마지막 수축 거래량 50일 평균의 1.08배
+- 탈락: 핸들 위치(상단 절반, 15% 이내) 위치 0.14, 깊이 28.1%
+- 통과: 컵 깊이·길이 24.5826%, 41.0주
+- 통과: 피봇 위치(+5% 이내) -3.7%
+- 주의: RS 라인 신고가 RS 96.0
+- 통과: 기관 10곳 이상 218곳, 2026-12-24 218곳에서 +0
+- 통과: 분기 EPS +25% 91.4%
+- 통과: 매출 +25% 또는 가속 43.6%
+- 통과: ROE 17% 32.8%
+- 통과: 세전이익률 18% 25.4%
+- 통과: 연 EPS 3년 성장 [0.32, 1.42, 2.46]
 - 확인불가: Code 33 분기 5개
 - 재료 후보: 없음
 
 ### 致欧科技 (301376.SZ) 탈락 2 / 주의 5 / 확인불가 1 / 통과 11
-피봇 22.67, 현재가 23.45, 패턴 cup_with_handle, RS 94.0, 업종 Specialty Retail, 일봉 기준일 2026-12-25, 다음 실적 None, 기관 2.8%, 주식 수 변화 0.2%
+피봇 22.67, 현재가 23.32, 패턴 cup_with_handle, RS 96.0, 업종 Specialty Retail, 일봉 기준일 2026-12-25, 다음 실적 None, 기관 2.8%, 주식 수 변화 0.2%
 매수 상한(피봇 +5%) 23.8, 손절 참고(피봇 -7.5%) 20.97
-- 통과: 트렌드 템플릿(일봉 재계산) 고점 -4.1%, 저점 +56.1%
+- 통과: 트렌드 템플릿(일봉 재계산) 고점 -3.2%, 저점 +57.6%
 - 통과: 200일선 상승 기간 96거래일
 - 주의: 베이스 횟수(근사) 3번째
 - 통과: 베이스 전 상승 30% 42.2%
 - 주의: 베이스 길이 38.0주 (cup_with_handle)
 - 통과: 변동성 수축 [25.2, 7.0]
-- 주의: 마지막 수축 거래량 50일 평균의 1.23배
+- 주의: 마지막 수축 거래량 50일 평균의 1.22배
 - 통과: 핸들 위치(상단 절반, 15% 이내) 위치 0.64, 깊이 8.7%
 - 통과: 컵 깊이·길이 28.1553%, 38.0주
-- 통과: 피봇 위치(+5% 이내) 3.4%
-- 주의: 돌파일 거래량 +50% 1.19배
-- 주의: RS 라인 신고가 RS 94.0
-- 통과: 기관 10곳 이상 39곳, 2026-12-23 39곳에서 +0
+- 통과: 피봇 위치(+5% 이내) 2.9%
+- 주의: 돌파일 거래량 +50% 0.73배
+- 주의: RS 라인 신고가 RS 96.0
+- 통과: 기관 10곳 이상 39곳, 2026-12-25 39곳에서 +0
 - 통과: 분기 EPS +25% 52.4%
 - 통과: 매출 +25% 또는 가속 37.0%
 - 탈락: ROE 17% 12.5%
@@ -1233,18 +1275,43 @@
 - 확인불가: Code 33 분기 5개
 - 재료 후보: 없음
 
+### 皓元医药 (688131.SS) 탈락 3 / 주의 2 / 확인불가 1 / 통과 14
+피봇 100.88, 현재가 105.01, 패턴 cup_with_handle, RS 97.0, 업종 Drug Manufacturers - Specialty & Generic, 일봉 기준일 2026-12-25, 다음 실적 None, 기관 10.6%, 주식 수 변화 0.6%
+매수 상한(피봇 +5%) 105.92, 손절 참고(피봇 -7.5%) 93.31
+- 통과: 트렌드 템플릿(일봉 재계산) 고점 -9.5%, 저점 +76.4%
+- 통과: 200일선 상승 기간 95거래일
+- 통과: 베이스 횟수(근사) 1번째
+- 통과: 베이스 전 상승 30% 206.0%
+- 통과: 조정장 방어 시장 조정에도 버팀
+- 주의: 베이스 길이 55.0주 (cup_with_handle)
+- 통과: 변동성 수축 [30.1, 19.9, 12.9, 3.1]
+- 통과: 마지막 수축 거래량 50일 평균의 0.53배
+- 탈락: 핸들 위치(상단 절반, 15% 이내) 위치 0.45, 깊이 17.7%
+- 통과: 컵 깊이·길이 31.2442%, 55.0주
+- 통과: 피봇 위치(+5% 이내) 4.1%
+- 통과: 돌파일 거래량 +50% 1.54배
+- 주의: RS 라인 신고가 RS 97.0
+- 통과: 기관 10곳 이상 71곳, 증감은 다음 실행부터
+- 통과: 분기 EPS +25% 60.0%
+- 통과: 매출 +25% 또는 가속 33.4%
+- 탈락: ROE 17% 8.9%
+- 탈락: 세전이익률 18% 9.6%
+- 통과: 연 EPS 3년 성장 [0.61, 0.96, 1.13]
+- 확인불가: Code 33 분기 5개
+- 재료 후보: 없음
+
 ### 迎驾贡酒 (603198.SS) 탈락 3 / 주의 3 / 확인불가 1 / 통과 8
-피봇 47.810001373291016, 현재가 46.62, 패턴 3c, RS 96.0, 업종 Beverages - Wineries & Distilleries, 일봉 기준일 2026-12-25, 다음 실적 None, 기관 10.9%, 주식 수 변화 0.0%
+피봇 47.810001373291016, 현재가 45.33, 패턴 3c, RS 97.0, 업종 Beverages - Wineries & Distilleries, 일봉 기준일 2026-12-25, 다음 실적 None, 기관 10.9%, 주식 수 변화 0.0%
 매수 상한(피봇 +5%) 50.2, 손절 참고(피봇 -7.5%) 44.22
-- 통과: 트렌드 템플릿(일봉 재계산) 고점 -6.1%, 저점 +60.0%
+- 통과: 트렌드 템플릿(일봉 재계산) 고점 -7.3%, 저점 +57.9%
 - 주의: 200일선 상승 기간 55거래일
 - 주의: 베이스 횟수(근사) 3번째
 - 통과: 베이스 전 상승 30% 70.5%
-- 통과: 패턴 3c 앞선 상승 +70%, 조정 18%, 컵 위치 0.65, 최근 폭 7.4%
-- 통과: 마지막 수축 거래량 50일 평균의 0.41배
-- 통과: 피봇 위치(+5% 이내) -4.0%
-- 주의: RS 라인 신고가 RS 96.0
-- 통과: 기관 10곳 이상 101곳, 2026-12-24 101곳에서 +0
+- 통과: 패턴 3c 앞선 상승 +70%, 조정 18%, 컵 위치 0.58, 최근 폭 7.4%
+- 통과: 마지막 수축 거래량 50일 평균의 0.56배
+- 통과: 피봇 위치(+5% 이내) -5.2%
+- 주의: RS 라인 신고가 RS 97.0
+- 통과: 기관 10곳 이상 101곳, 2026-12-25 101곳에서 +0
 - 탈락: 분기 EPS +25% 8.3%
 - 탈락: 매출 +25% 또는 가속 4.3%
 - 통과: ROE 17% 19.3%
@@ -1254,7 +1321,7 @@
 - 재료 후보: 없음
 
 ### 陕西煤业 (601225.SS) 탈락 3 / 주의 3 / 확인불가 1 / 통과 12
-피봇 28.01, 현재가 28.68, 패턴 cup_with_handle, RS 93.0, 업종 Thermal Coal, 일봉 기준일 2026-12-25, 다음 실적 None, 기관 9.6%, 주식 수 변화 0.0%
+피봇 28.01, 현재가 28.92, 패턴 cup_with_handle, RS 93.0, 업종 Thermal Coal, 일봉 기준일 2026-12-25, 다음 실적 None, 기관 9.6%, 주식 수 변화 0.0%
 매수 상한(피봇 +5%) 29.41, 손절 참고(피봇 -7.5%) 25.91
 - 통과: 트렌드 템플릿(일봉 재계산) 고점 -3.6%, 저점 +46.6%
 - 통과: 200일선 상승 기간 122거래일
@@ -1262,13 +1329,13 @@
 - 통과: 베이스 전 상승 30% 44.7%
 - 주의: 베이스 길이 30.0주 (cup_with_handle)
 - 통과: 변동성 수축 [11.6, 5.2, 3.9]
-- 통과: 마지막 수축 거래량 50일 평균의 0.81배
+- 통과: 마지막 수축 거래량 50일 평균의 0.8배
 - 통과: 핸들 위치(상단 절반, 15% 이내) 위치 0.81, 깊이 3.9%
 - 통과: 컵 깊이·길이 28.3465%, 30.0주
-- 통과: 피봇 위치(+5% 이내) 2.4%
-- 주의: 돌파일 거래량 +50% 0.99배
+- 통과: 피봇 위치(+5% 이내) 3.2%
+- 주의: 돌파일 거래량 +50% 0.69배
 - 주의: RS 라인 신고가 RS 93.0
-- 통과: 기관 10곳 이상 245곳, 2026-12-23 245곳에서 +0
+- 통과: 기관 10곳 이상 245곳, 2026-12-25 245곳에서 +0
 - 탈락: 분기 EPS +25% 15.4%
 - 탈락: 매출 +25% 또는 가속 9.4%
 - 통과: ROE 17% 22.7%
@@ -1277,32 +1344,34 @@
 - 확인불가: Code 33 분기 5개
 - 재료 후보: 없음
 
-### 赛维时代 (301381.SZ) 탈락 3 / 주의 4 / 확인불가 1 / 통과 7
-피봇 25.700000762939453, 현재가 25.5, 패턴 3c, RS 95.0, 업종 Internet Retail, 일봉 기준일 2026-12-25, 다음 실적 None, 기관 1.8%, 주식 수 변화 0.8%
-매수 상한(피봇 +5%) 26.99, 손절 참고(피봇 -7.5%) 23.77
-- 통과: 트렌드 템플릿(일봉 재계산) 고점 -5.2%, 저점 +54.2%
-- 주의: 200일선 상승 기간 67거래일
-- 주의: 베이스 횟수(근사) 3번째
-- 통과: 베이스 전 상승 30% 33.9%
-- 통과: 패턴 3c 앞선 상승 +63%, 조정 17%, 컵 위치 0.70, 최근 폭 5.9%
-- 주의: 마지막 수축 거래량 50일 평균의 1.1배
-- 통과: 피봇 위치(+5% 이내) -1.9%
-- 주의: RS 라인 신고가 RS 95.0
-- 통과: 기관 10곳 이상 38곳, 증감은 다음 실행부터
-- 통과: 분기 EPS +25% 85.1%
-- 탈락: 매출 +25% 또는 가속 23.9%
-- 탈락: ROE 17% 11.5%
-- 통과: 세전이익률 18% 3.1%
-- 탈락: 연 EPS 3년 성장 [0.89, 0.54, 0.7]
+### 安图生物 (603658.SS) 탈락 3 / 주의 4 / 확인불가 1 / 통과 11
+피봇 40.1, 현재가 40.79, 패턴 cup_with_handle, RS 97.0, 업종 Medical Devices, 일봉 기준일 2026-12-25, 다음 실적 None, 기관 7.9%, 주식 수 변화 -1.6%
+매수 상한(피봇 +5%) 42.11, 손절 참고(피봇 -7.5%) 37.09
+- 통과: 트렌드 템플릿(일봉 재계산) 고점 -1.4%, 저점 +44.7%
+- 주의: 200일선 상승 기간 45거래일
+- 통과: 베이스 횟수(근사) 0번째
+- 통과: 베이스 전 상승 30% 32.3%
+- 주의: 베이스 길이 30.0주 (cup_with_handle)
+- 주의: 변동성 수축 [3.8]
+- 통과: 마지막 수축 거래량 50일 평균의 0.76배
+- 통과: 핸들 위치(상단 절반, 15% 이내) 위치 0.63, 깊이 8.9%
+- 통과: 컵 깊이·길이 19.7608%, 30.0주
+- 통과: 피봇 위치(+5% 이내) 1.7%
+- 주의: 돌파일 거래량 +50% 0.34배
+- 통과: RS 라인 신고가 RS 97.0
+- 통과: 기관 10곳 이상 87곳, 증감은 다음 실행부터
+- 통과: 분기 EPS +25% 27.1%
+- 탈락: 매출 +25% 또는 가속 10.8%
+- 탈락: ROE 17% 11.9%
+- 통과: 세전이익률 18% 28.9%
+- 탈락: 연 EPS 3년 성장 [2.1, 2.07, 1.87]
 - 확인불가: Code 33 분기 5개
-- 재료 후보: 뉴스: 3 Asian Stocks That Might Be Priced Below Their Estimated Value In April 2026
-- 재료 후보: 뉴스: Asian Value Stocks: 3 Companies That May Be Priced Below Intrinsic Estimates
-- 재료 후보: 뉴스: 3 Global Stocks That Might Be Undervalued By Up To 45.1%
+- 재료 후보: 없음
 
-### 中远海控 (601919.SS) 탈락 3 / 주의 5 / 확인불가 3 / 통과 8
-피봇 17.62, 현재가 18.38, 패턴 cup_with_handle, RS 94.0, 업종 Marine Shipping, 일봉 기준일 2026-12-25, 다음 실적 None, 기관 4.1%, 주식 수 변화 -3.3%
+### 中远海控 (601919.SS) 탈락 3 / 주의 4 / 확인불가 3 / 통과 9
+피봇 17.62, 현재가 18.33, 패턴 cup_with_handle, RS 93.0, 업종 Marine Shipping, 일봉 기준일 2026-12-25, 다음 실적 None, 기관 4.1%, 주식 수 변화 -3.3%
 매수 상한(피봇 +5%) 18.5, 손절 참고(피봇 -7.5%) 16.3
-- 통과: 트렌드 템플릿(일봉 재계산) 고점 -0.4%, 저점 +44.3%
+- 통과: 트렌드 템플릿(일봉 재계산) 고점 -0.7%, 저점 +43.9%
 - 통과: 200일선 상승 기간 112거래일
 - 통과: 베이스 횟수(근사) 0번째
 - 통과: 베이스 전 상승 30% 44.0%
@@ -1311,10 +1380,10 @@
 - 주의: 마지막 수축 거래량 50일 평균의 1.25배
 - 탈락: 핸들 위치(상단 절반, 15% 이내) 위치 0.47, 깊이 4.5%
 - 주의: 컵 깊이·길이 13.9474%, 12.0주
-- 통과: 피봇 위치(+5% 이내) 4.3%
-- 주의: 돌파일 거래량 +50% 0.74배
-- 주의: RS 라인 신고가 RS 94.0
-- 통과: 기관 10곳 이상 238곳, 2026-12-23 238곳에서 +0
+- 통과: 피봇 위치(+5% 이내) 4.0%
+- 주의: 돌파일 거래량 +50% 0.6배
+- 통과: RS 라인 신고가 RS 93.0
+- 통과: 기관 10곳 이상 238곳, 2026-12-25 238곳에서 +0
 - 확인불가: 분기 EPS +25% 
 - 확인불가: 매출 +25% 또는 가속 
 - 탈락: ROE 17% 13.6%
@@ -1325,26 +1394,125 @@
 - 재료 후보: 뉴스: 3 Shipping Stocks Retail Investors Are Watching as Global Trade Flows Reset
 - 재료 후보: 뉴스: 3 Shipping Stocks to Watch as Tariffs Reshape Global Trade
 
+### 慈星股份 (300307.SZ) 탈락 4 / 주의 4 / 확인불가 1 / 통과 11
+피봇 8.5, 현재가 8.52, 패턴 cup_with_handle, RS 96.0, 업종 Specialty Industrial Machinery, 일봉 기준일 2026-12-25, 다음 실적 None, 기관 1.8%, 주식 수 변화 0.8%
+매수 상한(피봇 +5%) 8.93, 손절 참고(피봇 -7.5%) 7.86
+- 통과: 트렌드 템플릿(일봉 재계산) 고점 -21.9%, 저점 +46.6%
+- 주의: 200일선 상승 기간 23거래일
+- 통과: 베이스 횟수(근사) 1번째
+- 통과: 베이스 전 상승 30% 87.8%
+- 주의: 업종 순위 45위
+- 통과: 베이스 길이 12.0주 (cup_with_handle)
+- 통과: 변동성 수축 [38.7, 19.0, 7.0]
+- 통과: 마지막 수축 거래량 50일 평균의 0.66배
+- 탈락: 핸들 위치(상단 절반, 15% 이내) 위치 0.32, 깊이 8.4%
+- 통과: 컵 깊이·길이 18.0754%, 12.0주
+- 통과: 피봇 위치(+5% 이내) 0.2%
+- 주의: 돌파일 거래량 +50% 1.09배
+- 주의: RS 라인 신고가 RS 96.0
+- 통과: 기관 10곳 이상 16곳, 증감은 다음 실행부터
+- 통과: 분기 EPS +25% 100.0%
+- 통과: 매출 +25% 또는 가속 56.5%
+- 탈락: ROE 17% 5.6%
+- 탈락: 세전이익률 18% 6.0%
+- 탈락: 연 EPS 3년 성장 [0.15, 0.36, 0.12]
+- 확인불가: Code 33 분기 5개
+- 재료 후보: 없음
+
+### 赛维时代 (301381.SZ) 탈락 4 / 주의 6 / 확인불가 1 / 통과 8
+피봇 26.37, 현재가 25.27, 패턴 cup_with_handle, RS 96.0, 업종 Internet Retail, 일봉 기준일 2026-12-25, 다음 실적 None, 기관 1.8%, 주식 수 변화 0.8%
+매수 상한(피봇 +5%) 27.69, 손절 참고(피봇 -7.5%) 24.39
+- 통과: 트렌드 템플릿(일봉 재계산) 고점 -4.9%, 저점 +54.6%
+- 주의: 200일선 상승 기간 67거래일
+- 주의: 베이스 횟수(근사) 3번째
+- 통과: 베이스 전 상승 30% 33.9%
+- 통과: 조정장 방어 시장 조정에도 버팀
+- 주의: 베이스 길이 41.0주 (cup_with_handle)
+- 주의: 변동성 수축 [17.2]
+- 주의: 마지막 수축 거래량 50일 평균의 1.1배
+- 탈락: 핸들 위치(상단 절반, 15% 이내) 위치 0.55, 깊이 16.6%
+- 통과: 컵 깊이·길이 33.3468%, 41.0주
+- 통과: 피봇 위치(+5% 이내) -4.2%
+- 주의: RS 라인 신고가 RS 96.0
+- 통과: 기관 10곳 이상 38곳, 2026-12-25 38곳에서 +0
+- 통과: 분기 EPS +25% 85.1%
+- 탈락: 매출 +25% 또는 가속 23.9%
+- 탈락: ROE 17% 11.5%
+- 통과: 세전이익률 18% 3.1%
+- 탈락: 연 EPS 3년 성장 [0.89, 0.54, 0.7]
+- 확인불가: Code 33 분기 5개
+- 재료 후보: 뉴스: 3 Asian Stocks That Might Be Priced Below Their Estimated Value In April 2026
+- 재료 후보: 뉴스: Asian Value Stocks: 3 Companies That May Be Priced Below Intrinsic Estimates
+- 재료 후보: 뉴스: 3 Global Stocks That Might Be Undervalued By Up To 45.1%
+
+### 开尔新材 (300234.SZ) 탈락 6 / 주의 4 / 확인불가 1 / 통과 8
+피봇 12.23, 현재가 11.4, 패턴 cup_with_handle, RS 92.0, 업종 Steel, 일봉 기준일 2026-12-25, 다음 실적 None, 기관 0.8%, 주식 수 변화 0.0%
+매수 상한(피봇 +5%) 12.84, 손절 참고(피봇 -7.5%) 11.31
+- 통과: 트렌드 템플릿(일봉 재계산) 고점 -11.5%, 저점 +135.5%
+- 통과: 200일선 상승 기간 282거래일
+- 주의: 베이스 횟수(근사) 3번째
+- 통과: 베이스 전 상승 30% 166.1%
+- 주의: 업종 순위 62위
+- 주의: 베이스 길이 44.0주 (cup_with_handle)
+- 통과: 변동성 수축 [16.9, 8.3]
+- 통과: 마지막 수축 거래량 50일 평균의 0.64배
+- 통과: 핸들 위치(상단 절반, 15% 이내) 위치 0.78, 깊이 7.5%
+- 통과: 컵 깊이·길이 16.1179%, 44.0주
+- 통과: 피봇 위치(+5% 이내) -6.8%
+- 주의: RS 라인 신고가 RS 92.0
+- 탈락: 기관 10곳 이상 6곳, 2026-11-09 6곳에서 +0
+- 탈락: 분기 EPS +25% -148.3%
+- 탈락: 매출 +25% 또는 가속 -3.2%
+- 탈락: ROE 17% -2.9%
+- 탈락: 세전이익률 18% -2.7%
+- 탈락: 연 EPS 3년 성장 [0.15, 0.05, -0.02]
+- 확인불가: Code 33 분기 5개
+- 재료 후보: 없음
+
 ### 康龙化成 (300759.SZ) 탈락 7 / 주의 3 / 확인불가 1 / 통과 8
-피봇 47.29, 현재가 48.53, 패턴 cup_with_handle, RS 98.0, 업종 Biotechnology, 일봉 기준일 2026-12-25, 다음 실적 None, 기관 17.3%, 주식 수 변화 0.0%
+피봇 47.29, 현재가 47.72, 패턴 cup_with_handle, RS 98.0, 업종 Biotechnology, 일봉 기준일 2026-12-25, 다음 실적 None, 기관 17.3%, 주식 수 변화 0.0%
 매수 상한(피봇 +5%) 49.65, 손절 참고(피봇 -7.5%) 43.74
-- 통과: 트렌드 템플릿(일봉 재계산) 고점 -10.6%, 저점 +129.5%
+- 통과: 트렌드 템플릿(일봉 재계산) 고점 -10.9%, 저점 +128.6%
 - 통과: 200일선 상승 기간 115거래일
 - 탈락: 베이스 횟수(근사) 4번째
 - 통과: 베이스 전 상승 30% 116.7%
 - 주의: 베이스 길이 30.0주 (cup_with_handle)
 - 통과: 변동성 수축 [33.8, 25.6, 3.2]
-- 통과: 마지막 수축 거래량 50일 평균의 0.76배
+- 통과: 마지막 수축 거래량 50일 평균의 0.75배
 - 탈락: 핸들 위치(상단 절반, 15% 이내) 위치 0.5, 깊이 21.0%
 - 통과: 컵 깊이·길이 34.5687%, 30.0주
-- 통과: 피봇 위치(+5% 이내) 2.6%
-- 주의: 돌파일 거래량 +50% 0.71배
+- 통과: 피봇 위치(+5% 이내) 0.9%
+- 주의: 돌파일 거래량 +50% 0.69배
 - 주의: RS 라인 신고가 RS 98.0
-- 통과: 기관 10곳 이상 206곳, 2026-12-24 206곳에서 +0
+- 통과: 기관 10곳 이상 206곳, 2026-12-25 206곳에서 +0
 - 탈락: 분기 EPS +25% 9.0%
 - 탈락: 매출 +25% 또는 가속 20.9%
 - 탈락: ROE 17% 10.4%
 - 탈락: 세전이익률 18% 13.6%
 - 탈락: 연 EPS 3년 성장 [0.9, 1.01, 0.94]
+- 확인불가: Code 33 분기 5개
+- 재료 후보: 없음
+
+### 莱克电气 (603355.SS) 탈락 7 / 주의 5 / 확인불가 1 / 통과 6
+피봇 34.31, 현재가 35.65, 패턴 cup_with_handle, RS 96.0, 업종 Furnishings, Fixtures & Appliances, 일봉 기준일 2026-12-25, 다음 실적 None, 기관 1.7%, 주식 수 변화 -0.0%
+매수 상한(피봇 +5%) 36.03, 손절 참고(피봇 -7.5%) 31.74
+- 통과: 트렌드 템플릿(일봉 재계산) 고점 -12.0%, 저점 +54.0%
+- 탈락: 200일선 상승 기간 17거래일
+- 주의: 베이스 횟수(근사) 3번째
+- 통과: 베이스 전 상승 30% 104.9%
+- 주의: 베이스 길이 56.0주 (cup_with_handle)
+- 통과: 변동성 수축 [40.5, 7.4, 3.9]
+- 통과: 마지막 수축 거래량 50일 평균의 0.75배
+- 탈락: 핸들 위치(상단 절반, 15% 이내) 위치 0.42, 깊이 15.7%
+- 주의: 컵 깊이·길이 9.5337%, 56.0주
+- 통과: 피봇 위치(+5% 이내) 3.9%
+- 주의: 돌파일 거래량 +50% 0.99배
+- 주의: RS 라인 신고가 RS 96.0
+- 통과: 기관 10곳 이상 46곳, 증감은 다음 실행부터
+- 탈락: 분기 EPS +25% -51.5%
+- 탈락: 매출 +25% 또는 가속 -4.7%
+- 탈락: ROE 17% 8.5%
+- 탈락: 세전이익률 18% 8.8%
+- 탈락: 연 EPS 3년 성장 [1.95, 2.14, 1.39]
 - 확인불가: Code 33 분기 5개
 - 재료 후보: 없음
